@@ -1,0 +1,29 @@
+﻿table,filename,table_type,rows,columns,key,missing_cells,duplicate_rows,source
+DimCPU,DimCPU.csv,Dimension,63,18,cpu_key,126,0,CPU catalog + specification audit
+DimBenchmark,DimBenchmark.csv,Dimension,11,17,suite,0,0,Final benchmark metadata + references
+DimWorkload,DimWorkload.csv,Dimension,5,4,category,0,0,Benchmark metadata
+DimModel,DimModel.csv,Dimension,5,4,model,0,0,Final model selection
+DimProfile,DimProfile.csv,Dimension,6,2,profile,0,0,Personalized user profiles
+DimEvaluation,DimEvaluation.csv,Dimension,2,3,evaluation,0,0,Model evaluation methodology
+DimRecommendationScope,DimRecommendationScope.csv,Dimension,6,3,category,0,0,Workloads and overall recommendation
+FactBenchmarkPerformance,FactBenchmarkPerformance.csv,Fact,693,14,cpu_key + suite,666,0,Recommendation benchmark predictions
+FactWorkloadScores,FactWorkloadScores.csv,Fact,315,11,cpu_key + category,0,0,Recommendation workload scores
+FactOverallScores,FactOverallScores.csv,Fact,63,11,cpu_key,0,0,Recommendation overall scores
+FactProfileRankings,FactProfileRankings.csv,Fact,378,18,cpu_key + profile,0,0,Personalized profile rankings
+FactProfileWeights,FactProfileWeights.csv,Fact,30,5,profile + category,0,0,Personalized profile weights
+FactEvaluationPredictions,FactEvaluationPredictions.csv,Fact,2355,16,evaluation + model + cpu_key + suite,510,0,Consolidated OOF and held-out predictions
+FactModelMetrics,FactModelMetrics.csv,Fact,10,12,model + evaluation,0,0,Final CV and test model comparisons
+FactBenchmarkMetrics,FactBenchmarkMetrics.csv,Fact,110,10,model + suite + evaluation,55,0,CV and test benchmark metrics
+FactWorkloadMetrics,FactWorkloadMetrics.csv,Fact,50,12,model + category + evaluation,0,0,CV and test workload metrics
+FactCVFoldMetrics,FactCVFoldMetrics.csv,Fact,25,8,model + fold,0,0,Cross-validation fold metrics
+FactCVStability,FactCVStability.csv,Fact,5,7,model,0,0,Cross-validation model stability
+FactBenchmarkRanking,FactBenchmarkRanking.csv,Fact,55,10,model + suite,95,0,Held-out benchmark ranking metrics
+FactBenchmarkRankingSummary,FactBenchmarkRankingSummary.csv,Fact,5,10,model,7,0,Benchmark recommendation summary
+FactWorkloadValidation,FactWorkloadValidation.csv,Fact,6,19,category,28,0,Workload recommendation validation
+FactValidationCoverage,FactValidationCoverage.csv,Fact,65,7,cpu_key + category,0,0,Held-out workload observation coverage
+FactValidationRankings,FactValidationRankings.csv,Fact,42,11,cpu_key + category,0,0,Complete-coverage workload rankings
+FactValidationSummary,FactValidationSummary.csv,Fact,1,15,,0,0,Aggregate workload recommendation quality
+FactImpurityImportance,FactImpurityImportance.csv,Fact,7,6,feature,0,0,Grouped impurity feature importance
+FactPermutationImportance,FactPermutationImportance.csv,Fact,8,10,feature_group,0,0,Grouped permutation importance
+FactErrorThresholds,FactErrorThresholds.csv,Fact,6,7,error_threshold_percent,0,0,Prediction error threshold analysis
+FactManufacturerComparison,FactManufacturerComparison.csv,Fact,6,10,category,0,0,Predicted best AMD vs best Intel

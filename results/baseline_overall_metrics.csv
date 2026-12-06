@@ -1,0 +1,2 @@
+model,MAE_log,RMSE_log,MAPE_percent,Macro_MAPE_percent,test_records,test_cpus
+Median Baseline,0.5549574004427185,0.6631253006979985,59.98423303291749,56.10196931028236,102,13

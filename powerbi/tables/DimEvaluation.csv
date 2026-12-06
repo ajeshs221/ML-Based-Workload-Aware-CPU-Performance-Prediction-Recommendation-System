@@ -1,0 +1,3 @@
+﻿evaluation,description,sort_order
+Cross-Validation,Five-fold CPU-grouped out-of-fold evaluation,1
+Held-Out Test,Evaluation on 13 unseen CPU models,2

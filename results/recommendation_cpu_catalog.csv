@@ -1,0 +1,64 @@
+cpu_key,spec_name,cores,threads,base_clock_ghz,boost_clock_ghz,reported_tdp_w,manufacturer,model_split,boost_clock_status
+AMD_1300X,AMD Ryzen™ 3 1300X,4.0,4.0,3.5,3.7,65.0,AMD,Held-out CPU,Available
+AMD_1700,AMD Ryzen™ 7 1700 Processor,8.0,16.0,3.0,3.7,65.0,AMD,Training CPU,Available
+AMD_1700X,AMD Ryzen™ 7 1700X,8.0,16.0,3.4,3.8,95.0,AMD,Training CPU,Available
+AMD_1800X,AMD Ryzen™ 7 1800X,8.0,16.0,3.6,4.0,95.0,AMD,Training CPU,Available
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,4.0,4.0,3.5,3.7,65.0,AMD,Training CPU,Available
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,4.0,8.0,3.6,3.9,65.0,AMD,Held-out CPU,Available
+AMD_2600,AMD Ryzen™ 5 2600,6.0,12.0,3.4,3.9,65.0,AMD,Training CPU,Available
+AMD_2600X,AMD Ryzen™ 5 2600X,6.0,12.0,3.6,4.2,95.0,AMD,Training CPU,Available
+AMD_2700,AMD Ryzen™ 7 2700,8.0,16.0,3.2,4.1,65.0,AMD,Training CPU,Available
+AMD_2700X,AMD Ryzen™ 7 2700X,8.0,16.0,3.7,4.3,105.0,AMD,Held-out CPU,Available
+AMD_3100,AMD Ryzen™ 3 3100,4.0,8.0,3.6,3.9,65.0,AMD,Training CPU,Available
+AMD_3300X,AMD Ryzen™ 3 3300X,4.0,8.0,3.8,4.3,65.0,AMD,Training CPU,Available
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,4.0,8.0,3.7,4.2,65.0,AMD,Held-out CPU,Available
+AMD_3600,AMD Ryzen™ 5 3600,6.0,12.0,3.6,4.2,65.0,AMD,Training CPU,Available
+AMD_3600X,AMD Ryzen™ 5 3600X,6.0,12.0,3.8,4.4,95.0,AMD,Training CPU,Available
+AMD_3600XT,AMD Ryzen™ 5 3600XT,6.0,12.0,3.8,4.5,95.0,AMD,Training CPU,Available
+AMD_3700X,AMD Ryzen™ 7 3700X,8.0,16.0,3.6,4.4,65.0,AMD,Held-out CPU,Available
+AMD_3800X,AMD Ryzen™ 7 3800X,8.0,16.0,3.9,4.5,105.0,AMD,Training CPU,Available
+AMD_3800XT,AMD Ryzen™ 7 3800XT,8.0,16.0,3.9,4.7,105.0,AMD,Training CPU,Available
+AMD_3900X,AMD Ryzen™ 9 3900X,12.0,24.0,3.8,4.6,105.0,AMD,Training CPU,Available
+AMD_3900XT,AMD Ryzen™ 9 3900XT,12.0,24.0,3.8,4.7,105.0,AMD,Training CPU,Available
+AMD_3950X,AMD Ryzen™ 9 3950X,16.0,32.0,3.5,4.7,105.0,AMD,Training CPU,Available
+AMD_5600G,AMD Ryzen™ 5 5600G,6.0,12.0,3.9,4.4,65.0,AMD,Training CPU,Available
+AMD_5600X,AMD Ryzen™ 5 5600X,6.0,12.0,3.7,4.6,65.0,AMD,Training CPU,Available
+AMD_5700G,AMD Ryzen™ 7 5700G,8.0,16.0,3.8,4.6,65.0,AMD,Training CPU,Available
+AMD_5800X,AMD Ryzen™ 7 5800X,8.0,16.0,3.8,4.7,105.0,AMD,Held-out CPU,Available
+AMD_5900X,AMD Ryzen™ 9 5900X,12.0,24.0,3.7,4.8,105.0,AMD,Training CPU,Available
+AMD_5950X,AMD Ryzen™ 9 5950X,16.0,32.0,3.4,4.9,105.0,AMD,Training CPU,Available
+INTEL_10100,Intel® Core™ i3-10100 Processor,4.0,8.0,3.6,4.3,65.0,Intel,Training CPU,Available
+INTEL_10600K,Intel® Core™ i5-10600K Processor,6.0,12.0,4.1,4.8,125.0,Intel,Training CPU,Available
+INTEL_10700T,Intel® Core™ i7-10700T Processor,8.0,16.0,2.0,4.5,35.0,Intel,Training CPU,Available
+INTEL_10900K,Intel® Core™ i9-10900K Processor,10.0,20.0,3.7,5.3,125.0,Intel,Training CPU,Available
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,18.0,36.0,3.0,4.6,165.0,Intel,Training CPU,Available
+INTEL_11600K,Intel® Core™ i5-11600K Processor,6.0,12.0,3.9,4.9,125.0,Intel,Training CPU,Available
+INTEL_11700K,Intel® Core™ i7-11700K Processor,8.0,16.0,3.6,5.0,125.0,Intel,Training CPU,Available
+INTEL_11900K,Intel® Core™ i9-11900K Processor,8.0,16.0,3.5,5.3,125.0,Intel,Training CPU,Available
+INTEL_2500K,Intel® Core™ i5-2500K Processor,4.0,4.0,3.3,3.7,95.0,Intel,Held-out CPU,Available
+INTEL_2700K,Intel® Core™ i7-2700K Processor,4.0,8.0,3.5,3.9,95.0,Intel,Training CPU,Available
+INTEL_3470,Intel® Core™ i5-3470 Processor,4.0,4.0,3.2,3.6,77.0,Intel,Training CPU,Available
+INTEL_3770K,Intel® Core™ i7-3770K Processor,4.0,8.0,3.5,3.9,77.0,Intel,Training CPU,Available
+INTEL_4130,Intel® Core™ i3-4130 Processor,2.0,4.0,3.4,,54.0,Intel,Held-out CPU,Missing - Imputed
+INTEL_4670,Intel® Core™ i5-4670 Processor,4.0,4.0,3.4,3.8,84.0,Intel,Training CPU,Available
+INTEL_4690K,Intel® Core™ i5-4690K Processor,4.0,4.0,3.5,3.9,88.0,Intel,Training CPU,Available
+INTEL_4770K,Intel® Core™ i7-4770K Processor,4.0,8.0,3.5,3.9,84.0,Intel,Held-out CPU,Available
+INTEL_4790K,Intel® Core™ i7-4790K Processor,4.0,8.0,4.0,4.4,88.0,Intel,Training CPU,Available
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,6.0,12.0,3.6,4.0,130.0,Intel,Training CPU,Available
+INTEL_5775C,Intel® Core™ i7-5775C Processor,4.0,8.0,3.3,3.7,65.0,Intel,Training CPU,Available
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,8.0,16.0,3.0,3.5,140.0,Intel,Training CPU,Available
+INTEL_6500,Intel® Core™ i5-6500 Processor,4.0,4.0,3.2,3.6,65.0,Intel,Training CPU,Available
+INTEL_6800K,Intel® Core™ i7-6800K Processor,6.0,12.0,3.4,3.6,140.0,Intel,Training CPU,Available
+INTEL_7100,Intel® Core™ i3-7100 Processor,2.0,4.0,3.9,,51.0,Intel,Training CPU,Missing - Imputed
+INTEL_7600K,Intel® Core™ i5-7600K Processor,4.0,4.0,3.8,4.2,91.0,Intel,Training CPU,Available
+INTEL_7700K,Intel® Core™ i7-7700K Processor,4.0,8.0,4.2,4.5,91.0,Intel,Training CPU,Available
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,10.0,20.0,3.3,4.3,140.0,Intel,Training CPU,Available
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,16.0,32.0,2.8,4.2,165.0,Intel,Training CPU,Available
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,18.0,36.0,2.6,4.2,165.0,Intel,Held-out CPU,Available
+INTEL_8086K,Intel® Core™ i7-8086K Processor,6.0,12.0,4.0,5.0,95.0,Intel,Training CPU,Available
+INTEL_8100,Intel® Core™ i3-8100 Processor,4.0,4.0,3.6,,65.0,Intel,Held-out CPU,Missing - Imputed
+INTEL_8400,Intel® Core™ i5-8400 Processor,6.0,6.0,2.8,4.0,65.0,Intel,Training CPU,Available
+INTEL_8700K,Intel® Core™ i7-8700K Processor,6.0,12.0,3.7,4.7,95.0,Intel,Training CPU,Available
+INTEL_9400F,Intel® Core™ i5-9400F Processor,6.0,6.0,2.9,4.1,65.0,Intel,Held-out CPU,Available
+INTEL_9900K,Intel® Core™ i9-9900K Processor,8.0,16.0,3.6,5.0,95.0,Intel,Held-out CPU,Available
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,8.0,16.0,4.0,5.0,127.0,Intel,Training CPU,Available

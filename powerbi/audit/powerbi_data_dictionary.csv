@@ -1,0 +1,1282 @@
+file,column,pandas_dtype,non_null_count,missing_count,unique_non_null_values,example_values
+data\processed\all_benchmark_coverage.csv,suite,str,394,0,394,pts-c-ray | pts-compress-7zip | pts-tscp
+data\processed\all_benchmark_coverage.csv,records,int64,394,0,158,300 | 291 | 289
+data\processed\all_benchmark_coverage.csv,unique_processors,int64,394,0,158,300 | 291 | 289
+data\processed\benchmark_candidates.csv,cpu_model,str,75,0,35,Intel Core 10980XE | AMD Ryzen 3900XT | Intel Core 7960X
+data\processed\benchmark_candidates.csv,descproc,str,75,0,35,Intel Core i9-10980XE | AMD Ryzen 9 3900XT 12-Core | Intel Core i9-7960X
+data\processed\benchmark_candidates.csv,benchmark,str,75,0,4,Linux Kernel Build | LLVM Compilation | GCC Compilation
+data\processed\benchmark_candidates.csv,performance,float64,75,0,72,51.0 | 57.0 | 60.0
+data\processed\benchmark_candidates.csv,sample_count,int64,75,0,10,3 | 4 | 28
+data\processed\benchmark_candidates.csv,perf,str,75,0,75,51 | 57 +/- 1 | 60 +/- 5
+data\processed\benchmark_candidates.csv,source_file,str,75,0,4,pts-build-linux-kernel.csv | pts-build-llvm.csv | pts-build-gcc.csv
+data\processed\benchmark_measurement_inspection.csv,cpu_model,str,75,0,35,Intel Core 10980XE | AMD Ryzen 3900XT | Intel Core 7960X
+data\processed\benchmark_measurement_inspection.csv,descproc,str,75,0,35,Intel Core i9-10980XE | AMD Ryzen 9 3900XT 12-Core | Intel Core i9-7960X
+data\processed\benchmark_measurement_inspection.csv,benchmark,str,75,0,4,Linux Kernel Build | LLVM Compilation | GCC Compilation
+data\processed\benchmark_measurement_inspection.csv,performance,float64,75,0,72,51.0 | 57.0 | 60.0
+data\processed\benchmark_measurement_inspection.csv,sample_count,int64,75,0,10,3 | 4 | 28
+data\processed\benchmark_measurement_inspection.csv,perf,str,75,0,75,51 | 57 +/- 1 | 60 +/- 5
+data\processed\benchmark_measurement_inspection.csv,source_file,str,75,0,4,pts-build-linux-kernel.csv | pts-build-llvm.csv | pts-build-gcc.csv
+data\processed\benchmark_measurement_inspection.csv,cpu_key,str,75,0,35,INTEL_10980XE | AMD_3900XT | INTEL_7960X
+data\processed\benchmark_measurement_inspection.csv,spec_name,str,75,0,35,Intel® Core™ i9-10980XE Extreme Edition Processor | AMD Ryzen™ 9 3900XT | Intel® Core™ i9-7960X X-series Processor
+data\processed\benchmark_measurement_inspection.csv,manufacturer,str,75,0,2,Intel | AMD
+data\processed\benchmark_measurement_inspection.csv,cores,float64,75,0,8,18.0 | 12.0 | 16.0
+data\processed\benchmark_measurement_inspection.csv,threads,float64,75,0,9,36.0 | 24.0 | 32.0
+data\processed\benchmark_measurement_inspection.csv,platform,str,75,0,2,Desktop | Boxed Processor
+data\processed\benchmark_measurement_inspection.csv,match_status,str,75,0,1,matched
+data\processed\benchmark_measurement_inspection.csv,base_clock_ghz,float64,75,0,15,3.0 | 3.8 | 2.8
+data\processed\benchmark_measurement_inspection.csv,boost_clock_ghz,float64,71,4,15,4.6 | 4.7 | 4.2
+data\processed\benchmark_measurement_inspection.csv,reported_tdp_w,float64,75,0,14,165.0 | 105.0 | 125.0
+data\processed\benchmark_measurement_inspection.csv,cache_raw,str,75,0,15,24.75 MB Intel® Smart Cache | 64MB | 22 MB
+data\processed\benchmark_measurement_inspection.csv,cache_type,str,75,0,2,Intel reported cache | AMD L3
+data\processed\benchmark_measurement_inspection.csv,reported_uncertainty,float64,55,20,18,1.0 | 5.0 | 2.0
+data\processed\benchmark_measurement_inspection.csv,has_uncertainty,bool,75,0,2,False | True
+data\processed\benchmark_metadata.csv,suite,str,11,0,11,pts-compress-7zip | pts-compress-pbzip2 | pts-build-gcc
+data\processed\benchmark_metadata.csv,category,str,11,0,5,Compression | Development | Media
+data\processed\benchmark_metadata.csv,unit,str,11,0,1,UNVERIFIED
+data\processed\benchmark_metadata.csv,direction,str,11,0,1,UNVERIFIED
+data\processed\benchmark_metadata.csv,configuration,str,11,0,1,UNVERIFIED
+data\processed\benchmark_metadata.csv,verification_status,str,11,0,1,PENDING
+data\processed\benchmark_metadata.csv,cpu_count,int64,11,0,10,55 | 38 | 16
+data\processed\benchmark_metadata.csv,min_value,float64,11,0,11,8955.0 | 2.0 | 648.0
+data\processed\benchmark_metadata.csv,median_value,float64,11,0,11,35839.0 | 5.0 | 982.0
+data\processed\benchmark_metadata.csv,max_value,float64,11,0,11,100276.0 | 13.0 | 2110.0
+data\processed\benchmark_metadata_final.csv,suite,str,11,0,11,pts-compress-7zip | pts-compress-pbzip2 | pts-build-gcc
+data\processed\benchmark_metadata_final.csv,category,str,11,0,5,Compression | Development | Media
+data\processed\benchmark_metadata_final.csv,unit,str,11,0,5,MIPS | Seconds | FPS
+data\processed\benchmark_metadata_final.csv,direction,str,11,0,2,HIGHER | LOWER
+data\processed\benchmark_metadata_final.csv,configuration,str,11,0,1,Historical configuration not independently verified
+data\processed\benchmark_metadata_final.csv,verification_status,str,11,0,1,METRIC_DIRECTION_SUPPORTED
+data\processed\benchmark_metadata_final.csv,cpu_count,int64,11,0,10,55 | 38 | 16
+data\processed\benchmark_metadata_final.csv,min_value,float64,11,0,11,8955.0 | 2.0 | 648.0
+data\processed\benchmark_metadata_final.csv,median_value,float64,11,0,11,35839.0 | 5.0 | 982.0
+data\processed\benchmark_metadata_final.csv,max_value,float64,11,0,11,100276.0 | 13.0 | 2110.0
+data\processed\benchmark_metadata_final.csv,verification_method,str,11,0,1,User-provided benchmark profile definitions and percentile correlation audit
+data\processed\benchmark_validation_summary.csv,benchmark,str,4,0,4,FFmpeg Build | GCC Compilation | LLVM Compilation
+data\processed\benchmark_validation_summary.csv,records,int64,4,0,4,21 | 12 | 29
+data\processed\benchmark_validation_summary.csv,unique_cpus,int64,4,0,4,21 | 12 | 29
+data\processed\benchmark_validation_summary.csv,min_performance,float64,4,0,4,34.0 | 805.0 | 500.0
+data\processed\benchmark_validation_summary.csv,median_performance,float64,4,0,4,95.0 | 1190.5 | 1370.0
+data\processed\benchmark_validation_summary.csv,max_performance,float64,4,0,4,388.0 | 2110.0 | 3611.0
+data\processed\cpu_benchmark_join_audit.csv,cpu_model,str,75,0,35,Intel Core 10980XE | AMD Ryzen 3900XT | Intel Core 7960X
+data\processed\cpu_benchmark_join_audit.csv,descproc,str,75,0,35,Intel Core i9-10980XE | AMD Ryzen 9 3900XT 12-Core | Intel Core i9-7960X
+data\processed\cpu_benchmark_join_audit.csv,benchmark,str,75,0,4,Linux Kernel Build | LLVM Compilation | GCC Compilation
+data\processed\cpu_benchmark_join_audit.csv,performance,float64,75,0,72,51.0 | 57.0 | 60.0
+data\processed\cpu_benchmark_join_audit.csv,sample_count,int64,75,0,10,3 | 4 | 28
+data\processed\cpu_benchmark_join_audit.csv,perf,str,75,0,75,51 | 57 +/- 1 | 60 +/- 5
+data\processed\cpu_benchmark_join_audit.csv,source_file,str,75,0,4,pts-build-linux-kernel.csv | pts-build-llvm.csv | pts-build-gcc.csv
+data\processed\cpu_benchmark_join_audit.csv,cpu_key,str,75,0,35,INTEL_10980XE | AMD_3900XT | INTEL_7960X
+data\processed\cpu_benchmark_join_audit.csv,spec_name,str,75,0,35,Intel® Core™ i9-10980XE Extreme Edition Processor | AMD Ryzen™ 9 3900XT | Intel® Core™ i9-7960X X-series Processor
+data\processed\cpu_benchmark_join_audit.csv,manufacturer,str,75,0,2,Intel | AMD
+data\processed\cpu_benchmark_join_audit.csv,cores,float64,75,0,8,18.0 | 12.0 | 16.0
+data\processed\cpu_benchmark_join_audit.csv,threads,float64,75,0,9,36.0 | 24.0 | 32.0
+data\processed\cpu_benchmark_join_audit.csv,platform,str,75,0,2,Desktop | Boxed Processor
+data\processed\cpu_benchmark_join_audit.csv,match_status,str,75,0,1,matched
+data\processed\cpu_enriched_candidates.csv,cpu_model,str,75,0,35,Intel Core 10980XE | AMD Ryzen 3900XT | Intel Core 7960X
+data\processed\cpu_enriched_candidates.csv,descproc,str,75,0,35,Intel Core i9-10980XE | AMD Ryzen 9 3900XT 12-Core | Intel Core i9-7960X
+data\processed\cpu_enriched_candidates.csv,benchmark,str,75,0,4,Linux Kernel Build | LLVM Compilation | GCC Compilation
+data\processed\cpu_enriched_candidates.csv,performance,float64,75,0,72,51.0 | 57.0 | 60.0
+data\processed\cpu_enriched_candidates.csv,sample_count,int64,75,0,10,3 | 4 | 28
+data\processed\cpu_enriched_candidates.csv,perf,str,75,0,75,51 | 57 +/- 1 | 60 +/- 5
+data\processed\cpu_enriched_candidates.csv,source_file,str,75,0,4,pts-build-linux-kernel.csv | pts-build-llvm.csv | pts-build-gcc.csv
+data\processed\cpu_enriched_candidates.csv,cpu_key,str,75,0,35,INTEL_10980XE | AMD_3900XT | INTEL_7960X
+data\processed\cpu_enriched_candidates.csv,spec_name,str,75,0,35,Intel® Core™ i9-10980XE Extreme Edition Processor | AMD Ryzen™ 9 3900XT | Intel® Core™ i9-7960X X-series Processor
+data\processed\cpu_enriched_candidates.csv,manufacturer,str,75,0,2,Intel | AMD
+data\processed\cpu_enriched_candidates.csv,cores,float64,75,0,8,18.0 | 12.0 | 16.0
+data\processed\cpu_enriched_candidates.csv,threads,float64,75,0,9,36.0 | 24.0 | 32.0
+data\processed\cpu_enriched_candidates.csv,platform,str,75,0,2,Desktop | Boxed Processor
+data\processed\cpu_enriched_candidates.csv,match_status,str,75,0,1,matched
+data\processed\cpu_enriched_candidates.csv,base_clock_ghz,float64,75,0,15,3.0 | 3.8 | 2.8
+data\processed\cpu_enriched_candidates.csv,boost_clock_ghz,float64,71,4,15,4.6 | 4.7 | 4.2
+data\processed\cpu_enriched_candidates.csv,reported_tdp_w,float64,75,0,14,165.0 | 105.0 | 125.0
+data\processed\cpu_enriched_candidates.csv,cache_raw,str,75,0,15,24.75 MB Intel® Smart Cache | 64MB | 22 MB
+data\processed\cpu_enriched_candidates.csv,cache_type,str,75,0,2,Intel reported cache | AMD L3
+data\processed\cpu_expanded_benchmarks.csv,Unnamed: 0,int64,471,0,202,54 | 55 | 57
+data\processed\cpu_expanded_benchmarks.csv,idproc,str,471,0,63,/s/Intel+Core+i9-10980XE | /s/Intel+Core+i9-7980XE | /s/AMD+Ryzen+9+5950X+16-Core
+data\processed\cpu_expanded_benchmarks.csv,descproc,str,471,0,63,Intel Core i9-10980XE | Intel Core i9-7980XE | AMD Ryzen 9 5950X 16-Core
+data\processed\cpu_expanded_benchmarks.csv,percentile,str,471,0,93,64th | 61st | 59th
+data\processed\cpu_expanded_benchmarks.csv,nbproc,int64,471,0,60,19 | 4 | 56
+data\processed\cpu_expanded_benchmarks.csv,perf,str,471,0,426,0.99 +/- 0.02 | 0.99 | 1.08 +/- 0.01
+data\processed\cpu_expanded_benchmarks.csv,suite,str,471,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\cpu_expanded_benchmarks.csv,category,str,471,0,5,Scientific | Rendering | Development
+data\processed\cpu_expanded_benchmarks.csv,performance,float64,471,0,359,0.99 | 1.08 | 1.14
+data\processed\cpu_expanded_benchmarks.csv,sample_count,int64,471,0,60,19 | 4 | 56
+data\processed\cpu_expanded_benchmarks.csv,cpu_key,str,471,0,63,INTEL_10980XE | INTEL_7980XE | AMD_5950X
+data\processed\cpu_expanded_benchmarks.csv,cpu_model,str,471,0,63,Intel Core 10980XE | Intel Core i9-7980XE | AMD Ryzen 9 5950X 16-Core
+data\processed\cpu_expanded_benchmarks.csv,spec_name,str,471,0,63,Intel® Core™ i9-10980XE Extreme Edition Processor | Intel® Core™ i9-7980XE Extreme Edition Processor | AMD Ryzen™ 9 5950X
+data\processed\cpu_expanded_benchmarks.csv,manufacturer,str,471,0,2,Intel | AMD
+data\processed\cpu_expanded_benchmarks.csv,cores,float64,471,0,8,18.0 | 16.0 | 10.0
+data\processed\cpu_expanded_benchmarks.csv,threads,float64,471,0,9,36.0 | 32.0 | 20.0
+data\processed\cpu_expanded_benchmarks.csv,platform,str,471,0,2,Desktop | Boxed Processor
+data\processed\cpu_expanded_benchmarks.csv,base_clock_ghz,float64,471,0,16,3.0 | 2.6 | 3.4
+data\processed\cpu_expanded_benchmarks.csv,boost_clock_ghz,float64,451,20,17,4.6 | 4.2 | 4.9
+data\processed\cpu_expanded_benchmarks.csv,reported_tdp_w,float64,471,0,15,165.0 | 105.0 | 125.0
+data\processed\cpu_expanded_benchmarks.csv,cache_raw,str,471,0,18,24.75 MB Intel® Smart Cache | 24.75 MB | 64MB
+data\processed\cpu_expanded_benchmarks.csv,cache_type,str,471,0,2,Intel reported cache | AMD L3
+data\processed\cpu_expansion_candidates.csv,descproc,str,107,0,107,AMD Ryzen 9 3950X 16-Core | AMD Ryzen 9 5900X 12-Core | AMD Ryzen 7 5800X 8-Core
+data\processed\cpu_expansion_candidates.csv,suite_count,int64,107,0,11,11 | 10 | 9
+data\processed\cpu_expansion_candidates.csv,records,int64,107,0,11,11 | 10 | 9
+data\processed\cpu_expansion_match_audit.csv,descproc,str,28,0,28,AMD Ryzen 9 3950X 16-Core | AMD Ryzen 9 5900X 12-Core | AMD Ryzen 7 5800X 8-Core
+data\processed\cpu_expansion_match_audit.csv,suite_count,int64,28,0,7,11 | 10 | 9
+data\processed\cpu_expansion_match_audit.csv,records,int64,28,0,7,11 | 10 | 9
+data\processed\cpu_expansion_match_audit.csv,cpu_key,str,28,0,28,AMD_3950X | AMD_5900X | AMD_5800X
+data\processed\cpu_expansion_match_audit.csv,spec_name,str,28,0,28,AMD Ryzen™ 9 3950X | AMD Ryzen™ 9 5900X | AMD Ryzen™ 7 5800X
+data\processed\cpu_expansion_match_audit.csv,manufacturer,str,28,0,2,AMD | Intel
+data\processed\cpu_expansion_match_audit.csv,platform,str,28,0,2,Boxed Processor | Desktop
+data\processed\cpu_expansion_match_audit.csv,cores,float64,28,0,6,16.0 | 12.0 | 8.0
+data\processed\cpu_expansion_match_audit.csv,threads,float64,28,0,7,32.0 | 24.0 | 16.0
+data\processed\cpu_expansion_match_audit.csv,_merge,str,28,0,1,both
+data\processed\cpu_expansion_match_audit.csv,spec_match_count,int64,28,0,1,1
+data\processed\cpu_expansion_match_audit.csv,match_status,str,28,0,1,MATCHED
+data\processed\cpu_matched_candidates.csv,cpu_model,str,75,0,35,Intel Core 10980XE | AMD Ryzen 3900XT | Intel Core 7960X
+data\processed\cpu_matched_candidates.csv,descproc,str,75,0,35,Intel Core i9-10980XE | AMD Ryzen 9 3900XT 12-Core | Intel Core i9-7960X
+data\processed\cpu_matched_candidates.csv,benchmark,str,75,0,4,Linux Kernel Build | LLVM Compilation | GCC Compilation
+data\processed\cpu_matched_candidates.csv,performance,float64,75,0,72,51.0 | 57.0 | 60.0
+data\processed\cpu_matched_candidates.csv,sample_count,int64,75,0,10,3 | 4 | 28
+data\processed\cpu_matched_candidates.csv,perf,str,75,0,75,51 | 57 +/- 1 | 60 +/- 5
+data\processed\cpu_matched_candidates.csv,source_file,str,75,0,4,pts-build-linux-kernel.csv | pts-build-llvm.csv | pts-build-gcc.csv
+data\processed\cpu_matched_candidates.csv,cpu_key,str,75,0,35,INTEL_10980XE | AMD_3900XT | INTEL_7960X
+data\processed\cpu_matched_candidates.csv,spec_name,str,75,0,35,Intel® Core™ i9-10980XE Extreme Edition Processor | AMD Ryzen™ 9 3900XT | Intel® Core™ i9-7960X X-series Processor
+data\processed\cpu_matched_candidates.csv,manufacturer,str,75,0,2,Intel | AMD
+data\processed\cpu_matched_candidates.csv,cores,float64,75,0,8,18.0 | 12.0 | 16.0
+data\processed\cpu_matched_candidates.csv,threads,float64,75,0,9,36.0 | 24.0 | 32.0
+data\processed\cpu_matched_candidates.csv,platform,str,75,0,2,Desktop | Boxed Processor
+data\processed\cpu_matched_candidates.csv,match_status,str,75,0,1,matched
+data\processed\cpu_ml_targets.csv,Unnamed: 0,int64,471,0,202,54 | 55 | 57
+data\processed\cpu_ml_targets.csv,idproc,str,471,0,63,/s/Intel+Core+i9-10980XE | /s/Intel+Core+i9-7980XE | /s/AMD+Ryzen+9+5950X+16-Core
+data\processed\cpu_ml_targets.csv,descproc,str,471,0,63,Intel Core i9-10980XE | Intel Core i9-7980XE | AMD Ryzen 9 5950X 16-Core
+data\processed\cpu_ml_targets.csv,percentile,str,471,0,93,64th | 61st | 59th
+data\processed\cpu_ml_targets.csv,nbproc,int64,471,0,60,19 | 4 | 56
+data\processed\cpu_ml_targets.csv,perf,str,471,0,426,0.99 +/- 0.02 | 0.99 | 1.08 +/- 0.01
+data\processed\cpu_ml_targets.csv,suite,str,471,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\cpu_ml_targets.csv,category,str,471,0,5,Scientific | Rendering | Development
+data\processed\cpu_ml_targets.csv,performance,float64,471,0,359,0.99 | 1.08 | 1.14
+data\processed\cpu_ml_targets.csv,sample_count,int64,471,0,60,19 | 4 | 56
+data\processed\cpu_ml_targets.csv,cpu_key,str,471,0,63,INTEL_10980XE | INTEL_7980XE | AMD_5950X
+data\processed\cpu_ml_targets.csv,cpu_model,str,471,0,63,Intel Core 10980XE | Intel Core i9-7980XE | AMD Ryzen 9 5950X 16-Core
+data\processed\cpu_ml_targets.csv,spec_name,str,471,0,63,Intel® Core™ i9-10980XE Extreme Edition Processor | Intel® Core™ i9-7980XE Extreme Edition Processor | AMD Ryzen™ 9 5950X
+data\processed\cpu_ml_targets.csv,manufacturer,str,471,0,2,Intel | AMD
+data\processed\cpu_ml_targets.csv,cores,float64,471,0,8,18.0 | 16.0 | 10.0
+data\processed\cpu_ml_targets.csv,threads,float64,471,0,9,36.0 | 32.0 | 20.0
+data\processed\cpu_ml_targets.csv,platform,str,471,0,2,Desktop | Boxed Processor
+data\processed\cpu_ml_targets.csv,base_clock_ghz,float64,471,0,16,3.0 | 2.6 | 3.4
+data\processed\cpu_ml_targets.csv,boost_clock_ghz,float64,451,20,17,4.6 | 4.2 | 4.9
+data\processed\cpu_ml_targets.csv,reported_tdp_w,float64,471,0,15,165.0 | 105.0 | 125.0
+data\processed\cpu_ml_targets.csv,cache_raw,str,471,0,18,24.75 MB Intel® Smart Cache | 24.75 MB | 64MB
+data\processed\cpu_ml_targets.csv,cache_type,str,471,0,2,Intel reported cache | AMD L3
+data\processed\cpu_ml_targets.csv,unit,str,471,0,5,days/ns | Seconds | FPS
+data\processed\cpu_ml_targets.csv,direction,str,471,0,2,LOWER | HIGHER
+data\processed\cpu_ml_targets.csv,log_performance,float64,471,0,359,-0.01005033585350145 | 0.0769610411361284 | 0.131028262406404
+data\processed\cpu_ml_targets.csv,ml_target,float64,471,0,387,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+data\processed\cpu_test.csv,Unnamed: 0,int64,102,0,82,55 | 87 | 93
+data\processed\cpu_test.csv,idproc,str,102,0,13,/s/Intel+Core+i9-7980XE | /s/AMD+Ryzen+7+5800X+8-Core | /s/Intel+Core+i9-9900K
+data\processed\cpu_test.csv,descproc,str,102,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+data\processed\cpu_test.csv,percentile,str,102,0,60,64th | 39th | 36th
+data\processed\cpu_test.csv,nbproc,int64,102,0,33,4 | 19 | 6
+data\processed\cpu_test.csv,perf,str,102,0,100,0.99 | 1.88 +/- 0.12 | 2.03 +/- 0.11
+data\processed\cpu_test.csv,suite,str,102,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\cpu_test.csv,category,str,102,0,5,Scientific | Rendering | Development
+data\processed\cpu_test.csv,performance,float64,102,0,98,0.99 | 1.88 | 2.03
+data\processed\cpu_test.csv,sample_count,int64,102,0,33,4 | 19 | 6
+data\processed\cpu_test.csv,cpu_key,str,102,0,13,INTEL_7980XE | AMD_5800X | INTEL_9900K
+data\processed\cpu_test.csv,cpu_model,str,102,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+data\processed\cpu_test.csv,spec_name,str,102,0,13,Intel® Core™ i9-7980XE Extreme Edition Processor | AMD Ryzen™ 7 5800X | Intel® Core™ i9-9900K Processor
+data\processed\cpu_test.csv,manufacturer,str,102,0,2,Intel | AMD
+data\processed\cpu_test.csv,cores,float64,102,0,5,18.0 | 8.0 | 6.0
+data\processed\cpu_test.csv,threads,float64,102,0,5,36.0 | 16.0 | 6.0
+data\processed\cpu_test.csv,platform,str,102,0,2,Desktop | Boxed Processor
+data\processed\cpu_test.csv,base_clock_ghz,float64,102,0,8,2.6 | 3.8 | 3.6
+data\processed\cpu_test.csv,boost_clock_ghz,float64,87,15,8,4.2 | 4.7 | 5.0
+data\processed\cpu_test.csv,reported_tdp_w,float64,102,0,6,165.0 | 105.0 | 95.0
+data\processed\cpu_test.csv,cache_raw,str,102,0,10,24.75 MB | 32MB | 16 MB Intel® Smart Cache
+data\processed\cpu_test.csv,cache_type,str,102,0,2,Intel reported cache | AMD L3
+data\processed\cpu_test.csv,unit,str,102,0,5,days/ns | Seconds | FPS
+data\processed\cpu_test.csv,direction,str,102,0,2,LOWER | HIGHER
+data\processed\cpu_test.csv,log_performance,float64,102,0,98,-0.01005033585350145 | 0.6312717768418578 | 0.7080357930536959
+data\processed\cpu_test.csv,ml_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+data\processed\cpu_train.csv,Unnamed: 0,int64,369,0,179,54 | 57 | 58
+data\processed\cpu_train.csv,idproc,str,369,0,50,/s/Intel+Core+i9-10980XE | /s/AMD+Ryzen+9+5950X+16-Core | /s/AMD+Ryzen+9+3950X+16-Core
+data\processed\cpu_train.csv,descproc,str,369,0,50,Intel Core i9-10980XE | AMD Ryzen 9 5950X 16-Core | AMD Ryzen 9 3950X 16-Core
+data\processed\cpu_train.csv,percentile,str,369,0,93,64th | 61st | 59th
+data\processed\cpu_train.csv,nbproc,int64,369,0,55,19 | 56 | 11
+data\processed\cpu_train.csv,perf,str,369,0,338,0.99 +/- 0.02 | 1.08 +/- 0.01 | 1.14 +/- 0.03
+data\processed\cpu_train.csv,suite,str,369,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\cpu_train.csv,category,str,369,0,5,Scientific | Rendering | Development
+data\processed\cpu_train.csv,performance,float64,369,0,294,0.99 | 1.08 | 1.14
+data\processed\cpu_train.csv,sample_count,int64,369,0,55,19 | 56 | 11
+data\processed\cpu_train.csv,cpu_key,str,369,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+data\processed\cpu_train.csv,cpu_model,str,369,0,50,Intel Core 10980XE | AMD Ryzen 9 5950X 16-Core | AMD Ryzen 9 3950X 16-Core
+data\processed\cpu_train.csv,spec_name,str,369,0,50,Intel® Core™ i9-10980XE Extreme Edition Processor | AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X
+data\processed\cpu_train.csv,manufacturer,str,369,0,2,Intel | AMD
+data\processed\cpu_train.csv,cores,float64,369,0,8,18.0 | 16.0 | 10.0
+data\processed\cpu_train.csv,threads,float64,369,0,9,36.0 | 32.0 | 20.0
+data\processed\cpu_train.csv,platform,str,369,0,2,Desktop | Boxed Processor
+data\processed\cpu_train.csv,base_clock_ghz,float64,369,0,14,3.0 | 3.4 | 3.5
+data\processed\cpu_train.csv,boost_clock_ghz,float64,364,5,17,4.6 | 4.9 | 4.7
+data\processed\cpu_train.csv,reported_tdp_w,float64,369,0,14,165.0 | 105.0 | 125.0
+data\processed\cpu_train.csv,cache_raw,str,369,0,16,24.75 MB Intel® Smart Cache | 64MB | 20 MB Intel® Smart Cache
+data\processed\cpu_train.csv,cache_type,str,369,0,2,Intel reported cache | AMD L3
+data\processed\cpu_train.csv,unit,str,369,0,5,days/ns | Seconds | FPS
+data\processed\cpu_train.csv,direction,str,369,0,2,LOWER | HIGHER
+data\processed\cpu_train.csv,log_performance,float64,369,0,294,-0.01005033585350145 | 0.0769610411361284 | 0.131028262406404
+data\processed\cpu_train.csv,ml_target,float64,369,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+data\processed\cpu_workload_coverage.csv,cpu_key,str,35,0,35,INTEL_10980XE | AMD_3900XT | INTEL_7960X
+data\processed\cpu_workload_coverage.csv,cpu_model,str,35,0,35,Intel Core 10980XE | AMD Ryzen 3900XT | Intel Core 7960X
+data\processed\cpu_workload_coverage.csv,suite_count,int64,35,0,9,7 | 11 | 6
+data\processed\cpu_workload_coverage.csv,category_count,int64,35,0,4,4 | 5 | 3
+data\processed\existing_cpu_benchmark_coverage.csv,suite,str,266,0,266,pts-asmfish | pts-build2 | pts-rnnoise
+data\processed\existing_cpu_benchmark_coverage.csv,records,int64,266,0,34,34 | 33 | 32
+data\processed\existing_cpu_benchmark_coverage.csv,matched_processors,int64,266,0,34,34 | 33 | 32
+data\processed\expanded_benchmark_statistics.csv,category,str,11,0,5,Compression | Development | Media
+data\processed\expanded_benchmark_statistics.csv,suite,str,11,0,11,pts-compress-7zip | pts-compress-pbzip2 | pts-build-gcc
+data\processed\expanded_benchmark_statistics.csv,records,int64,11,0,10,55 | 38 | 16
+data\processed\expanded_benchmark_statistics.csv,unique_cpus,int64,11,0,10,55 | 38 | 16
+data\processed\expanded_benchmark_statistics.csv,min_performance,float64,11,0,11,8955.0 | 2.0 | 648.0
+data\processed\expanded_benchmark_statistics.csv,median_performance,float64,11,0,11,35839.0 | 5.0 | 982.0
+data\processed\expanded_benchmark_statistics.csv,max_performance,float64,11,0,11,100276.0 | 13.0 | 2110.0
+data\processed\expanded_benchmark_statistics.csv,min_samples,int64,11,0,2,5 | 3
+data\processed\expanded_benchmark_statistics.csv,max_samples,int64,11,0,11,144 | 53 | 14
+data\processed\expanded_uncertainty_coverage.csv,suite,str,11,0,11,pts-build-gcc | pts-build-linux-kernel | pts-build-llvm
+data\processed\expanded_uncertainty_coverage.csv,records,int64,11,0,10,16 | 19 | 36
+data\processed\expanded_uncertainty_coverage.csv,uncertainty_records,int64,11,0,10,14 | 15 | 31
+data\processed\ml_test_features.csv,cores,float64,102,0,5,18.0 | 8.0 | 6.0
+data\processed\ml_test_features.csv,threads,float64,102,0,5,36.0 | 16.0 | 6.0
+data\processed\ml_test_features.csv,base_clock_ghz,float64,102,0,8,2.6 | 3.8 | 3.6
+data\processed\ml_test_features.csv,boost_clock_ghz,float64,87,15,8,4.2 | 4.7 | 5.0
+data\processed\ml_test_features.csv,reported_tdp_w,float64,102,0,6,165.0 | 105.0 | 95.0
+data\processed\ml_test_features.csv,manufacturer,str,102,0,2,Intel | AMD
+data\processed\ml_test_features.csv,suite,str,102,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\ml_test_features.csv,cpu_key,str,102,0,13,INTEL_7980XE | AMD_5800X | INTEL_9900K
+data\processed\ml_test_features.csv,ml_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+data\processed\ml_test_processed.csv,numeric__cores,float64,102,0,5,2.8623295932091253 | 0.13594957283182216 | -0.40932643124363843
+data\processed\ml_test_processed.csv,numeric__threads,float64,102,0,5,2.707458025412442 | 0.2029405739780195 | -1.0493181517391916
+data\processed\ml_test_processed.csv,numeric__base_clock_ghz,float64,102,0,8,-2.669900874533151 | 0.6491112176714513 | 0.09594253563735153
+data\processed\ml_test_processed.csv,numeric__boost_clock_ghz,float64,102,0,8,-0.3376042816602266 | 0.7344781618219037 | 1.3777276279111816
+data\processed\ml_test_processed.csv,numeric__reported_tdp_w,float64,102,0,6,2.5448134714420636 | 0.37069924193300363 | 0.008346870348160307
+data\processed\ml_test_processed.csv,categorical__manufacturer_AMD,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__manufacturer_Intel,float64,102,0,2,1.0 | 0.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-build-gcc,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-build-linux-kernel,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-build-llvm,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-c-ray,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-compress-7zip,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-compress-pbzip2,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-namd,float64,102,0,2,1.0 | 0.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-numpy,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-povray,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-x264,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,categorical__suite_pts-x265,float64,102,0,2,0.0 | 1.0
+data\processed\ml_test_processed.csv,cpu_key,str,102,0,13,INTEL_7980XE | AMD_5800X | INTEL_9900K
+data\processed\ml_test_processed.csv,ml_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+data\processed\ml_train_features.csv,cores,float64,369,0,8,18.0 | 16.0 | 10.0
+data\processed\ml_train_features.csv,threads,float64,369,0,9,36.0 | 32.0 | 20.0
+data\processed\ml_train_features.csv,base_clock_ghz,float64,369,0,14,3.0 | 3.4 | 3.5
+data\processed\ml_train_features.csv,boost_clock_ghz,float64,364,5,17,4.6 | 4.9 | 4.7
+data\processed\ml_train_features.csv,reported_tdp_w,float64,369,0,14,165.0 | 105.0 | 125.0
+data\processed\ml_train_features.csv,manufacturer,str,369,0,2,Intel | AMD
+data\processed\ml_train_features.csv,suite,str,369,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\ml_train_features.csv,cpu_key,str,369,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+data\processed\ml_train_features.csv,ml_target,float64,369,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+data\processed\ml_train_processed.csv,numeric__cores,float64,369,0,8,2.8623295932091253 | 2.3170535891336645 | 0.6812255769072828
+data\processed\ml_train_processed.csv,numeric__threads,float64,369,0,9,2.707458025412442 | 2.2065545351255573 | 0.703844064264904
+data\processed\ml_train_processed.csv,numeric__base_clock_ghz,float64,369,0,14,-1.5635635104649503 | -0.45722614639674947 | -0.18064180537969896
+data\processed\ml_train_processed.csv,numeric__boost_clock_ghz,float64,369,0,17,0.5200616731254766 | 1.1633111392147564 | 0.7344781618219037
+data\processed\ml_train_processed.csv,numeric__reported_tdp_w,float64,369,0,14,2.5448134714420636 | 0.37069924193300363 | 1.0954039851026902
+data\processed\ml_train_processed.csv,categorical__manufacturer_AMD,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__manufacturer_Intel,float64,369,0,2,1.0 | 0.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-build-gcc,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-build-linux-kernel,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-build-llvm,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-c-ray,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-compress-7zip,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-compress-pbzip2,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-namd,float64,369,0,2,1.0 | 0.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-numpy,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-povray,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-x264,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,categorical__suite_pts-x265,float64,369,0,2,0.0 | 1.0
+data\processed\ml_train_processed.csv,cpu_key,str,369,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+data\processed\ml_train_processed.csv,ml_target,float64,369,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+data\processed\selected_workload_candidates.csv,Unnamed: 0,int64,267,0,168,54 | 66 | 71
+data\processed\selected_workload_candidates.csv,idproc,str,267,0,35,/s/Intel+Core+i9-10980XE | /s/Intel+Core+i9-10900K | /s/Intel+Core+i9-11900K
+data\processed\selected_workload_candidates.csv,descproc,str,267,0,35,Intel Core i9-10980XE | Intel Core i9-10900K | Intel Core i9-11900K
+data\processed\selected_workload_candidates.csv,percentile,str,267,0,87,64th | 55th | 50th
+data\processed\selected_workload_candidates.csv,nbproc,int64,267,0,34,19 | 24 | 17
+data\processed\selected_workload_candidates.csv,perf,str,267,0,257,0.99 +/- 0.02 | 1.24 +/- 0.03 | 1.30 +/- 0.01
+data\processed\selected_workload_candidates.csv,suite,str,267,0,11,pts-namd | pts-c-ray | pts-build-gcc
+data\processed\selected_workload_candidates.csv,cpu_key,str,267,0,35,INTEL_10980XE | INTEL_10900K | INTEL_11900K
+data\processed\selected_workload_candidates.csv,cpu_model,str,267,0,35,Intel Core 10980XE | Intel Core 10900K | Intel Core 11900K
+data\processed\selected_workload_candidates.csv,category,str,267,0,5,Scientific | Rendering | Development
+data\processed\workload_candidate_coverage.csv,category,str,16,0,5,Software Development | Rendering | Compression
+data\processed\workload_candidate_coverage.csv,suite,str,16,0,16,pts-build-llvm | pts-build-gcc | pts-build-linux-kernel
+data\processed\workload_candidate_coverage.csv,all_processors,int64,16,0,14,79 | 38 | 50
+data\processed\workload_candidate_coverage.csv,existing_cpus,int64,16,0,13,29 | 12 | 13
+data\processed\workload_candidate_coverage.csv,matching_records,int64,16,0,13,29 | 12 | 13
+results\all_models_oof_predictions.csv,model,str,1845,0,5,Median Baseline | Linear Regression | Ridge Regression
+results\all_models_oof_predictions.csv,cpu_key,str,1845,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+results\all_models_oof_predictions.csv,suite,str,1845,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\all_models_oof_predictions.csv,actual_target,float64,1845,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+results\all_models_oof_predictions.csv,predicted_target,float64,1845,0,1516,-1.0577902941478545 | -1.000523737125912 | -0.9409524095397006
+results\all_models_oof_predictions.csv,actual_performance,float64,1845,0,294,0.99 | 1.08 | 1.14
+results\all_models_oof_predictions.csv,predicted_performance,float64,1845,0,1516,2.88 | 2.719705866449532 | 2.562420730481238
+results\all_models_oof_predictions.csv,category,str,1845,0,5,Scientific | Rendering | Development
+results\all_models_oof_predictions.csv,unit,str,1845,0,5,days/ns | Seconds | FPS
+results\all_models_oof_predictions.csv,direction,str,1845,0,2,LOWER | HIGHER
+results\all_models_oof_predictions.csv,fold,int64,1845,0,5,5 | 2 | 3
+results\all_models_oof_predictions.csv,log_error,float64,1845,0,1817,-1.0678406300013559 | -0.9235626959897836 | -0.8099241471332966
+results\all_models_oof_predictions.csv,absolute_log_error,float64,1845,0,1815,1.0678406300013559 | 0.9235626959897836 | 0.8099241471332966
+results\all_models_oof_predictions.csv,squared_log_error,float64,1845,0,1815,1.1402836110816925 | 0.8529680534239173 | 0.655977124109598
+results\all_models_oof_predictions.csv,absolute_percentage_error,float64,1845,0,1818,190.9090909090909 | 151.82461726384554 | 124.77374828782793
+results\all_models_test_predictions.csv,Unnamed: 0,int64,510,0,82,55 | 87 | 93
+results\all_models_test_predictions.csv,idproc,str,510,0,13,/s/Intel+Core+i9-7980XE | /s/AMD+Ryzen+7+5800X+8-Core | /s/Intel+Core+i9-9900K
+results\all_models_test_predictions.csv,descproc,str,510,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+results\all_models_test_predictions.csv,percentile,str,510,0,60,64th | 39th | 36th
+results\all_models_test_predictions.csv,nbproc,int64,510,0,33,4 | 19 | 6
+results\all_models_test_predictions.csv,perf,str,510,0,100,0.99 | 1.88 +/- 0.12 | 2.03 +/- 0.11
+results\all_models_test_predictions.csv,suite,str,510,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\all_models_test_predictions.csv,performance,float64,510,0,98,0.99 | 1.88 | 2.03
+results\all_models_test_predictions.csv,sample_count,int64,510,0,33,4 | 19 | 6
+results\all_models_test_predictions.csv,cpu_key,str,510,0,13,INTEL_7980XE | AMD_5800X | INTEL_9900K
+results\all_models_test_predictions.csv,cpu_model,str,510,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+results\all_models_test_predictions.csv,spec_name,str,510,0,13,Intel® Core™ i9-7980XE Extreme Edition Processor | AMD Ryzen™ 7 5800X | Intel® Core™ i9-9900K Processor
+results\all_models_test_predictions.csv,manufacturer,str,510,0,2,Intel | AMD
+results\all_models_test_predictions.csv,cores,float64,510,0,5,18.0 | 8.0 | 6.0
+results\all_models_test_predictions.csv,threads,float64,510,0,5,36.0 | 16.0 | 6.0
+results\all_models_test_predictions.csv,platform,str,510,0,2,Desktop | Boxed Processor
+results\all_models_test_predictions.csv,base_clock_ghz,float64,510,0,8,2.6 | 3.8 | 3.6
+results\all_models_test_predictions.csv,boost_clock_ghz,float64,435,75,8,4.2 | 4.7 | 5.0
+results\all_models_test_predictions.csv,reported_tdp_w,float64,510,0,6,165.0 | 105.0 | 95.0
+results\all_models_test_predictions.csv,cache_raw,str,510,0,10,24.75 MB | 32MB | 16 MB Intel® Smart Cache
+results\all_models_test_predictions.csv,cache_type,str,510,0,2,Intel reported cache | AMD L3
+results\all_models_test_predictions.csv,log_performance,float64,510,0,98,-0.01005033585350145 | 0.6312717768418578 | 0.7080357930536959
+results\all_models_test_predictions.csv,ml_target,float64,510,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+results\all_models_test_predictions.csv,model,str,510,0,5,Median Baseline | Linear Regression | Ridge Regression
+results\all_models_test_predictions.csv,actual_target,float64,510,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+results\all_models_test_predictions.csv,predicted_target,float64,510,0,419,-1.0543120297715298 | -4.59511985013459 | -6.889549308257997
+results\all_models_test_predictions.csv,actual_performance,float64,510,0,98,0.99 | 1.88 | 2.03
+results\all_models_test_predictions.csv,predicted_performance,float64,510,0,419,2.87 | 98.99999999999999 | 981.958756771383
+results\all_models_test_predictions.csv,is_selected_model,bool,510,0,2,False | True
+results\all_models_test_predictions.csv,category,str,510,0,5,Scientific | Rendering | Development
+results\all_models_test_predictions.csv,unit,str,510,0,5,days/ns | Seconds | FPS
+results\all_models_test_predictions.csv,direction,str,510,0,2,LOWER | HIGHER
+results\all_models_test_predictions.csv,log_error,float64,510,0,507,-1.0643623656250312 | -0.42304025292967207 | -0.3462762367178339
+results\all_models_test_predictions.csv,absolute_log_error,float64,510,0,506,1.0643623656250312 | 0.42304025292967207 | 0.3462762367178339
+results\all_models_test_predictions.csv,squared_log_error,float64,510,0,506,1.1328672453589126 | 0.1789630555988009 | 0.11990723211546535
+results\all_models_test_predictions.csv,absolute_percentage_error,float64,510,0,508,189.89898989898992 | 52.659574468085125 | 41.37931034482761
+results\baseline_benchmark_metrics.csv,model,str,11,0,1,Median Baseline
+results\baseline_benchmark_metrics.csv,suite,str,11,0,11,pts-build-gcc | pts-build-linux-kernel | pts-build-llvm
+results\baseline_benchmark_metrics.csv,category,str,11,0,5,Development | Rendering | Compression
+results\baseline_benchmark_metrics.csv,train_records,int64,11,0,9,14 | 15 | 31
+results\baseline_benchmark_metrics.csv,test_records,int64,11,0,7,2 | 4 | 5
+results\baseline_benchmark_metrics.csv,MAE_log,float64,11,0,11,0.44145185792070896 | 0.6044772450597093 | 0.5623975199066462
+results\baseline_benchmark_metrics.csv,RMSE_log,float64,11,0,11,0.5461415799896029 | 0.7856080538398226 | 0.5839572067406683
+results\baseline_benchmark_metrics.csv,MAPE_percent,float64,11,0,11,33.05625784655121 | 38.375382868310304 | 45.323932199248745
+results\baseline_benchmark_metrics.csv,R2,float64,11,0,11,-0.530536837814364 | -1.4511962154332165 | -0.9522460483381268
+results\baseline_overall_metrics.csv,model,str,1,0,1,Median Baseline
+results\baseline_overall_metrics.csv,MAE_log,float64,1,0,1,0.5549574004427185
+results\baseline_overall_metrics.csv,RMSE_log,float64,1,0,1,0.6631253006979985
+results\baseline_overall_metrics.csv,MAPE_percent,float64,1,0,1,59.98423303291749
+results\baseline_overall_metrics.csv,Macro_MAPE_percent,float64,1,0,1,56.10196931028236
+results\baseline_overall_metrics.csv,test_records,int64,1,0,1,102
+results\baseline_overall_metrics.csv,test_cpus,int64,1,0,1,13
+results\baseline_predictions.csv,Unnamed: 0,int64,102,0,82,12 | 35 | 24
+results\baseline_predictions.csv,idproc,str,102,0,13,/s/AMD+Ryzen+7+5800X+8-Core | /s/Intel+Core+i7-4770K | /s/AMD+Ryzen+7+3700X+8-Core
+results\baseline_predictions.csv,descproc,str,102,0,13,AMD Ryzen 7 5800X 8-Core | Intel Core i7-4770K | AMD Ryzen 7 3700X 8-Core
+results\baseline_predictions.csv,percentile,str,102,0,60,65th | 12th | 59th
+results\baseline_predictions.csv,nbproc,int64,102,0,33,4 | 7 | 3
+results\baseline_predictions.csv,perf,str,102,0,100,871 +/- 2 | 2106 +/- 15 | 79 +/- 9
+results\baseline_predictions.csv,suite,str,102,0,11,pts-build-gcc | pts-build-linux-kernel | pts-build-llvm
+results\baseline_predictions.csv,category,str,102,0,5,Development | Rendering | Compression
+results\baseline_predictions.csv,performance,float64,102,0,98,871.0 | 2106.0 | 79.0
+results\baseline_predictions.csv,sample_count,int64,102,0,33,4 | 7 | 3
+results\baseline_predictions.csv,cpu_key,str,102,0,13,AMD_5800X | INTEL_4770K | AMD_3700X
+results\baseline_predictions.csv,cpu_model,str,102,0,13,AMD Ryzen 7 5800X 8-Core | Intel Core 4770K | AMD Ryzen 7 3700X 8-Core
+results\baseline_predictions.csv,spec_name,str,102,0,13,AMD Ryzen™ 7 5800X | Intel® Core™ i7-4770K Processor | AMD Ryzen™ 7 3700X
+results\baseline_predictions.csv,manufacturer,str,102,0,2,AMD | Intel
+results\baseline_predictions.csv,cores,float64,102,0,5,8.0 | 4.0 | 6.0
+results\baseline_predictions.csv,threads,float64,102,0,5,16.0 | 8.0 | 6.0
+results\baseline_predictions.csv,platform,str,102,0,2,Boxed Processor | Desktop
+results\baseline_predictions.csv,base_clock_ghz,float64,102,0,8,3.8 | 3.5 | 3.6
+results\baseline_predictions.csv,boost_clock_ghz,float64,87,15,8,4.7 | 3.9 | 4.4
+results\baseline_predictions.csv,reported_tdp_w,float64,102,0,6,105.0 | 84.0 | 65.0
+results\baseline_predictions.csv,cache_raw,str,102,0,10,32MB | 8 MB Intel® Smart Cache | 4MB
+results\baseline_predictions.csv,cache_type,str,102,0,2,AMD L3 | Intel reported cache
+results\baseline_predictions.csv,unit,str,102,0,5,Seconds | MIPS | days/ns
+results\baseline_predictions.csv,direction,str,102,0,2,LOWER | HIGHER
+results\baseline_predictions.csv,log_performance,float64,102,0,98,6.769641976852503 | 7.652545692693921 | 4.3694478524670215
+results\baseline_predictions.csv,ml_target,float64,102,0,100,-6.769641976852503 | -7.652545692693921 | -4.3694478524670215
+results\baseline_predictions.csv,model,str,102,0,1,Median Baseline
+results\baseline_predictions.csv,predicted_target,float64,102,0,11,-6.889549308257997 | -4.30406509320417 | -6.8679744089702925
+results\baseline_predictions.csv,predicted_performance,float64,102,0,11,981.958756771383 | 74.00000000000003 | 961.0
+results\baseline_predictions.csv,absolute_percentage_error,float64,102,0,100,12.739237287185192 | 53.37327840591723 | 6.329113924050597
+results\cv_benchmark_metrics.csv,model,str,55,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\cv_benchmark_metrics.csv,category,str,55,0,5,Compression | Development | Media
+results\cv_benchmark_metrics.csv,suite,str,55,0,11,pts-compress-7zip | pts-compress-pbzip2 | pts-build-gcc
+results\cv_benchmark_metrics.csv,records,int64,55,0,9,43 | 27 | 14
+results\cv_benchmark_metrics.csv,unique_cpus,int64,55,0,9,43 | 27 | 14
+results\cv_benchmark_metrics.csv,MAE_log,float64,55,0,55,0.1554887362349668 | 0.1372406470974235 | 0.13133857153902792
+results\cv_benchmark_metrics.csv,MAPE_percent,float64,55,0,55,15.485688482626497 | 14.179098237035449 | 12.241293353197177
+results\cv_benchmark_metrics.csv,RMSE_log,float64,55,0,55,0.1920377203891153 | 0.17141728265731687 | 0.17345390734379879
+results\cv_fold_metrics.csv,model,str,25,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\cv_fold_metrics.csv,fold,int64,25,0,5,1 | 2 | 3
+results\cv_fold_metrics.csv,records,int64,25,0,3,75 | 74 | 72
+results\cv_fold_metrics.csv,unique_cpus,int64,25,0,1,10
+results\cv_fold_metrics.csv,MAE_log,float64,25,0,25,0.13312145089058647 | 0.1393325046031434 | 0.14689144160546083
+results\cv_fold_metrics.csv,MAPE_percent,float64,25,0,25,13.01001507744452 | 13.861346819442115 | 14.892590667380311
+results\cv_fold_metrics.csv,RMSE_log,float64,25,0,25,0.18402402821061908 | 0.1665971964196008 | 0.18287194006007665
+results\cv_model_stability.csv,model,str,5,0,5,Gradient Boosting | Ridge Regression | Linear Regression
+results\cv_model_stability.csv,mean_fold_MAE,float64,5,0,5,0.14419203754546844 | 0.1692131581248127 | 0.17005850505764375
+results\cv_model_stability.csv,std_fold_MAE,float64,5,0,5,0.019531667101111583 | 0.018460010788238442 | 0.018187427693802494
+results\cv_model_stability.csv,min_fold_MAE,float64,5,0,5,0.12546022159981973 | 0.14928112303041552 | 0.1506207676644948
+results\cv_model_stability.csv,max_fold_MAE,float64,5,0,5,0.17615456902833165 | 0.19163621481188153 | 0.1924196760388005
+results\cv_model_stability.csv,mean_fold_MAPE,float64,5,0,5,14.472399739431228 | 17.176403463504084 | 17.293979579733524
+results\cv_model_stability.csv,std_fold_MAPE,float64,5,0,5,2.340909316819529 | 2.0293722594782206 | 2.0040536677896434
+results\cv_vs_test_comparison.csv,model,str,5,0,5,Gradient Boosting | Ridge Regression | Linear Regression
+results\cv_vs_test_comparison.csv,MAE_log_CV,float64,5,0,5,0.14414740503930346 | 0.16921682070053345 | 0.17006009737046585
+results\cv_vs_test_comparison.csv,RMSE_log_CV,float64,5,0,5,0.18782151789008322 | 0.22309230214601547 | 0.22489382052209236
+results\cv_vs_test_comparison.csv,MAPE_percent_CV,float64,5,0,5,14.466159179762164 | 17.178764770128474 | 17.296356597124472
+results\cv_vs_test_comparison.csv,Macro_MAPE_percent_CV,float64,5,0,5,14.170603048617306 | 16.585226067358825 | 16.70847949029061
+results\cv_vs_test_comparison.csv,MAE_log_Test,float64,5,0,5,0.14627723670705647 | 0.24994907989927947 | 0.2509173028461301
+results\cv_vs_test_comparison.csv,RMSE_log_Test,float64,5,0,5,0.18740766402735823 | 0.3370076601851314 | 0.3382350795684427
+results\cv_vs_test_comparison.csv,MAPE_percent_Test,float64,5,0,5,14.888370054026275 | 25.887766674294028 | 26.01905837144304
+results\cv_vs_test_comparison.csv,Macro_MAPE_percent_Test,float64,5,0,5,14.231193089068107 | 24.128576512405512 | 24.46178179684785
+results\cv_vs_test_comparison.csv,MAPE_gap_percentage_points,float64,5,0,5,0.4222108742641115 | 8.709001904165554 | 8.722701774318569
+results\cv_vs_test_comparison.csv,MAE_generalization_gap,float64,5,0,5,0.0021298316677530182 | 0.08073225919874602 | 0.08085720547566427
+results\cv_workload_metrics.csv,model,str,25,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\cv_workload_metrics.csv,category,str,25,0,5,Compression | Development | Media
+results\cv_workload_metrics.csv,records,int64,25,0,4,70 | 60 | 84
+results\cv_workload_metrics.csv,unique_cpus,int64,25,0,4,45 | 35 | 48
+results\cv_workload_metrics.csv,MAE_log,float64,25,0,25,0.14845018756762868 | 0.14569832875146638 | 0.16457320728410674
+results\cv_workload_metrics.csv,MAPE_percent,float64,25,0,25,14.981717959327092 | 13.662826245461039 | 17.073105531695838
+results\cv_workload_metrics.csv,RMSE_log,float64,25,0,25,0.18435756366654 | 0.1995115153039626 | 0.21652079890972153
+results\cv_workload_metrics.csv,Macro_MAPE_percent,float64,25,0,25,14.832393359830974 | 13.368110168287876 | 16.838880400120395
+results\cv_workload_metrics.csv,Macro_MAE_log,float64,25,0,25,0.14636469166619515 | 0.142827867707458 | 0.16254788432065756
+results\error_analysis_all_predictions.csv,Unnamed: 0,int64,102,0,82,55 | 87 | 93
+results\error_analysis_all_predictions.csv,idproc,str,102,0,13,/s/Intel+Core+i9-7980XE | /s/AMD+Ryzen+7+5800X+8-Core | /s/Intel+Core+i9-9900K
+results\error_analysis_all_predictions.csv,descproc,str,102,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+results\error_analysis_all_predictions.csv,percentile,str,102,0,60,64th | 39th | 36th
+results\error_analysis_all_predictions.csv,nbproc,int64,102,0,33,4 | 19 | 6
+results\error_analysis_all_predictions.csv,perf,str,102,0,100,0.99 | 1.88 +/- 0.12 | 2.03 +/- 0.11
+results\error_analysis_all_predictions.csv,suite,str,102,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\error_analysis_all_predictions.csv,performance,float64,102,0,98,0.99 | 1.88 | 2.03
+results\error_analysis_all_predictions.csv,sample_count,int64,102,0,33,4 | 19 | 6
+results\error_analysis_all_predictions.csv,cpu_key,str,102,0,13,INTEL_7980XE | AMD_5800X | INTEL_9900K
+results\error_analysis_all_predictions.csv,cpu_model,str,102,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+results\error_analysis_all_predictions.csv,spec_name,str,102,0,13,Intel® Core™ i9-7980XE Extreme Edition Processor | AMD Ryzen™ 7 5800X | Intel® Core™ i9-9900K Processor
+results\error_analysis_all_predictions.csv,manufacturer,str,102,0,2,Intel | AMD
+results\error_analysis_all_predictions.csv,cores,float64,102,0,5,18.0 | 8.0 | 6.0
+results\error_analysis_all_predictions.csv,threads,float64,102,0,5,36.0 | 16.0 | 6.0
+results\error_analysis_all_predictions.csv,platform,str,102,0,2,Desktop | Boxed Processor
+results\error_analysis_all_predictions.csv,base_clock_ghz,float64,102,0,8,2.6 | 3.8 | 3.6
+results\error_analysis_all_predictions.csv,boost_clock_ghz,float64,87,15,8,4.2 | 4.7 | 5.0
+results\error_analysis_all_predictions.csv,reported_tdp_w,float64,102,0,6,165.0 | 105.0 | 95.0
+results\error_analysis_all_predictions.csv,cache_raw,str,102,0,10,24.75 MB | 32MB | 16 MB Intel® Smart Cache
+results\error_analysis_all_predictions.csv,cache_type,str,102,0,2,Intel reported cache | AMD L3
+results\error_analysis_all_predictions.csv,log_performance,float64,102,0,98,-0.01005033585350145 | 0.6312717768418578 | 0.7080357930536959
+results\error_analysis_all_predictions.csv,ml_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+results\error_analysis_all_predictions.csv,model,str,102,0,1,Gradient Boosting
+results\error_analysis_all_predictions.csv,actual_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+results\error_analysis_all_predictions.csv,predicted_target,float64,102,0,102,-0.15325652369074572 | -0.7117840259877963 | -0.4509657610678962
+results\error_analysis_all_predictions.csv,actual_performance,float64,102,0,98,0.99 | 1.88 | 2.03
+results\error_analysis_all_predictions.csv,predicted_performance,float64,102,0,102,1.165623950752291 | 2.0376231906783984 | 1.5698275319547528
+results\error_analysis_all_predictions.csv,is_selected_model,bool,102,0,1,True
+results\error_analysis_all_predictions.csv,category,str,102,0,5,Scientific | Rendering | Development
+results\error_analysis_all_predictions.csv,unit,str,102,0,5,days/ns | Seconds | FPS
+results\error_analysis_all_predictions.csv,direction,str,102,0,2,LOWER | HIGHER
+results\error_analysis_all_predictions.csv,log_error,float64,102,0,102,-0.16330685954424717 | -0.08051224914593857 | 0.2570700319857997
+results\error_analysis_all_predictions.csv,absolute_log_error,float64,102,0,102,0.16330685954424717 | 0.08051224914593857 | 0.2570700319857997
+results\error_analysis_all_predictions.csv,squared_log_error,float64,102,0,102,0.026669130374204476 | 0.006482222262537687 | 0.06608500134518008
+results\error_analysis_all_predictions.csv,absolute_percentage_error,float64,102,0,102,17.739793005281918 | 8.384212270127579 | 22.66859448498754
+results\error_analysis_all_predictions.csv,signed_percentage_error,float64,102,0,102,17.739793005281918 | 8.384212270127579 | -22.66859448498754
+results\error_analysis_all_predictions.csv,prediction_bias_log,float64,102,0,102,-0.16330685954424717 | -0.08051224914593857 | 0.2570700319857997
+results\error_analysis_all_predictions.csv,boost_clock_status,str,102,0,2,Available | Missing - Imputed
+results\error_analysis_all_predictions.csv,prediction_direction,str,102,0,2,Underestimated | Overestimated
+results\error_analysis_benchmark_bias.csv,category,str,11,0,5,Media | Rendering | Compression
+results\error_analysis_benchmark_bias.csv,suite,str,11,0,11,pts-x264 | pts-povray | pts-c-ray
+results\error_analysis_benchmark_bias.csv,records,int64,11,0,7,11 | 12 | 9
+results\error_analysis_benchmark_bias.csv,unique_cpus,int64,11,0,7,11 | 12 | 9
+results\error_analysis_benchmark_bias.csv,MAE_log,float64,11,0,11,0.20259439437281826 | 0.1357208335368383 | 0.12445978721852116
+results\error_analysis_benchmark_bias.csv,MAPE_percent,float64,11,0,11,22.76843327549236 | 12.388086963958996 | 10.979535264729222
+results\error_analysis_benchmark_bias.csv,mean_bias_log,float64,11,0,11,0.10248477283282421 | 0.09438801875372282 | 0.08361487163633502
+results\error_analysis_benchmark_bias.csv,median_APE_percent,float64,11,0,11,16.75498472008317 | 9.580599188962127 | 7.114514165750357
+results\error_analysis_benchmark_bias.csv,max_APE_percent,float64,11,0,11,62.699466714507224 | 32.92943369506957 | 40.27526029839723
+results\error_analysis_benchmark_bias.csv,RMSE_log,float64,11,0,11,0.2378794366669004 | 0.1701489648168156 | 0.1907958644369518
+results\error_analysis_cpu.csv,cpu_key,str,13,0,13,INTEL_4130 | AMD_3400G | AMD_2400G
+results\error_analysis_cpu.csv,manufacturer,str,13,0,2,Intel | AMD
+results\error_analysis_cpu.csv,records,int64,13,0,6,7 | 9 | 8
+results\error_analysis_cpu.csv,unique_cpus,int64,13,0,1,1
+results\error_analysis_cpu.csv,MAE_log,float64,13,0,13,0.3776428081656688 | 0.2881525426285372 | 0.23320438810617303
+results\error_analysis_cpu.csv,MAPE_percent,float64,13,0,13,39.98509286682946 | 28.89744448842982 | 24.3716592777305
+results\error_analysis_cpu.csv,mean_bias_log,float64,13,0,13,0.3776428081656688 | 0.2881525426285372 | 0.23320438810617303
+results\error_analysis_cpu.csv,median_APE_percent,float64,13,0,13,37.996428459331064 | 27.4454663228704 | 18.983849808431167
+results\error_analysis_cpu.csv,max_APE_percent,float64,13,0,13,62.699466714507224 | 56.76887978947961 | 48.808704425307845
+results\error_analysis_cpu.csv,RMSE_log,float64,13,0,13,0.39198322739037555 | 0.2992171209497285 | 0.2484172610895359
+results\error_analysis_manufacturer.csv,manufacturer,str,2,0,2,AMD | Intel
+results\error_analysis_manufacturer.csv,records,int64,2,0,1,51
+results\error_analysis_manufacturer.csv,unique_cpus,int64,2,0,2,6 | 7
+results\error_analysis_manufacturer.csv,MAE_log,float64,2,0,2,0.15935483440465398 | 0.13319963900945897
+results\error_analysis_manufacturer.csv,MAPE_percent,float64,2,0,2,16.250539553281147 | 13.526200554771401
+results\error_analysis_manufacturer.csv,mean_bias_log,float64,2,0,2,0.07969048873276352 | 0.053620611475657345
+results\error_analysis_manufacturer.csv,median_APE_percent,float64,2,0,2,13.964078983335051 | 9.809398103107075
+results\error_analysis_manufacturer.csv,max_APE_percent,float64,2,0,2,56.76887978947961 | 62.699466714507224
+results\error_analysis_manufacturer.csv,RMSE_log,float64,2,0,2,0.19515094834867627 | 0.17933034442334245
+results\error_analysis_missing_boost.csv,boost_clock_status,str,2,0,2,Available | Missing - Imputed
+results\error_analysis_missing_boost.csv,records,int64,2,0,2,87 | 15
+results\error_analysis_missing_boost.csv,unique_cpus,int64,2,0,2,11 | 2
+results\error_analysis_missing_boost.csv,MAE_log,float64,2,0,2,0.1317709100372142 | 0.23041393139214167
+results\error_analysis_missing_boost.csv,MAPE_percent,float64,2,0,2,13.298733540873323 | 24.108261830313378
+results\error_analysis_missing_boost.csv,mean_bias_log,float64,2,0,2,0.03987241914379858 | 0.22199770967459911
+results\error_analysis_missing_boost.csv,median_APE_percent,float64,2,0,2,10.54464924559527 | 17.292680158898698
+results\error_analysis_missing_boost.csv,max_APE_percent,float64,2,0,2,56.76887978947961 | 62.699466714507224
+results\error_analysis_missing_boost.csv,RMSE_log,float64,2,0,2,0.16587724261985712 | 0.2814935087261014
+results\error_analysis_numpy_ranking.csv,Unnamed: 0,int64,13,0,13,11 | 0 | 28
+results\error_analysis_numpy_ranking.csv,idproc,str,13,0,13,/s/Intel+Core+i9-9900K | /s/AMD+Ryzen+7+5800X+8-Core | /s/AMD+Ryzen+7+3700X+8-Core
+results\error_analysis_numpy_ranking.csv,descproc,str,13,0,13,Intel Core i9-9900K | AMD Ryzen 7 5800X 8-Core | AMD Ryzen 7 3700X 8-Core
+results\error_analysis_numpy_ranking.csv,percentile,str,13,0,12,89th | 99th | 80th
+results\error_analysis_numpy_ranking.csv,nbproc,int64,13,0,6,10 | 32 | 3
+results\error_analysis_numpy_ranking.csv,perf,str,13,0,13,443 +/- 5 | 546 +/- 32 | 410 +/- 23
+results\error_analysis_numpy_ranking.csv,suite,str,13,0,1,pts-numpy
+results\error_analysis_numpy_ranking.csv,performance,float64,13,0,13,443.0 | 546.0 | 410.0
+results\error_analysis_numpy_ranking.csv,sample_count,int64,13,0,6,10 | 32 | 3
+results\error_analysis_numpy_ranking.csv,cpu_key,str,13,0,13,INTEL_9900K | AMD_5800X | AMD_3700X
+results\error_analysis_numpy_ranking.csv,cpu_model,str,13,0,13,Intel Core i9-9900K | AMD Ryzen 7 5800X 8-Core | AMD Ryzen 7 3700X 8-Core
+results\error_analysis_numpy_ranking.csv,spec_name,str,13,0,13,Intel® Core™ i9-9900K Processor | AMD Ryzen™ 7 5800X | AMD Ryzen™ 7 3700X
+results\error_analysis_numpy_ranking.csv,manufacturer,str,13,0,2,Intel | AMD
+results\error_analysis_numpy_ranking.csv,cores,float64,13,0,5,8.0 | 4.0 | 18.0
+results\error_analysis_numpy_ranking.csv,threads,float64,13,0,5,16.0 | 8.0 | 36.0
+results\error_analysis_numpy_ranking.csv,platform,str,13,0,2,Desktop | Boxed Processor
+results\error_analysis_numpy_ranking.csv,base_clock_ghz,float64,13,0,8,3.6 | 3.8 | 3.7
+results\error_analysis_numpy_ranking.csv,boost_clock_ghz,float64,11,2,8,5.0 | 4.7 | 4.4
+results\error_analysis_numpy_ranking.csv,reported_tdp_w,float64,13,0,6,95.0 | 105.0 | 65.0
+results\error_analysis_numpy_ranking.csv,cache_raw,str,13,0,10,16 MB Intel® Smart Cache | 32MB | 4MB
+results\error_analysis_numpy_ranking.csv,cache_type,str,13,0,2,Intel reported cache | AMD L3
+results\error_analysis_numpy_ranking.csv,log_performance,float64,13,0,13,6.093569770045136 | 6.302618975744905 | 6.016157159698354
+results\error_analysis_numpy_ranking.csv,ml_target,float64,13,0,13,6.093569770045136 | 6.302618975744905 | 6.016157159698354
+results\error_analysis_numpy_ranking.csv,model,str,13,0,1,Gradient Boosting
+results\error_analysis_numpy_ranking.csv,actual_target,float64,13,0,13,6.093569770045136 | 6.302618975744905 | 6.016157159698354
+results\error_analysis_numpy_ranking.csv,predicted_target,float64,13,0,13,6.17080893359965 | 6.052098531912015 | 6.049449434303337
+results\error_analysis_numpy_ranking.csv,actual_performance,float64,13,0,13,443.0 | 546.0 | 410.0
+results\error_analysis_numpy_ranking.csv,predicted_performance,float64,13,0,13,478.57308339573274 | 425.00397928835815 | 423.87959222623823
+results\error_analysis_numpy_ranking.csv,is_selected_model,bool,13,0,1,True
+results\error_analysis_numpy_ranking.csv,category,str,13,0,1,Scientific
+results\error_analysis_numpy_ranking.csv,unit,str,13,0,1,Score
+results\error_analysis_numpy_ranking.csv,direction,str,13,0,1,HIGHER
+results\error_analysis_numpy_ranking.csv,log_error,float64,13,0,13,0.07723916355451443 | -0.2505204438328903 | 0.03329227460498352
+results\error_analysis_numpy_ranking.csv,absolute_log_error,float64,13,0,13,0.07723916355451443 | 0.2505204438328903 | 0.03329227460498352
+results\error_analysis_numpy_ranking.csv,squared_log_error,float64,13,0,13,0.005965888386601031 | 0.06276049277822834 | 0.0011083755483736306
+results\error_analysis_numpy_ranking.csv,absolute_percentage_error,float64,13,0,13,8.030041398585269 | 22.160443353780558 | 3.3852663966434706
+results\error_analysis_numpy_ranking.csv,signed_percentage_error,float64,13,0,13,8.030041398585269 | -22.160443353780558 | 3.3852663966434706
+results\error_analysis_numpy_ranking.csv,prediction_bias_log,float64,13,0,13,0.07723916355451443 | -0.2505204438328903 | 0.03329227460498352
+results\error_analysis_numpy_ranking.csv,boost_clock_status,str,13,0,2,Available | Missing - Imputed
+results\error_analysis_numpy_ranking.csv,prediction_direction,str,13,0,2,Overestimated | Underestimated
+results\error_analysis_numpy_ranking.csv,actual_rank,int64,13,0,13,2 | 1 | 3
+results\error_analysis_numpy_ranking.csv,predicted_rank,int64,13,0,13,1 | 2 | 3
+results\error_analysis_numpy_ranking.csv,rank_difference,int64,13,0,6,-1 | 1 | 0
+results\error_analysis_thresholds.csv,error_threshold_percent,int64,6,0,6,5 | 10 | 15
+results\error_analysis_thresholds.csv,predictions_within_threshold,int64,6,0,6,25 | 46 | 63
+results\error_analysis_thresholds.csv,total_predictions,int64,6,0,1,102
+results\error_analysis_thresholds.csv,coverage_percent,float64,6,0,6,24.509803921568626 | 45.09803921568628 | 61.76470588235294
+results\error_analysis_worst_predictions.csv,Unnamed: 0,int64,10,0,10,163 | 194 | 154
+results\error_analysis_worst_predictions.csv,idproc,str,10,0,4,/s/Intel+Core+i3-4130 | /s/AMD+Ryzen+5+3400G | /s/AMD+Ryzen+5+2400G
+results\error_analysis_worst_predictions.csv,descproc,str,10,0,4,Intel Core i3-4130 | AMD Ryzen 5 3400G | AMD Ryzen 5 2400G
+results\error_analysis_worst_predictions.csv,percentile,str,10,0,9,17th | 48th | 7th
+results\error_analysis_worst_predictions.csv,nbproc,int64,10,0,8,4 | 9 | 3
+results\error_analysis_worst_predictions.csv,perf,str,10,0,10,15 | 19420 +/- 1180 | 2.8
+results\error_analysis_worst_predictions.csv,suite,str,10,0,5,pts-x264 | pts-compress-7zip | pts-x265
+results\error_analysis_worst_predictions.csv,performance,float64,10,0,10,15.0 | 19420.0 | 2.8
+results\error_analysis_worst_predictions.csv,sample_count,int64,10,0,8,4 | 9 | 3
+results\error_analysis_worst_predictions.csv,cpu_key,str,10,0,4,INTEL_4130 | AMD_3400G | AMD_2400G
+results\error_analysis_worst_predictions.csv,cpu_model,str,10,0,4,Intel Core 4130 | AMD Ryzen 3400G | AMD Ryzen 2400G
+results\error_analysis_worst_predictions.csv,spec_name,str,10,0,4,Intel® Core™ i3-4130 Processor | AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics | AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics
+results\error_analysis_worst_predictions.csv,manufacturer,str,10,0,2,Intel | AMD
+results\error_analysis_worst_predictions.csv,cores,float64,10,0,3,2.0 | 4.0 | 8.0
+results\error_analysis_worst_predictions.csv,threads,float64,10,0,3,4.0 | 8.0 | 16.0
+results\error_analysis_worst_predictions.csv,platform,str,10,0,2,Desktop | Boxed Processor
+results\error_analysis_worst_predictions.csv,base_clock_ghz,float64,10,0,3,3.4 | 3.7 | 3.6
+results\error_analysis_worst_predictions.csv,boost_clock_ghz,float64,5,5,3,4.2 | 3.9 | 4.3
+results\error_analysis_worst_predictions.csv,reported_tdp_w,float64,10,0,3,54.0 | 65.0 | 105.0
+results\error_analysis_worst_predictions.csv,cache_raw,str,10,0,3,3 MB Intel® Smart Cache | 4MB | 16MB
+results\error_analysis_worst_predictions.csv,cache_type,str,10,0,2,Intel reported cache | AMD L3
+results\error_analysis_worst_predictions.csv,log_performance,float64,10,0,10,2.70805020110221 | 9.874058741845316 | 1.0296194171811581
+results\error_analysis_worst_predictions.csv,ml_target,float64,10,0,10,2.70805020110221 | 9.874058741845316 | 1.0296194171811581
+results\error_analysis_worst_predictions.csv,model,str,10,0,1,Gradient Boosting
+results\error_analysis_worst_predictions.csv,actual_target,float64,10,0,10,2.70805020110221 | 9.874058741845316 | 1.0296194171811581
+results\error_analysis_worst_predictions.csv,predicted_target,float64,10,0,10,3.194784751610981 | 10.32366117334525 | 1.4525043877511399
+results\error_analysis_worst_predictions.csv,actual_performance,float64,10,0,10,15.0 | 19420.0 | 2.8
+results\error_analysis_worst_predictions.csv,predicted_performance,float64,10,0,10,24.404920007176084 | 30444.51645511694 | 4.273804387147333
+results\error_analysis_worst_predictions.csv,is_selected_model,bool,10,0,1,True
+results\error_analysis_worst_predictions.csv,category,str,10,0,4,Media | Compression | Rendering
+results\error_analysis_worst_predictions.csv,unit,str,10,0,4,FPS | MIPS | Seconds
+results\error_analysis_worst_predictions.csv,direction,str,10,0,2,HIGHER | LOWER
+results\error_analysis_worst_predictions.csv,log_error,float64,10,0,10,0.4867345505087708 | 0.44960243149993495 | 0.42288497056998176
+results\error_analysis_worst_predictions.csv,absolute_log_error,float64,10,0,10,0.4867345505087708 | 0.44960243149993495 | 0.42288497056998176
+results\error_analysis_worst_predictions.csv,squared_log_error,float64,10,0,10,0.23691052265897514 | 0.2021423464106537 | 0.17883169833397433
+results\error_analysis_worst_predictions.csv,absolute_percentage_error,float64,10,0,10,62.699466714507224 | 56.76887978947961 | 52.63587096954762
+results\error_analysis_worst_predictions.csv,signed_percentage_error,float64,10,0,10,62.699466714507224 | 56.76887978947961 | 52.63587096954762
+results\error_analysis_worst_predictions.csv,prediction_bias_log,float64,10,0,10,0.4867345505087708 | 0.44960243149993495 | 0.42288497056998176
+results\error_analysis_worst_predictions.csv,boost_clock_status,str,10,0,2,Missing - Imputed | Available
+results\error_analysis_worst_predictions.csv,prediction_direction,str,10,0,1,Overestimated
+results\feature_imputation_summary.csv,feature,str,5,0,5,cores | threads | base_clock_ghz
+results\feature_imputation_summary.csv,training_median,float64,5,0,5,6.0 | 12.0 | 3.6
+results\feature_missing_summary.csv,Unnamed: 0,str,7,0,7,cores | threads | base_clock_ghz
+results\feature_missing_summary.csv,train_missing,int64,7,0,2,0 | 5
+results\feature_missing_summary.csv,test_missing,int64,7,0,2,0 | 15
+results\final_cv_model_comparison.csv,rank,int64,5,0,5,1 | 2 | 3
+results\final_cv_model_comparison.csv,model,str,5,0,5,Gradient Boosting | Ridge Regression | Linear Regression
+results\final_cv_model_comparison.csv,MAE_log,float64,5,0,5,0.14414740503930346 | 0.16921682070053345 | 0.17006009737046585
+results\final_cv_model_comparison.csv,RMSE_log,float64,5,0,5,0.18782151789008322 | 0.22309230214601547 | 0.22489382052209236
+results\final_cv_model_comparison.csv,MAPE_percent,float64,5,0,5,14.466159179762164 | 17.178764770128474 | 17.296356597124472
+results\final_cv_model_comparison.csv,Macro_MAPE_percent,float64,5,0,5,14.170603048617306 | 16.585226067358825 | 16.70847949029061
+results\final_cv_model_comparison.csv,MAE_improvement_percent,float64,5,0,5,65.74883271752749 | 59.79203627535428 | 59.5916635369107
+results\final_model_test_predictions.csv,Unnamed: 0,int64,102,0,82,55 | 87 | 93
+results\final_model_test_predictions.csv,idproc,str,102,0,13,/s/Intel+Core+i9-7980XE | /s/AMD+Ryzen+7+5800X+8-Core | /s/Intel+Core+i9-9900K
+results\final_model_test_predictions.csv,descproc,str,102,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+results\final_model_test_predictions.csv,percentile,str,102,0,60,64th | 39th | 36th
+results\final_model_test_predictions.csv,nbproc,int64,102,0,33,4 | 19 | 6
+results\final_model_test_predictions.csv,perf,str,102,0,100,0.99 | 1.88 +/- 0.12 | 2.03 +/- 0.11
+results\final_model_test_predictions.csv,suite,str,102,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\final_model_test_predictions.csv,performance,float64,102,0,98,0.99 | 1.88 | 2.03
+results\final_model_test_predictions.csv,sample_count,int64,102,0,33,4 | 19 | 6
+results\final_model_test_predictions.csv,cpu_key,str,102,0,13,INTEL_7980XE | AMD_5800X | INTEL_9900K
+results\final_model_test_predictions.csv,cpu_model,str,102,0,13,Intel Core i9-7980XE | AMD Ryzen 7 5800X 8-Core | Intel Core i9-9900K
+results\final_model_test_predictions.csv,spec_name,str,102,0,13,Intel® Core™ i9-7980XE Extreme Edition Processor | AMD Ryzen™ 7 5800X | Intel® Core™ i9-9900K Processor
+results\final_model_test_predictions.csv,manufacturer,str,102,0,2,Intel | AMD
+results\final_model_test_predictions.csv,cores,float64,102,0,5,18.0 | 8.0 | 6.0
+results\final_model_test_predictions.csv,threads,float64,102,0,5,36.0 | 16.0 | 6.0
+results\final_model_test_predictions.csv,platform,str,102,0,2,Desktop | Boxed Processor
+results\final_model_test_predictions.csv,base_clock_ghz,float64,102,0,8,2.6 | 3.8 | 3.6
+results\final_model_test_predictions.csv,boost_clock_ghz,float64,87,15,8,4.2 | 4.7 | 5.0
+results\final_model_test_predictions.csv,reported_tdp_w,float64,102,0,6,165.0 | 105.0 | 95.0
+results\final_model_test_predictions.csv,cache_raw,str,102,0,10,24.75 MB | 32MB | 16 MB Intel® Smart Cache
+results\final_model_test_predictions.csv,cache_type,str,102,0,2,Intel reported cache | AMD L3
+results\final_model_test_predictions.csv,log_performance,float64,102,0,98,-0.01005033585350145 | 0.6312717768418578 | 0.7080357930536959
+results\final_model_test_predictions.csv,ml_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+results\final_model_test_predictions.csv,model,str,102,0,1,Gradient Boosting
+results\final_model_test_predictions.csv,actual_target,float64,102,0,100,0.01005033585350145 | -0.6312717768418578 | -0.7080357930536959
+results\final_model_test_predictions.csv,predicted_target,float64,102,0,102,-0.15325652369074572 | -0.7117840259877963 | -0.4509657610678962
+results\final_model_test_predictions.csv,actual_performance,float64,102,0,98,0.99 | 1.88 | 2.03
+results\final_model_test_predictions.csv,predicted_performance,float64,102,0,102,1.165623950752291 | 2.0376231906783984 | 1.5698275319547528
+results\final_model_test_predictions.csv,is_selected_model,bool,102,0,1,True
+results\final_model_test_predictions.csv,category,str,102,0,5,Scientific | Rendering | Development
+results\final_model_test_predictions.csv,unit,str,102,0,5,days/ns | Seconds | FPS
+results\final_model_test_predictions.csv,direction,str,102,0,2,LOWER | HIGHER
+results\final_model_test_predictions.csv,log_error,float64,102,0,102,-0.16330685954424717 | -0.08051224914593857 | 0.2570700319857997
+results\final_model_test_predictions.csv,absolute_log_error,float64,102,0,102,0.16330685954424717 | 0.08051224914593857 | 0.2570700319857997
+results\final_model_test_predictions.csv,squared_log_error,float64,102,0,102,0.026669130374204476 | 0.006482222262537687 | 0.06608500134518008
+results\final_model_test_predictions.csv,absolute_percentage_error,float64,102,0,102,17.739793005281918 | 8.384212270127579 | 22.66859448498754
+results\gradient_boosting_cv_metrics.csv,model,str,24,0,1,Gradient Boosting
+results\gradient_boosting_cv_metrics.csv,config_id,int64,24,0,24,23 | 24 | 19
+results\gradient_boosting_cv_metrics.csv,n_estimators,int64,24,0,2,200 | 100
+results\gradient_boosting_cv_metrics.csv,learning_rate,float64,24,0,3,0.1 | 0.05 | 0.03
+results\gradient_boosting_cv_metrics.csv,max_depth,int64,24,0,2,3 | 2
+results\gradient_boosting_cv_metrics.csv,min_samples_leaf,int64,24,0,2,2 | 4
+results\gradient_boosting_cv_metrics.csv,subsample,float64,24,0,1,1.0
+results\gradient_boosting_cv_metrics.csv,loss,str,24,0,1,squared_error
+results\gradient_boosting_cv_metrics.csv,random_state,int64,24,0,1,42
+results\gradient_boosting_cv_metrics.csv,MAE_log,float64,24,0,24,0.14414740503930346 | 0.14613064782656304 | 0.14704366783874492
+results\gradient_boosting_cv_metrics.csv,RMSE_log,float64,24,0,24,0.18782151789008322 | 0.18946380138051863 | 0.19008294834481282
+results\gradient_boosting_cv_metrics.csv,MAPE_percent,float64,24,0,24,14.466159179762164 | 14.700961407940982 | 14.721827326312663
+results\gradient_boosting_cv_metrics.csv,Macro_MAPE_percent,float64,24,0,24,14.170603048617306 | 14.466838932768802 | 14.456997711810503
+results\gradient_boosting_feature_importance.csv,feature,str,18,0,18,numeric__threads | numeric__cores | numeric__boost_clock_ghz
+results\gradient_boosting_feature_importance.csv,importance,float64,18,0,18,0.5554225098672809 | 0.15685576853049707 | 0.0957758423661513
+results\gradient_boosting_feature_importance.csv,importance_percent,float64,18,0,18,55.54225098672809 | 15.685576853049707 | 9.577584236615131
+results\gradient_boosting_fold_metrics.csv,config_id,int64,120,0,24,1 | 2 | 3
+results\gradient_boosting_fold_metrics.csv,fold,int64,120,0,5,1 | 2 | 3
+results\gradient_boosting_fold_metrics.csv,validation_cpus,int64,120,0,1,10
+results\gradient_boosting_fold_metrics.csv,validation_records,int64,120,0,3,75 | 74 | 72
+results\gradient_boosting_fold_metrics.csv,n_estimators,int64,120,0,2,100 | 200
+results\gradient_boosting_fold_metrics.csv,learning_rate,float64,120,0,3,0.03 | 0.05 | 0.1
+results\gradient_boosting_fold_metrics.csv,max_depth,int64,120,0,2,2 | 3
+results\gradient_boosting_fold_metrics.csv,min_samples_leaf,int64,120,0,2,2 | 4
+results\gradient_boosting_fold_metrics.csv,subsample,float64,120,0,1,1.0
+results\gradient_boosting_fold_metrics.csv,loss,str,120,0,1,squared_error
+results\gradient_boosting_fold_metrics.csv,random_state,int64,120,0,1,42
+results\gradient_boosting_fold_metrics.csv,MAE_log,float64,120,0,119,0.1853977756989035 | 0.20321080156687304 | 0.2056144303084707
+results\gradient_boosting_fold_metrics.csv,RMSE_log,float64,120,0,119,0.23198002176580113 | 0.24900515877447307 | 0.25006255528457005
+results\gradient_boosting_fold_metrics.csv,MAPE_percent,float64,120,0,119,18.101765666977233 | 19.815957544951107 | 20.556689012332583
+results\gradient_boosting_fold_metrics.csv,Macro_MAPE_percent,float64,120,0,119,19.281157700479145 | 19.68398191453145 | 19.825428769928422
+results\gradient_boosting_oof_predictions.csv,model,str,369,0,1,Gradient Boosting
+results\gradient_boosting_oof_predictions.csv,cpu_key,str,369,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+results\gradient_boosting_oof_predictions.csv,suite,str,369,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\gradient_boosting_oof_predictions.csv,actual_target,float64,369,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+results\gradient_boosting_oof_predictions.csv,predicted_target,float64,369,0,369,-0.09486446195569587 | -0.1175927933002533 | -0.20448754240239575
+results\gradient_boosting_oof_predictions.csv,actual_performance,float64,369,0,294,0.99 | 1.08 | 1.14
+results\gradient_boosting_oof_predictions.csv,predicted_performance,float64,369,0,369,1.0995098196156965 | 1.1247859977061494 | 1.2268961715717488
+results\gradient_boosting_oof_predictions.csv,absolute_percentage_error,float64,369,0,369,11.061597940979444 | 4.146851639458271 | 7.622471190504289
+results\linear_ridge_cv_metrics.csv,model,str,7,0,7,Ridge alpha=1.0 | Ridge alpha=0.1 | Ridge alpha=0.01
+results\linear_ridge_cv_metrics.csv,MAE_log,float64,7,0,7,0.16921682070053345 | 0.16994175307784945 | 0.17004794570086387
+results\linear_ridge_cv_metrics.csv,RMSE_log,float64,7,0,7,0.22309230214601547 | 0.2246392915920048 | 0.22486743517639252
+results\linear_ridge_cv_metrics.csv,MAPE_percent,float64,7,0,7,17.178764770128474 | 17.280805750361736 | 17.294765214680638
+results\linear_ridge_cv_metrics.csv,Macro_MAPE_percent,float64,7,0,7,16.585226067358825 | 16.69164550948025 | 16.706758717206835
+results\linear_ridge_cv_metrics.csv,MAE_improvement_percent,float64,7,0,7,59.79203627535428 | 59.61978357252442 | 59.594550920614786
+results\linear_ridge_fold_metrics.csv,model,str,30,0,6,Linear Regression | Ridge alpha=0.01 | Ridge alpha=0.1
+results\linear_ridge_fold_metrics.csv,fold,int64,30,0,5,1 | 2 | 3
+results\linear_ridge_fold_metrics.csv,validation_cpus,int64,30,0,1,10
+results\linear_ridge_fold_metrics.csv,validation_records,int64,30,0,3,75 | 74 | 72
+results\linear_ridge_fold_metrics.csv,MAE_log,float64,30,0,30,0.1506207676644948 | 0.16095596288184535 | 0.1600458546453916
+results\linear_ridge_fold_metrics.csv,RMSE_log,float64,30,0,30,0.1865007765727183 | 0.21248366568141966 | 0.20711163625182244
+results\linear_ridge_fold_metrics.csv,MAPE_percent,float64,30,0,30,15.316167667611413 | 16.436808904129936 | 15.86651391504303
+results\linear_ridge_fold_metrics.csv,Macro_MAPE_percent,float64,30,0,30,15.318022416447695 | 15.78963573403197 | 16.283126124168316
+results\linear_ridge_oof_predictions.csv,model,str,2214,0,6,Linear Regression | Ridge alpha=0.01 | Ridge alpha=0.1
+results\linear_ridge_oof_predictions.csv,cpu_key,str,2214,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+results\linear_ridge_oof_predictions.csv,suite,str,2214,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\linear_ridge_oof_predictions.csv,actual_target,float64,2214,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+results\linear_ridge_oof_predictions.csv,predicted_target,float64,2214,0,2214,-0.02445927097593792 | 0.04451344128059698 | -0.07772708235758718
+results\linear_ridge_oof_predictions.csv,actual_performance,float64,2214,0,294,0.99 | 1.08 | 1.14
+results\linear_ridge_oof_predictions.csv,predicted_performance,float64,2214,0,2214,1.0247608527477936 | 0.9564627439230977 | 1.0808276414824487
+results\model_comparison_cv.csv,model,str,5,0,5,Gradient Boosting | Ridge alpha=1.0 | Linear Regression
+results\model_comparison_cv.csv,MAE_log,float64,5,0,5,0.14414740503930346 | 0.16921682070053345 | 0.17006009737046585
+results\model_comparison_cv.csv,RMSE_log,float64,5,0,5,0.18782151789008322 | 0.22309230214601547 | 0.22489382052209236
+results\model_comparison_cv.csv,MAPE_percent,float64,5,0,5,14.466159179762164 | 17.178764770128474 | 17.296356597124472
+results\model_comparison_cv.csv,Macro_MAPE_percent,float64,5,0,5,14.170603048617306 | 16.585226067358825 | 16.70847949029061
+results\model_comparison_cv.csv,MAE_improvement_percent,float64,5,0,5,65.74883271752749 | 59.79203627535428 | 59.5916635369107
+results\personalized_custom_example.csv,cpu_key,str,3,0,3,INTEL_9900K | AMD_5700G | AMD_5600X
+results\personalized_custom_example.csv,personalized_score,float64,3,0,3,128.49649554856757 | 124.17410635458836 | 112.60179720825812
+results\personalized_custom_example.csv,weighted_historical_coverage_percent,float64,3,0,3,60.0 | 80.0 | 73.33333333333333
+results\personalized_custom_example.csv,spec_name,str,3,0,3,Intel® Core™ i9-9900K Processor | AMD Ryzen™ 7 5700G | AMD Ryzen™ 5 5600X
+results\personalized_custom_example.csv,cores,float64,3,0,2,8.0 | 6.0
+results\personalized_custom_example.csv,threads,float64,3,0,2,16.0 | 12.0
+results\personalized_custom_example.csv,base_clock_ghz,float64,3,0,3,3.6 | 3.8 | 3.7
+results\personalized_custom_example.csv,boost_clock_ghz,float64,3,0,2,5.0 | 4.6
+results\personalized_custom_example.csv,reported_tdp_w,float64,3,0,2,95.0 | 65.0
+results\personalized_custom_example.csv,manufacturer,str,3,0,2,Intel | AMD
+results\personalized_custom_example.csv,model_split,str,3,0,2,Held-out CPU | Training CPU
+results\personalized_custom_example.csv,boost_clock_status,str,3,0,1,Available
+results\personalized_custom_example.csv,missing_feature_count,int64,3,0,1,0
+results\personalized_custom_example.csv,missing_features,float64,0,3,0,
+results\personalized_custom_example.csv,outside_training_range_count,int64,3,0,1,0
+results\personalized_custom_example.csv,outside_training_range_features,float64,0,3,0,
+results\personalized_custom_example.csv,specification_status,str,3,0,1,Within individual training ranges
+results\personalized_custom_example.csv,profile,str,3,0,1,Custom User
+results\personalized_custom_example.csv,validated_workload_weight_percent,float64,3,0,1,60.0
+results\personalized_custom_example.csv,reference_workload_MAPE_percent,float64,3,0,1,14.606499639875027
+results\personalized_custom_example.csv,reference_MAPE_weight_percent,float64,3,0,1,60.0
+results\personalized_custom_example.csv,manufacturer_filter,str,3,0,1,Any
+results\personalized_custom_example.csv,max_tdp_filter,int64,3,0,1,95
+results\personalized_custom_example.csv,weight_development,float64,3,0,1,0.4
+results\personalized_custom_example.csv,weight_rendering,float64,3,0,1,0.1
+results\personalized_custom_example.csv,weight_scientific,float64,3,0,1,0.3
+results\personalized_custom_example.csv,weight_media,float64,3,0,1,0.1
+results\personalized_custom_example.csv,weight_compression,float64,3,0,1,0.1
+results\personalized_custom_example.csv,candidate_count,int64,3,0,1,41
+results\personalized_custom_example.csv,personalized_rank,int64,3,0,3,1 | 2 | 3
+results\personalized_custom_example.csv,tied_score_rank,int64,3,0,3,1 | 2 | 3
+results\personalized_custom_example.csv,historical_evidence_status,str,3,0,2,Partial | Substantial
+results\personalized_custom_example.csv,score_gap_from_best_percent,float64,3,0,3,0.0 | 3.363818737255352 | 12.369752398657251
+results\personalized_custom_example.csv,score_source,str,3,0,1,Gradient Boosting prediction
+results\personalized_custom_example.csv,validation_scope,str,3,0,1,Individual workload validation only; custom weighted rankings not independently validated
+results\personalized_filtered_examples.csv,cpu_key,str,12,0,10,AMD_5700G | AMD_5600X | AMD_3700X
+results\personalized_filtered_examples.csv,personalized_score,float64,12,0,12,120.41280246966055 | 108.99735910474779 | 105.79023685960888
+results\personalized_filtered_examples.csv,weighted_historical_coverage_percent,float64,12,0,9,82.5 | 66.66666666666666 | 80.83333333333333
+results\personalized_filtered_examples.csv,spec_name,str,12,0,10,AMD Ryzen™ 7 5700G | AMD Ryzen™ 5 5600X | AMD Ryzen™ 7 3700X
+results\personalized_filtered_examples.csv,cores,float64,12,0,5,8.0 | 6.0 | 10.0
+results\personalized_filtered_examples.csv,threads,float64,12,0,5,16.0 | 12.0 | 20.0
+results\personalized_filtered_examples.csv,base_clock_ghz,float64,12,0,5,3.8 | 3.7 | 3.6
+results\personalized_filtered_examples.csv,boost_clock_ghz,float64,12,0,7,4.6 | 4.4 | 5.3
+results\personalized_filtered_examples.csv,reported_tdp_w,float64,12,0,4,65.0 | 125.0 | 105.0
+results\personalized_filtered_examples.csv,manufacturer,str,12,0,2,AMD | Intel
+results\personalized_filtered_examples.csv,model_split,str,12,0,2,Training CPU | Held-out CPU
+results\personalized_filtered_examples.csv,boost_clock_status,str,12,0,1,Available
+results\personalized_filtered_examples.csv,missing_feature_count,int64,12,0,1,0
+results\personalized_filtered_examples.csv,missing_features,float64,0,12,0,
+results\personalized_filtered_examples.csv,outside_training_range_count,int64,12,0,1,0
+results\personalized_filtered_examples.csv,outside_training_range_features,float64,0,12,0,
+results\personalized_filtered_examples.csv,specification_status,str,12,0,1,Within individual training ranges
+results\personalized_filtered_examples.csv,profile,str,12,0,4,Software Developer | Data Scientist | Content Creator
+results\personalized_filtered_examples.csv,validated_workload_weight_percent,float64,12,0,3,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_filtered_examples.csv,reference_workload_MAPE_percent,float64,12,0,4,14.810362985188185 | 13.145966328574517 | 16.89930692320704
+results\personalized_filtered_examples.csv,reference_MAPE_weight_percent,float64,12,0,3,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_filtered_examples.csv,manufacturer_filter,str,12,0,3,Any | Intel | AMD
+results\personalized_filtered_examples.csv,max_tdp_filter,int64,12,0,4,65 | 125 | 105
+results\personalized_filtered_examples.csv,weight_development,float64,12,0,3,0.5 | 0.25 | 0.1
+results\personalized_filtered_examples.csv,weight_rendering,float64,12,0,3,0.05 | 0.4 | 0.65
+results\personalized_filtered_examples.csv,weight_scientific,float64,12,0,3,0.25 | 0.6 | 0.05
+results\personalized_filtered_examples.csv,weight_media,float64,12,0,4,0.1 | 0.05 | 0.4
+results\personalized_filtered_examples.csv,weight_compression,float64,12,0,2,0.1 | 0.05
+results\personalized_filtered_examples.csv,candidate_count,int64,12,0,4,23 | 27 | 28
+results\personalized_filtered_examples.csv,personalized_rank,int64,12,0,3,1 | 2 | 3
+results\personalized_filtered_examples.csv,tied_score_rank,int64,12,0,3,1 | 2 | 3
+results\personalized_filtered_examples.csv,historical_evidence_status,str,12,0,3,Substantial | Partial | Complete
+results\personalized_filtered_examples.csv,score_gap_from_best_percent,float64,12,0,9,0.0 | 9.48025719091541 | 12.143696774880725
+results\personalized_filtered_examples.csv,score_source,str,12,0,1,Gradient Boosting prediction
+results\personalized_filtered_examples.csv,validation_scope,str,12,0,1,Individual workload validation only; custom weighted rankings not independently validated
+results\personalized_profile_rankings.csv,cpu_key,str,378,0,63,AMD_5950X | AMD_3950X | AMD_5900X
+results\personalized_profile_rankings.csv,personalized_score,float64,378,0,360,208.34787228344544 | 181.4417072910177 | 180.8242688825092
+results\personalized_profile_rankings.csv,weighted_historical_coverage_percent,float64,378,0,87,92.5 | 100.0 | 73.33333333333333
+results\personalized_profile_rankings.csv,spec_name,str,378,0,63,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X | AMD Ryzen™ 9 5900X
+results\personalized_profile_rankings.csv,cores,float64,378,0,8,16.0 | 12.0 | 18.0
+results\personalized_profile_rankings.csv,threads,float64,378,0,9,32.0 | 24.0 | 36.0
+results\personalized_profile_rankings.csv,base_clock_ghz,float64,378,0,16,3.4 | 3.5 | 3.7
+results\personalized_profile_rankings.csv,boost_clock_ghz,float64,360,18,17,4.9 | 4.7 | 4.8
+results\personalized_profile_rankings.csv,reported_tdp_w,float64,378,0,15,105.0 | 165.0 | 125.0
+results\personalized_profile_rankings.csv,manufacturer,str,378,0,2,AMD | Intel
+results\personalized_profile_rankings.csv,model_split,str,378,0,2,Training CPU | Held-out CPU
+results\personalized_profile_rankings.csv,boost_clock_status,str,378,0,2,Available | Missing - Imputed
+results\personalized_profile_rankings.csv,missing_feature_count,int64,378,0,2,0 | 1
+results\personalized_profile_rankings.csv,missing_features,str,18,360,1,boost_clock_ghz
+results\personalized_profile_rankings.csv,outside_training_range_count,int64,378,0,1,0
+results\personalized_profile_rankings.csv,outside_training_range_features,float64,0,378,0,
+results\personalized_profile_rankings.csv,specification_status,str,378,0,2,Within individual training ranges | Missing specifications
+results\personalized_profile_rankings.csv,profile,str,378,0,6,Software Developer | Data Scientist | 3D Artist
+results\personalized_profile_rankings.csv,validated_workload_weight_percent,float64,378,0,5,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_profile_rankings.csv,reference_workload_MAPE_percent,float64,378,0,6,14.810362985188185 | 13.145966328574517 | 15.674551190040185
+results\personalized_profile_rankings.csv,reference_MAPE_weight_percent,float64,378,0,5,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_profile_rankings.csv,manufacturer_filter,str,378,0,1,Any
+results\personalized_profile_rankings.csv,max_tdp_filter,float64,0,378,0,
+results\personalized_profile_rankings.csv,weight_development,float64,378,0,4,0.5 | 0.25 | 0.1
+results\personalized_profile_rankings.csv,weight_rendering,float64,378,0,4,0.05 | 0.65 | 0.4
+results\personalized_profile_rankings.csv,weight_scientific,float64,378,0,4,0.25 | 0.6 | 0.05
+results\personalized_profile_rankings.csv,weight_media,float64,378,0,5,0.1 | 0.05 | 0.15
+results\personalized_profile_rankings.csv,weight_compression,float64,378,0,4,0.1 | 0.05 | 0.7
+results\personalized_profile_rankings.csv,candidate_count,int64,378,0,1,63
+results\personalized_profile_rankings.csv,personalized_rank,int64,378,0,63,1 | 2 | 3
+results\personalized_profile_rankings.csv,tied_score_rank,int64,378,0,63,1 | 2 | 3
+results\personalized_profile_rankings.csv,historical_evidence_status,str,378,0,4,Substantial | Complete | Partial
+results\personalized_profile_rankings.csv,score_gap_from_best_percent,float64,378,0,355,0.0 | 12.914057963511825 | 13.210407718247275
+results\personalized_profile_rankings.csv,score_source,str,378,0,1,Gradient Boosting prediction
+results\personalized_profile_rankings.csv,validation_scope,str,378,0,1,Individual workload validation only; custom weighted rankings not independently validated
+results\personalized_profile_summary.csv,profile,str,6,0,6,Software Developer | Data Scientist | 3D Artist
+results\personalized_profile_summary.csv,best_cpu,str,6,0,1,AMD Ryzen™ 9 5950X
+results\personalized_profile_summary.csv,best_score,float64,6,0,6,208.34787228344544 | 205.94763733432941 | 262.5721311659056
+results\personalized_profile_summary.csv,second_best_cpu,str,6,0,2,AMD Ryzen™ 9 3950X | AMD Ryzen™ 9 5900X
+results\personalized_profile_summary.csv,second_best_score,float64,6,0,6,181.4417072910177 | 182.44236460187852 | 233.71502733648347
+results\personalized_profile_summary.csv,top_two_score_gap_percent,float64,6,0,6,12.914057963511825 | 11.413227671212908 | 10.990162475083402
+results\personalized_profile_summary.csv,weighted_historical_coverage_percent,float64,6,0,6,92.5 | 95.0 | 65.0
+results\personalized_profile_summary.csv,validated_workload_weight_percent,float64,6,0,5,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_profile_summary.csv,reference_workload_MAPE_percent,float64,6,0,6,14.810362985188185 | 13.145966328574517 | 15.674551190040185
+results\personalized_profile_summary.csv,historical_evidence_status,str,6,0,2,Substantial | Partial
+results\personalized_profile_summary.csv,specification_status,str,6,0,1,Within individual training ranges
+results\personalized_profile_top3.csv,cpu_key,str,18,0,4,AMD_5950X | AMD_3950X | AMD_5900X
+results\personalized_profile_top3.csv,personalized_score,float64,18,0,18,208.34787228344544 | 181.4417072910177 | 180.8242688825092
+results\personalized_profile_top3.csv,weighted_historical_coverage_percent,float64,18,0,8,92.5 | 100.0 | 95.0
+results\personalized_profile_top3.csv,spec_name,str,18,0,4,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X | AMD Ryzen™ 9 5900X
+results\personalized_profile_top3.csv,cores,float64,18,0,3,16.0 | 12.0 | 18.0
+results\personalized_profile_top3.csv,threads,float64,18,0,3,32.0 | 24.0 | 36.0
+results\personalized_profile_top3.csv,base_clock_ghz,float64,18,0,4,3.4 | 3.5 | 3.7
+results\personalized_profile_top3.csv,boost_clock_ghz,float64,18,0,4,4.9 | 4.7 | 4.8
+results\personalized_profile_top3.csv,reported_tdp_w,float64,18,0,2,105.0 | 165.0
+results\personalized_profile_top3.csv,manufacturer,str,18,0,2,AMD | Intel
+results\personalized_profile_top3.csv,model_split,str,18,0,1,Training CPU
+results\personalized_profile_top3.csv,boost_clock_status,str,18,0,1,Available
+results\personalized_profile_top3.csv,missing_feature_count,int64,18,0,1,0
+results\personalized_profile_top3.csv,missing_features,float64,0,18,0,
+results\personalized_profile_top3.csv,outside_training_range_count,int64,18,0,1,0
+results\personalized_profile_top3.csv,outside_training_range_features,float64,0,18,0,
+results\personalized_profile_top3.csv,specification_status,str,18,0,1,Within individual training ranges
+results\personalized_profile_top3.csv,profile,str,18,0,6,Software Developer | Data Scientist | 3D Artist
+results\personalized_profile_top3.csv,validated_workload_weight_percent,float64,18,0,5,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_profile_top3.csv,reference_workload_MAPE_percent,float64,18,0,6,14.810362985188185 | 13.145966328574517 | 15.674551190040185
+results\personalized_profile_top3.csv,reference_MAPE_weight_percent,float64,18,0,5,50.0 | 75.00000000000001 | 90.00000000000001
+results\personalized_profile_top3.csv,manufacturer_filter,str,18,0,1,Any
+results\personalized_profile_top3.csv,max_tdp_filter,float64,0,18,0,
+results\personalized_profile_top3.csv,weight_development,float64,18,0,4,0.5 | 0.25 | 0.1
+results\personalized_profile_top3.csv,weight_rendering,float64,18,0,4,0.05 | 0.65 | 0.4
+results\personalized_profile_top3.csv,weight_scientific,float64,18,0,4,0.25 | 0.6 | 0.05
+results\personalized_profile_top3.csv,weight_media,float64,18,0,5,0.1 | 0.05 | 0.15
+results\personalized_profile_top3.csv,weight_compression,float64,18,0,4,0.1 | 0.05 | 0.7
+results\personalized_profile_top3.csv,candidate_count,int64,18,0,1,63
+results\personalized_profile_top3.csv,personalized_rank,int64,18,0,3,1 | 2 | 3
+results\personalized_profile_top3.csv,tied_score_rank,int64,18,0,3,1 | 2 | 3
+results\personalized_profile_top3.csv,historical_evidence_status,str,18,0,3,Substantial | Complete | Partial
+results\personalized_profile_top3.csv,score_gap_from_best_percent,float64,18,0,13,0.0 | 12.914057963511825 | 13.210407718247275
+results\personalized_profile_top3.csv,score_source,str,18,0,1,Gradient Boosting prediction
+results\personalized_profile_top3.csv,validation_scope,str,18,0,1,Individual workload validation only; custom weighted rankings not independently validated
+results\personalized_profile_weights.csv,profile,str,30,0,6,Software Developer | Data Scientist | 3D Artist
+results\personalized_profile_weights.csv,category,str,30,0,5,Development | Rendering | Scientific
+results\personalized_profile_weights.csv,weight,float64,30,0,10,0.5 | 0.05 | 0.25
+results\personalized_profile_weights.csv,weight_percent,float64,30,0,10,50.0 | 5.0 | 25.0
+results\personalized_specification_audit.csv,cpu_key,str,63,0,63,AMD_1300X | AMD_1700 | AMD_1700X
+results\personalized_specification_audit.csv,missing_feature_count,int64,63,0,2,0 | 1
+results\personalized_specification_audit.csv,missing_features,str,3,60,1,boost_clock_ghz
+results\personalized_specification_audit.csv,outside_training_range_count,int64,63,0,1,0
+results\personalized_specification_audit.csv,outside_training_range_features,float64,0,63,0,
+results\personalized_specification_audit.csv,specification_status,str,63,0,2,Within individual training ranges | Missing specifications
+results\personalized_training_ranges.csv,feature,str,5,0,5,cores | threads | base_clock_ghz
+results\personalized_training_ranges.csv,training_min,float64,5,0,4,2.0 | 4.0 | 3.5
+results\personalized_training_ranges.csv,training_max,float64,5,0,5,18.0 | 36.0 | 4.2
+results\personalized_training_ranges.csv,training_median,float64,5,0,5,6.0 | 12.0 | 3.6
+results\personalized_training_ranges.csv,training_missing_records,int64,5,0,2,0 | 5
+results\personalized_user_results.csv,cpu_key,str,3,0,3,AMD_5900X | AMD_3950X | AMD_3900XT
+results\personalized_user_results.csv,personalized_score,float64,3,0,3,197.34883887072803 | 193.92006872621067 | 174.12379613899134
+results\personalized_user_results.csv,weighted_historical_coverage_percent,float64,3,0,1,100.0
+results\personalized_user_results.csv,spec_name,str,3,0,3,AMD Ryzen™ 9 5900X | AMD Ryzen™ 9 3950X | AMD Ryzen™ 9 3900XT
+results\personalized_user_results.csv,cores,float64,3,0,2,12.0 | 16.0
+results\personalized_user_results.csv,threads,float64,3,0,2,24.0 | 32.0
+results\personalized_user_results.csv,base_clock_ghz,float64,3,0,3,3.7 | 3.5 | 3.8
+results\personalized_user_results.csv,boost_clock_ghz,float64,3,0,2,4.8 | 4.7
+results\personalized_user_results.csv,reported_tdp_w,float64,3,0,1,105.0
+results\personalized_user_results.csv,manufacturer,str,3,0,1,AMD
+results\personalized_user_results.csv,model_split,str,3,0,1,Training CPU
+results\personalized_user_results.csv,boost_clock_status,str,3,0,1,Available
+results\personalized_user_results.csv,missing_feature_count,int64,3,0,1,0
+results\personalized_user_results.csv,missing_features,float64,0,3,0,
+results\personalized_user_results.csv,outside_training_range_count,int64,3,0,1,0
+results\personalized_user_results.csv,outside_training_range_features,float64,0,3,0,
+results\personalized_user_results.csv,specification_status,str,3,0,1,Within individual training ranges
+results\personalized_user_results.csv,profile,str,3,0,1,Custom User
+results\personalized_user_results.csv,validated_workload_weight_percent,float64,3,0,1,93.86503067484662
+results\personalized_user_results.csv,reference_workload_MAPE_percent,float64,3,0,1,13.388622342643503
+results\personalized_user_results.csv,reference_MAPE_weight_percent,float64,3,0,1,93.86503067484662
+results\personalized_user_results.csv,manufacturer_filter,str,3,0,1,Any
+results\personalized_user_results.csv,max_tdp_filter,float64,0,3,0,
+results\personalized_user_results.csv,weight_development,float64,3,0,1,0.06134969325153375
+results\personalized_user_results.csv,weight_rendering,float64,3,0,1,0.3680981595092025
+results\personalized_user_results.csv,weight_scientific,float64,3,0,1,0.5521472392638037
+results\personalized_user_results.csv,weight_media,float64,3,0,1,0.006134969325153375
+results\personalized_user_results.csv,weight_compression,float64,3,0,1,0.01226993865030675
+results\personalized_user_results.csv,candidate_count,int64,3,0,1,4
+results\personalized_user_results.csv,personalized_rank,int64,3,0,3,1 | 2 | 3
+results\personalized_user_results.csv,tied_score_rank,int64,3,0,3,1 | 2 | 3
+results\personalized_user_results.csv,historical_evidence_status,str,3,0,1,Complete
+results\personalized_user_results.csv,score_gap_from_best_percent,float64,3,0,3,0.0 | 1.737415920021379 | 11.768522614389488
+results\personalized_user_results.csv,score_source,str,3,0,1,Gradient Boosting prediction
+results\personalized_user_results.csv,validation_scope,str,3,0,1,Individual workload validation only; custom weighted rankings not independently validated
+results\personalized_user_results.csv,user_manufacturer,str,3,0,1,Any
+results\personalized_user_results.csv,user_max_tdp,float64,0,3,0,
+results\personalized_user_results.csv,user_min_cores,int64,3,0,1,2
+results\personalized_user_results.csv,user_min_threads,int64,3,0,1,4
+results\personalized_user_results.csv,user_min_base,float64,0,3,0,
+results\personalized_user_results.csv,user_min_boost,float64,3,0,1,2.0
+results\personalized_user_results.csv,user_min_coverage,float64,3,0,1,100.0
+results\personalized_user_results.csv,user_require_known_boost,bool,3,0,1,False
+results\personalized_user_results.csv,user_top_n,int64,3,0,1,3
+results\processed_feature_names.csv,feature,str,18,0,18,numeric__cores | numeric__threads | numeric__base_clock_ghz
+results\random_forest_cv_metrics.csv,model,str,24,0,1,Random Forest
+results\random_forest_cv_metrics.csv,config_id,int64,24,0,24,20 | 14 | 19
+results\random_forest_cv_metrics.csv,n_estimators,int64,24,0,1,200
+results\random_forest_cv_metrics.csv,max_depth,float64,18,6,3,8.0 | 5.0 | 3.0
+results\random_forest_cv_metrics.csv,min_samples_leaf,int64,24,0,3,2 | 4 | 8
+results\random_forest_cv_metrics.csv,max_features,float64,24,0,2,0.7 | 1.0
+results\random_forest_cv_metrics.csv,random_state,int64,24,0,1,42
+results\random_forest_cv_metrics.csv,n_jobs,int64,24,0,1,1
+results\random_forest_cv_metrics.csv,MAE_log,float64,24,0,24,0.17023481819220704 | 0.17167904235746245 | 0.17332071305750865
+results\random_forest_cv_metrics.csv,RMSE_log,float64,24,0,24,0.2207360700526545 | 0.22236685954432203 | 0.22544067811988158
+results\random_forest_cv_metrics.csv,MAPE_percent,float64,24,0,24,16.74003889245362 | 16.88343665893732 | 17.126029243817857
+results\random_forest_cv_metrics.csv,Macro_MAPE_percent,float64,24,0,24,17.277483068793938 | 17.454009560118426 | 17.39306044537158
+results\random_forest_feature_importance.csv,feature,str,18,0,18,numeric__threads | numeric__cores | numeric__boost_clock_ghz
+results\random_forest_feature_importance.csv,importance,float64,18,0,18,0.4078268669196489 | 0.2861367321258365 | 0.104991841119752
+results\random_forest_feature_importance.csv,importance_percent,float64,18,0,18,40.78268669196489 | 28.613673212583652 | 10.4991841119752
+results\random_forest_fold_metrics.csv,config_id,int64,120,0,24,1 | 2 | 3
+results\random_forest_fold_metrics.csv,fold,int64,120,0,5,1 | 2 | 3
+results\random_forest_fold_metrics.csv,validation_cpus,int64,120,0,1,10
+results\random_forest_fold_metrics.csv,validation_records,int64,120,0,3,75 | 74 | 72
+results\random_forest_fold_metrics.csv,n_estimators,int64,120,0,1,200
+results\random_forest_fold_metrics.csv,max_depth,float64,90,30,3,3.0 | 5.0 | 8.0
+results\random_forest_fold_metrics.csv,min_samples_leaf,int64,120,0,3,2 | 4 | 8
+results\random_forest_fold_metrics.csv,max_features,float64,120,0,2,1.0 | 0.7
+results\random_forest_fold_metrics.csv,random_state,int64,120,0,1,42
+results\random_forest_fold_metrics.csv,n_jobs,int64,120,0,1,1
+results\random_forest_fold_metrics.csv,MAE_log,float64,120,0,112,0.19992573341999526 | 0.2174519961956503 | 0.21058295207777789
+results\random_forest_fold_metrics.csv,RMSE_log,float64,120,0,112,0.26463828815917506 | 0.26504610584297067 | 0.2565178700510118
+results\random_forest_fold_metrics.csv,MAPE_percent,float64,120,0,112,18.567384211614904 | 20.86168390638193 | 20.903057915414
+results\random_forest_fold_metrics.csv,Macro_MAPE_percent,float64,120,0,112,21.069877939020866 | 21.413325298964253 | 21.349012392421006
+results\random_forest_oof_predictions.csv,model,str,369,0,1,Random Forest
+results\random_forest_oof_predictions.csv,cpu_key,str,369,0,50,INTEL_10980XE | AMD_5950X | AMD_3950X
+results\random_forest_oof_predictions.csv,suite,str,369,0,11,pts-namd | pts-c-ray | pts-build-gcc
+results\random_forest_oof_predictions.csv,actual_target,float64,369,0,316,0.01005033585350145 | -0.0769610411361284 | -0.131028262406404
+results\random_forest_oof_predictions.csv,predicted_target,float64,369,0,369,-0.31439694715812394 | -0.13179766661459613 | -0.11675192496502484
+results\random_forest_oof_predictions.csv,actual_performance,float64,369,0,294,0.99 | 1.08 | 1.14
+results\random_forest_oof_predictions.csv,predicted_performance,float64,369,0,369,1.3694332212983105 | 1.140877458314112 | 1.1238405983106823
+results\random_forest_oof_predictions.csv,absolute_percentage_error,float64,369,0,369,38.326588009930354 | 5.636801695751096 | 1.4174913762559316
+results\recommendation_amd_vs_intel.csv,category,str,6,0,6,Compression | Development | Media
+results\recommendation_amd_vs_intel.csv,best_amd_cpu,str,6,0,1,AMD Ryzen™ 9 5950X
+results\recommendation_amd_vs_intel.csv,best_amd_cpu_key,str,6,0,1,AMD_5950X
+results\recommendation_amd_vs_intel.csv,amd_score,float64,6,0,6,274.49002902720963 | 184.7811163614081 | 275.0823396948865
+results\recommendation_amd_vs_intel.csv,best_intel_cpu,str,6,0,2,Intel® Core™ i9-10980XE Extreme Edition Processor | Intel® Core™ i9-10900K Processor
+results\recommendation_amd_vs_intel.csv,best_intel_cpu_key,str,6,0,2,INTEL_10980XE | INTEL_10900K
+results\recommendation_amd_vs_intel.csv,intel_score,float64,6,0,6,239.66868991178555 | 153.91773073255425 | 226.14405849278594
+results\recommendation_amd_vs_intel.csv,predicted_winner,str,6,0,1,AMD
+results\recommendation_amd_vs_intel.csv,score_advantage_percent,float64,6,0,6,14.528947910651446 | 20.05187153030583 | 21.64031260793071
+results\recommendation_benchmark_predictions.csv,cpu_key,str,693,0,63,AMD_5950X | AMD_5900X | AMD_3950X
+results\recommendation_benchmark_predictions.csv,spec_name,str,693,0,63,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 5900X | AMD Ryzen™ 9 3950X
+results\recommendation_benchmark_predictions.csv,cores,float64,693,0,8,16.0 | 12.0 | 10.0
+results\recommendation_benchmark_predictions.csv,threads,float64,693,0,9,32.0 | 24.0 | 20.0
+results\recommendation_benchmark_predictions.csv,base_clock_ghz,float64,693,0,16,3.4 | 3.7 | 3.5
+results\recommendation_benchmark_predictions.csv,boost_clock_ghz,float64,660,33,17,4.9 | 4.8 | 4.7
+results\recommendation_benchmark_predictions.csv,reported_tdp_w,float64,693,0,15,105.0 | 125.0 | 165.0
+results\recommendation_benchmark_predictions.csv,manufacturer,str,693,0,2,AMD | Intel
+results\recommendation_benchmark_predictions.csv,model_split,str,693,0,2,Training CPU | Held-out CPU
+results\recommendation_benchmark_predictions.csv,boost_clock_status,str,693,0,2,Available | Missing - Imputed
+results\recommendation_benchmark_predictions.csv,suite,str,693,0,11,pts-build-gcc | pts-build-linux-kernel | pts-build-llvm
+results\recommendation_benchmark_predictions.csv,category,str,693,0,5,Development | Rendering | Compression
+results\recommendation_benchmark_predictions.csv,unit,str,693,0,5,Seconds | MIPS | days/ns
+results\recommendation_benchmark_predictions.csv,direction,str,693,0,2,LOWER | HIGHER
+results\recommendation_benchmark_predictions.csv,reference_target,float64,693,0,11,-6.889549308257997 | -4.30406509320417 | -6.8679744089702925
+results\recommendation_benchmark_predictions.csv,predicted_target,float64,693,0,649,-6.490576039048322 | -6.580440496989118 | -6.634638348364627
+results\recommendation_benchmark_predictions.csv,predicted_performance,float64,693,0,649,658.9028076635819 | 720.8567945703609 | 761.0037977822144
+results\recommendation_benchmark_predictions.csv,reference_performance,float64,693,0,11,981.958756771383 | 74.00000000000003 | 961.0
+results\recommendation_benchmark_predictions.csv,observed_performance,float64,471,222,359,648.0 | 736.0 | 786.0
+results\recommendation_benchmark_predictions.csv,observed_target,float64,471,222,387,-6.473890696352274 | -6.601230118728877 | -6.666956792429207
+results\recommendation_benchmark_predictions.csv,has_observed_result,bool,693,0,2,True | False
+results\recommendation_benchmark_predictions.csv,result_availability,str,693,0,2,Historical observation available | Prediction only
+results\recommendation_benchmark_predictions.csv,predicted_relative_log,float64,693,0,649,0.3989732692096748 | 0.3091088112688789 | 0.25491095989336987
+results\recommendation_benchmark_predictions.csv,predicted_score,float64,693,0,649,149.02937813443722 | 136.22105863018768 | 129.0346723147894
+results\recommendation_benchmark_predictions.csv,observed_score,float64,471,222,395,151.536845180769 | 133.41830934393786 | 124.9311395383439
+results\recommendation_benchmark_predictions.csv,benchmark_rank,int64,693,0,63,1 | 2 | 3
+results\recommendation_benchmark_predictions.csv,benchmark_score_rank,int64,693,0,63,1 | 2 | 3
+results\recommendation_benchmark_references.csv,suite,str,11,0,11,pts-compress-7zip | pts-compress-pbzip2 | pts-build-gcc
+results\recommendation_benchmark_references.csv,category,str,11,0,5,Compression | Development | Media
+results\recommendation_benchmark_references.csv,unit,str,11,0,5,MIPS | Seconds | FPS
+results\recommendation_benchmark_references.csv,direction,str,11,0,2,HIGHER | LOWER
+results\recommendation_benchmark_references.csv,reference_target,float64,11,0,11,10.530388087277148 | -1.6094379124341003 | -6.889549308257997
+results\recommendation_benchmark_references.csv,reference_performance,float64,11,0,11,37436.00000000002 | 4.999999999999999 | 981.958756771383
+results\recommendation_benchmark_references.csv,reference_score,float64,11,0,1,100.0
+results\recommendation_benchmark_references.csv,reference_source,str,11,0,1,Training median direction-adjusted log target
+results\recommendation_cpu_catalog.csv,cpu_key,str,63,0,63,AMD_1300X | AMD_1700 | AMD_1700X
+results\recommendation_cpu_catalog.csv,spec_name,str,63,0,63,AMD Ryzen™ 3 1300X | AMD Ryzen™ 7 1700 Processor | AMD Ryzen™ 7 1700X
+results\recommendation_cpu_catalog.csv,cores,float64,63,0,8,4.0 | 8.0 | 6.0
+results\recommendation_cpu_catalog.csv,threads,float64,63,0,9,4.0 | 16.0 | 8.0
+results\recommendation_cpu_catalog.csv,base_clock_ghz,float64,63,0,16,3.5 | 3.0 | 3.4
+results\recommendation_cpu_catalog.csv,boost_clock_ghz,float64,60,3,17,3.7 | 3.8 | 4.0
+results\recommendation_cpu_catalog.csv,reported_tdp_w,float64,63,0,15,65.0 | 95.0 | 105.0
+results\recommendation_cpu_catalog.csv,manufacturer,str,63,0,2,AMD | Intel
+results\recommendation_cpu_catalog.csv,model_split,str,63,0,2,Held-out CPU | Training CPU
+results\recommendation_cpu_catalog.csv,boost_clock_status,str,63,0,2,Available | Missing - Imputed
+results\recommendation_overall_scores.csv,cpu_key,str,63,0,63,AMD_5950X | AMD_3950X | AMD_5900X
+results\recommendation_overall_scores.csv,mean_workload_log,float64,63,0,60,0.8712053331046269 | 0.7414900393808048 | 0.7160999517072313
+results\recommendation_overall_scores.csv,workload_count,int64,63,0,1,5
+results\recommendation_overall_scores.csv,benchmark_count,int64,63,0,1,11
+results\recommendation_overall_scores.csv,observed_benchmark_count,int64,63,0,9,9 | 11 | 7
+results\recommendation_overall_scores.csv,overall_score,float64,63,0,60,238.97896107760022 | 209.90608688228556 | 204.6436425967494
+results\recommendation_overall_scores.csv,observed_coverage_percent,float64,63,0,9,81.81818181818183 | 100.0 | 63.63636363636363
+results\recommendation_overall_scores.csv,spec_name,str,63,0,63,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X | AMD Ryzen™ 9 5900X
+results\recommendation_overall_scores.csv,cores,float64,63,0,8,16.0 | 12.0 | 18.0
+results\recommendation_overall_scores.csv,threads,float64,63,0,9,32.0 | 24.0 | 36.0
+results\recommendation_overall_scores.csv,base_clock_ghz,float64,63,0,16,3.4 | 3.5 | 3.7
+results\recommendation_overall_scores.csv,boost_clock_ghz,float64,60,3,17,4.9 | 4.7 | 4.8
+results\recommendation_overall_scores.csv,reported_tdp_w,float64,63,0,15,105.0 | 165.0 | 125.0
+results\recommendation_overall_scores.csv,manufacturer,str,63,0,2,AMD | Intel
+results\recommendation_overall_scores.csv,model_split,str,63,0,2,Training CPU | Held-out CPU
+results\recommendation_overall_scores.csv,boost_clock_status,str,63,0,2,Available | Missing - Imputed
+results\recommendation_overall_scores.csv,overall_rank,int64,63,0,63,1 | 2 | 3
+results\recommendation_overall_scores.csv,overall_score_rank,int64,63,0,60,1 | 2 | 3
+results\recommendation_overall_scores.csv,manufacturer_rank,int64,63,0,35,1 | 2 | 3
+results\recommendation_rankings.csv,cpu_key,str,378,0,63,AMD_5950X | AMD_3950X | INTEL_10980XE
+results\recommendation_rankings.csv,spec_name,str,378,0,63,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X | Intel® Core™ i9-10980XE Extreme Edition Processor
+results\recommendation_rankings.csv,manufacturer,str,378,0,2,AMD | Intel
+results\recommendation_rankings.csv,cores,float64,378,0,8,16.0 | 18.0 | 12.0
+results\recommendation_rankings.csv,threads,float64,378,0,9,32.0 | 36.0 | 24.0
+results\recommendation_rankings.csv,base_clock_ghz,float64,378,0,16,3.4 | 3.5 | 3.0
+results\recommendation_rankings.csv,boost_clock_ghz,float64,360,18,17,4.9 | 4.7 | 4.6
+results\recommendation_rankings.csv,reported_tdp_w,float64,378,0,15,105.0 | 165.0 | 125.0
+results\recommendation_rankings.csv,boost_clock_status,str,378,0,2,Available | Missing - Imputed
+results\recommendation_rankings.csv,model_split,str,378,0,2,Training CPU | Held-out CPU
+results\recommendation_rankings.csv,category,str,378,0,6,Compression | Development | Media
+results\recommendation_rankings.csv,score,float64,378,0,356,274.49002902720963 | 253.44272391524277 | 239.66868991178555
+results\recommendation_rankings.csv,rank,int64,378,0,63,1 | 2 | 3
+results\recommendation_rankings.csv,manufacturer_rank,int64,378,0,35,1 | 2 | 3
+results\recommendation_rankings.csv,benchmark_count,int64,378,0,3,2 | 3 | 11
+results\recommendation_rankings.csv,observed_benchmark_count,int64,378,0,12,1 | 2 | 0
+results\recommendation_rankings.csv,observed_coverage_percent,float64,378,0,13,50.0 | 100.0 | 0.0
+results\recommendation_rankings.csv,score_source,str,378,0,1,Gradient Boosting prediction
+results\recommendation_rankings.csv,benchmark_data_scope,str,378,0,1,Historical benchmark dataset
+results\recommendation_top3.csv,cpu_key,str,18,0,5,AMD_5950X | AMD_3950X | INTEL_10980XE
+results\recommendation_top3.csv,spec_name,str,18,0,5,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X | Intel® Core™ i9-10980XE Extreme Edition Processor
+results\recommendation_top3.csv,manufacturer,str,18,0,2,AMD | Intel
+results\recommendation_top3.csv,cores,float64,18,0,4,16.0 | 18.0 | 12.0
+results\recommendation_top3.csv,threads,float64,18,0,4,32.0 | 36.0 | 24.0
+results\recommendation_top3.csv,base_clock_ghz,float64,18,0,4,3.4 | 3.5 | 3.0
+results\recommendation_top3.csv,boost_clock_ghz,float64,18,0,5,4.9 | 4.7 | 4.6
+results\recommendation_top3.csv,reported_tdp_w,float64,18,0,3,105.0 | 165.0 | 125.0
+results\recommendation_top3.csv,boost_clock_status,str,18,0,1,Available
+results\recommendation_top3.csv,model_split,str,18,0,1,Training CPU
+results\recommendation_top3.csv,category,str,18,0,6,Compression | Development | Media
+results\recommendation_top3.csv,score,float64,18,0,18,274.49002902720963 | 253.44272391524277 | 239.66868991178555
+results\recommendation_top3.csv,rank,int64,18,0,3,1 | 2 | 3
+results\recommendation_top3.csv,manufacturer_rank,int64,18,0,3,1 | 2 | 3
+results\recommendation_top3.csv,benchmark_count,int64,18,0,3,2 | 3 | 11
+results\recommendation_top3.csv,observed_benchmark_count,int64,18,0,5,1 | 2 | 3
+results\recommendation_top3.csv,observed_coverage_percent,float64,18,0,3,50.0 | 100.0 | 81.81818181818183
+results\recommendation_top3.csv,score_source,str,18,0,1,Gradient Boosting prediction
+results\recommendation_top3.csv,benchmark_data_scope,str,18,0,1,Historical benchmark dataset
+results\recommendation_top3.csv,recommendation_rank,int64,18,0,3,1 | 2 | 3
+results\recommendation_user_results.csv,cpu_key,str,5,0,5,INTEL_10980XE | INTEL_7960X | INTEL_7980XE
+results\recommendation_user_results.csv,spec_name,str,5,0,5,Intel® Core™ i9-10980XE Extreme Edition Processor | Intel® Core™ i9-7960X X-series Processor | Intel® Core™ i9-7980XE Extreme Edition Processor
+results\recommendation_user_results.csv,manufacturer,str,5,0,1,Intel
+results\recommendation_user_results.csv,cores,float64,5,0,4,18.0 | 16.0 | 10.0
+results\recommendation_user_results.csv,threads,float64,5,0,4,36.0 | 32.0 | 20.0
+results\recommendation_user_results.csv,base_clock_ghz,float64,5,0,5,3.0 | 2.8 | 2.6
+results\recommendation_user_results.csv,boost_clock_ghz,float64,5,0,3,4.6 | 4.2 | 5.3
+results\recommendation_user_results.csv,reported_tdp_w,float64,5,0,2,165.0 | 125.0
+results\recommendation_user_results.csv,boost_clock_status,str,5,0,1,Available
+results\recommendation_user_results.csv,model_split,str,5,0,2,Training CPU | Held-out CPU
+results\recommendation_user_results.csv,category,str,5,0,1,Media
+results\recommendation_user_results.csv,score,float64,5,0,4,226.14405849278594 | 210.6927454901896 | 191.659576074249
+results\recommendation_user_results.csv,rank,int64,5,0,5,4 | 5 | 6
+results\recommendation_user_results.csv,manufacturer_rank,int64,5,0,5,1 | 2 | 3
+results\recommendation_user_results.csv,benchmark_count,int64,5,0,1,2
+results\recommendation_user_results.csv,observed_benchmark_count,int64,5,0,2,2 | 1
+results\recommendation_user_results.csv,observed_coverage_percent,float64,5,0,2,100.0 | 50.0
+results\recommendation_user_results.csv,score_source,str,5,0,1,Gradient Boosting prediction
+results\recommendation_user_results.csv,benchmark_data_scope,str,5,0,1,Historical benchmark dataset
+results\recommendation_user_results.csv,recommendation_rank,int64,5,0,5,1 | 2 | 3
+results\recommendation_user_results.csv,user_workload,str,5,0,1,Media
+results\recommendation_user_results.csv,user_manufacturer_preference,str,5,0,1,Intel
+results\recommendation_user_results.csv,user_maximum_tdp,float64,0,5,0,
+results\recommendation_user_results.csv,user_requested_recommendations,int64,5,0,1,5
+results\recommendation_workload_scores.csv,cpu_key,str,315,0,63,AMD_5950X | AMD_3950X | INTEL_10980XE
+results\recommendation_workload_scores.csv,category,str,315,0,5,Compression | Development | Media
+results\recommendation_workload_scores.csv,mean_relative_log,float64,315,0,296,1.009744750175016 | 0.9299676703518461 | 0.8740873249420873
+results\recommendation_workload_scores.csv,benchmark_count,int64,315,0,2,2 | 3
+results\recommendation_workload_scores.csv,observed_benchmark_count,int64,315,0,4,1 | 2 | 0
+results\recommendation_workload_scores.csv,workload_score,float64,315,0,296,274.49002902720963 | 253.44272391524277 | 239.66868991178555
+results\recommendation_workload_scores.csv,observed_coverage_percent,float64,315,0,5,50.0 | 100.0 | 0.0
+results\recommendation_workload_scores.csv,spec_name,str,315,0,63,AMD Ryzen™ 9 5950X | AMD Ryzen™ 9 3950X | Intel® Core™ i9-10980XE Extreme Edition Processor
+results\recommendation_workload_scores.csv,cores,float64,315,0,8,16.0 | 18.0 | 12.0
+results\recommendation_workload_scores.csv,threads,float64,315,0,9,32.0 | 36.0 | 24.0
+results\recommendation_workload_scores.csv,base_clock_ghz,float64,315,0,16,3.4 | 3.5 | 3.0
+results\recommendation_workload_scores.csv,boost_clock_ghz,float64,300,15,17,4.9 | 4.7 | 4.6
+results\recommendation_workload_scores.csv,reported_tdp_w,float64,315,0,15,105.0 | 165.0 | 125.0
+results\recommendation_workload_scores.csv,manufacturer,str,315,0,2,AMD | Intel
+results\recommendation_workload_scores.csv,model_split,str,315,0,2,Training CPU | Held-out CPU
+results\recommendation_workload_scores.csv,boost_clock_status,str,315,0,2,Available | Missing - Imputed
+results\recommendation_workload_scores.csv,workload_rank,int64,315,0,63,1 | 2 | 3
+results\recommendation_workload_scores.csv,workload_score_rank,int64,315,0,63,1 | 2 | 3
+results\recommendation_workload_scores.csv,manufacturer_rank,int64,315,0,35,1 | 2 | 3
+results\test_benchmark_metrics.csv,model,str,55,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\test_benchmark_metrics.csv,category,str,55,0,5,Compression | Development | Media
+results\test_benchmark_metrics.csv,suite,str,55,0,11,pts-compress-7zip | pts-compress-pbzip2 | pts-build-gcc
+results\test_benchmark_metrics.csv,records,int64,55,0,7,12 | 11 | 2
+results\test_benchmark_metrics.csv,unique_cpus,int64,55,0,7,12 | 11 | 2
+results\test_benchmark_metrics.csv,MAE_log,float64,55,0,55,0.1690942670763024 | 0.16025206367773956 | 0.08328130125507993
+results\test_benchmark_metrics.csv,MAPE_percent,float64,55,0,55,19.027215912051105 | 15.271595310638833 | 8.741318109223496
+results\test_benchmark_metrics.csv,RMSE_log,float64,55,0,55,0.2217400114810505 | 0.1904902926147555 | 0.08931208081024433
+results\test_benchmark_metrics.csv,R2_log,float64,55,0,55,0.8611445870634057 | 0.9027583460555066 | 0.9590688715947321
+results\test_model_comparison.csv,model,str,5,0,5,Gradient Boosting | Random Forest | Ridge Regression
+results\test_model_comparison.csv,records,int64,5,0,1,102
+results\test_model_comparison.csv,unique_cpus,int64,5,0,1,13
+results\test_model_comparison.csv,MAE_log,float64,5,0,5,0.14627723670705647 | 0.18477284909825872 | 0.24994907989927947
+results\test_model_comparison.csv,MAPE_percent,float64,5,0,5,14.888370054026275 | 18.61284291275983 | 25.887766674294028
+results\test_model_comparison.csv,RMSE_log,float64,5,0,5,0.18740766402735823 | 0.2416985161390316 | 0.3370076601851314
+results\test_model_comparison.csv,Macro_MAPE_percent,float64,5,0,5,14.231193089068107 | 17.29598678136659 | 24.128576512405512
+results\test_model_comparison.csv,Macro_MAE_log,float64,5,0,5,0.14138818777125597 | 0.1770011735400046 | 0.23517834428319964
+results\test_model_comparison.csv,MAE_improvement_percent,float64,5,0,5,73.64171797864782 | 66.70503917041995 | 54.96067271111582
+results\test_model_comparison.csv,is_selected_model,bool,5,0,2,True | False
+results\test_ranking_metrics.csv,model,str,55,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\test_ranking_metrics.csv,suite,str,55,0,11,pts-build-gcc | pts-build-linux-kernel | pts-build-llvm
+results\test_ranking_metrics.csv,category,str,55,0,5,Development | Rendering | Compression
+results\test_ranking_metrics.csv,candidate_cpus,int64,55,0,7,2 | 4 | 5
+results\test_ranking_metrics.csv,eligible_for_ranking,bool,55,0,2,False | True
+results\test_ranking_metrics.csv,ranking_defined,bool,55,0,2,False | True
+results\test_ranking_metrics.csv,spearman_correlation,float64,36,19,28,0.8999999999999998 | 0.9666666666666667 | 0.9230769230769228
+results\test_ranking_metrics.csv,top1_hit,float64,36,19,2,1.0 | 0.0
+results\test_ranking_metrics.csv,top3_hit,float64,36,19,1,1.0
+results\test_ranking_metrics.csv,recommendation_regret_percent,float64,36,19,5,0.0 | 18.864468864468876 | 33.15018315018317
+results\test_ranking_summary.csv,model,str,5,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\test_ranking_summary.csv,eligible_suites,int64,5,0,1,9
+results\test_ranking_summary.csv,ranked_suites,int64,5,0,2,9 | 0
+results\test_ranking_summary.csv,Mean_Spearman,float64,4,1,4,0.9393932603140956 | 0.8556885506184236 | 0.9211661149943979
+results\test_ranking_summary.csv,Top1_hit_rate,float64,4,1,2,88.88888888888889 | 66.66666666666666
+results\test_ranking_summary.csv,Top3_hit_rate,float64,4,1,1,100.0
+results\test_ranking_summary.csv,Mean_regret_percent,float64,4,1,3,2.096052096052097 | 3.683353683353685 | 5.47037713863163
+results\test_workload_metrics.csv,model,str,25,0,5,Gradient Boosting | Linear Regression | Median Baseline
+results\test_workload_metrics.csv,category,str,25,0,5,Compression | Development | Media
+results\test_workload_metrics.csv,records,int64,25,0,5,23 | 11 | 22
+results\test_workload_metrics.csv,unique_cpus,int64,25,0,3,13 | 6 | 12
+results\test_workload_metrics.csv,MAE_log,float64,25,0,25,0.1648653871900332 | 0.13254744214368772 | 0.17855846793833352
+results\test_workload_metrics.csv,MAPE_percent,float64,25,0,25,17.231049537462628 | 12.403966492406921 | 19.88598994009463
+results\test_workload_metrics.csv,RMSE_log,float64,25,0,25,0.20738282806824382 | 0.16878540369185246 | 0.21907365454545405
+results\test_workload_metrics.csv,Macro_MAPE_percent,float64,25,0,25,17.149405611344967 | 11.7188804475176 | 19.885989940094625
+results\test_workload_metrics.csv,Macro_MAE_log,float64,25,0,25,0.16467316537702098 | 0.12331999004976057 | 0.17855846793833352
+results\validation_coverage_summary.csv,category,str,5,0,5,Compression | Development | Media
+results\validation_coverage_summary.csv,total_test_cpus,int64,5,0,1,13
+results\validation_coverage_summary.csv,complete_cpus,int64,5,0,4,10 | 2 | 9
+results\validation_coverage_summary.csv,excluded_cpus,int64,5,0,4,3 | 11 | 4
+results\validation_heldout_benchmark_scores.csv,cpu_key,str,143,0,13,INTEL_7980XE | INTEL_9900K | AMD_5800X
+results\validation_heldout_benchmark_scores.csv,spec_name,str,143,0,13,Intel® Core™ i9-7980XE Extreme Edition Processor | Intel® Core™ i9-9900K Processor | AMD Ryzen™ 7 5800X
+results\validation_heldout_benchmark_scores.csv,cores,float64,143,0,5,18.0 | 8.0 | 4.0
+results\validation_heldout_benchmark_scores.csv,threads,float64,143,0,5,36.0 | 16.0 | 8.0
+results\validation_heldout_benchmark_scores.csv,base_clock_ghz,float64,143,0,8,2.6 | 3.6 | 3.8
+results\validation_heldout_benchmark_scores.csv,boost_clock_ghz,float64,121,22,8,4.2 | 5.0 | 4.7
+results\validation_heldout_benchmark_scores.csv,reported_tdp_w,float64,143,0,6,165.0 | 95.0 | 105.0
+results\validation_heldout_benchmark_scores.csv,manufacturer,str,143,0,2,Intel | AMD
+results\validation_heldout_benchmark_scores.csv,model_split,str,143,0,1,Held-out CPU
+results\validation_heldout_benchmark_scores.csv,boost_clock_status,str,143,0,2,Available | Missing - Imputed
+results\validation_heldout_benchmark_scores.csv,suite,str,143,0,11,pts-build-gcc | pts-build-linux-kernel | pts-build-llvm
+results\validation_heldout_benchmark_scores.csv,category,str,143,0,5,Development | Rendering | Compression
+results\validation_heldout_benchmark_scores.csv,unit,str,143,0,5,Seconds | MIPS | days/ns
+results\validation_heldout_benchmark_scores.csv,direction,str,143,0,2,LOWER | HIGHER
+results\validation_heldout_benchmark_scores.csv,reference_target,float64,143,0,11,-6.889549308257997 | -4.30406509320417 | -6.8679744089702925
+results\validation_heldout_benchmark_scores.csv,predicted_target,float64,143,0,143,-6.707759318920989 | -6.8766061915205645 | -6.885185835971401
+results\validation_heldout_benchmark_scores.csv,predicted_performance,float64,143,0,143,818.7340607068421 | 969.3310471975453 | 977.6833415611409
+results\validation_heldout_benchmark_scores.csv,reference_performance,float64,143,0,11,981.958756771383 | 74.00000000000003 | 961.0
+results\validation_heldout_benchmark_scores.csv,result_availability,str,143,0,2,Prediction only | Historical observation available
+results\validation_heldout_benchmark_scores.csv,predicted_relative_log,float64,143,0,143,0.18178998933700719 | 0.012943116737432092 | 0.004363472286595282
+results\validation_heldout_benchmark_scores.csv,predicted_score,float64,143,0,143,119.93622885600035 | 101.30272414262866 | 100.43730060935836
+results\validation_heldout_benchmark_scores.csv,benchmark_rank,int64,143,0,50,9 | 13 | 15
+results\validation_heldout_benchmark_scores.csv,benchmark_score_rank,int64,143,0,49,8 | 13 | 15
+results\validation_heldout_benchmark_scores.csv,actual_target,float64,102,41,100,-6.769641976852503 | -7.652545692693921 | -4.3694478524670215
+results\validation_heldout_benchmark_scores.csv,actual_performance,float64,102,41,98,871.0 | 2106.0 | 79.0
+results\validation_heldout_benchmark_scores.csv,has_actual_result,bool,143,0,2,False | True
+results\validation_heldout_benchmark_scores.csv,actual_relative_log,float64,102,41,99,0.1199073314054937 | -0.7629963844359242 | -0.06538275926285131
+results\validation_heldout_benchmark_scores.csv,actual_score,float64,102,41,99,112.73923728718518 | 46.62672159408277 | 93.67088607594941
+results\validation_ranking_metrics.csv,category,str,6,0,6,Compression | Development | Media
+results\validation_ranking_metrics.csv,eligible_cpus,int64,6,0,5,10 | 2 | 9
+results\validation_ranking_metrics.csv,ranking_eligible,bool,6,0,2,True | False
+results\validation_ranking_metrics.csv,ranking_defined,bool,6,0,2,True | False
+results\validation_ranking_metrics.csv,spearman_correlation,float64,4,2,4,0.8666666666666665 | 0.9 | 0.9333333333333332
+results\validation_ranking_metrics.csv,kendall_tau,float64,4,2,4,0.7333333333333333 | 0.7222222222222222 | 0.8333333333333334
+results\validation_ranking_metrics.csv,top1_hit,float64,4,2,2,0.0 | 1.0
+results\validation_ranking_metrics.csv,top3_hit,float64,4,2,1,1.0
+results\validation_ranking_metrics.csv,top3_overlap_percent,float64,4,2,2,100.0 | 66.66666666666666
+results\validation_ranking_metrics.csv,recommendation_regret_percent,float64,4,2,3,15.666616989889338 | 11.764856134152422 | 0.0
+results\validation_ranking_metrics.csv,mean_absolute_rank_error,float64,4,2,4,1.2 | 0.8888888888888888 | 0.6666666666666666
+results\validation_ranking_metrics.csv,workload_MAPE_percent,float64,5,1,5,16.708868092238344 | 2.697494540412722 | 19.411209011644974
+results\validation_ranking_metrics.csv,actual_best_cpu,str,4,2,3,AMD Ryzen™ 7 3700X | AMD Ryzen™ 7 5800X | Intel® Core™ i9-7980XE Extreme Edition Processor
+results\validation_ranking_metrics.csv,predicted_best_cpu,str,4,2,3,Intel® Core™ i9-9900K Processor | AMD Ryzen™ 7 5800X | Intel® Core™ i9-7980XE Extreme Edition Processor
+results\validation_ranking_metrics.csv,actual_best_score,float64,4,2,4,158.32773303333994 | 162.71053776914266 | 162.09658739074274
+results\validation_ranking_metrics.csv,recommended_cpu_actual_score,float64,4,2,4,133.52313351023207 | 143.5678770854973 | 162.09658739074274
+results\validation_recommendation_summary.csv,total_workloads,int64,1,0,1,5
+results\validation_recommendation_summary.csv,evaluated_workloads,int64,1,0,1,4
+results\validation_recommendation_summary.csv,excluded_workloads,int64,1,0,1,1
+results\validation_recommendation_summary.csv,mean_spearman,float64,1,0,1,0.9215034965034965
+results\validation_recommendation_summary.csv,mean_kendall_tau,float64,1,0,1,0.807070707070707
+results\validation_recommendation_summary.csv,top1_hit_rate_percent,float64,1,0,1,50.0
+results\validation_recommendation_summary.csv,top3_hit_rate_percent,float64,1,0,1,100.0
+results\validation_recommendation_summary.csv,mean_top3_overlap_percent,float64,1,0,1,83.33333333333333
+results\validation_recommendation_summary.csv,mean_regret_percent,float64,1,0,1,6.85786828101044
+results\validation_recommendation_summary.csv,mean_workload_MAPE_percent,float64,1,0,1,15.82361073262545
+results\validation_winner_comparison.csv,category,str,6,0,6,Compression | Development | Media
+results\validation_winner_comparison.csv,eligible_cpus,int64,6,0,5,10 | 2 | 9
+results\validation_winner_comparison.csv,actual_best_cpu,str,4,2,3,AMD Ryzen™ 7 3700X | AMD Ryzen™ 7 5800X | Intel® Core™ i9-7980XE Extreme Edition Processor
+results\validation_winner_comparison.csv,predicted_best_cpu,str,4,2,3,Intel® Core™ i9-9900K Processor | AMD Ryzen™ 7 5800X | Intel® Core™ i9-7980XE Extreme Edition Processor
+results\validation_winner_comparison.csv,actual_best_score,float64,4,2,4,158.32773303333994 | 162.71053776914266 | 162.09658739074274
+results\validation_winner_comparison.csv,recommended_cpu_actual_score,float64,4,2,4,133.52313351023207 | 143.5678770854973 | 162.09658739074274
+results\validation_winner_comparison.csv,recommendation_regret_percent,float64,4,2,3,15.666616989889338 | 11.764856134152422 | 0.0
+results\validation_workload_coverage.csv,cpu_key,str,65,0,13,AMD_1300X | AMD_2400G | AMD_2700X
+results\validation_workload_coverage.csv,category,str,65,0,5,Compression | Development | Media
+results\validation_workload_coverage.csv,required_benchmarks,int64,65,0,2,2 | 3
+results\validation_workload_coverage.csv,available_benchmarks,int64,65,0,4,2 | 0 | 1
+results\validation_workload_coverage.csv,coverage_percent,float64,65,0,5,100.0 | 0.0 | 50.0
+results\validation_workload_coverage.csv,complete_coverage,bool,65,0,2,True | False
+results\validation_workload_rankings.csv,cpu_key,str,42,0,13,AMD_1300X | AMD_2400G | AMD_2700X
+results\validation_workload_rankings.csv,spec_name,str,42,0,13,AMD Ryzen™ 3 1300X | AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics | AMD Ryzen™ 7 2700X
+results\validation_workload_rankings.csv,manufacturer,str,42,0,2,AMD | Intel
+results\validation_workload_rankings.csv,reported_tdp_w,float64,42,0,6,65.0 | 105.0 | 95.0
+results\validation_workload_rankings.csv,boost_clock_status,str,42,0,2,Available | Missing - Imputed
+results\validation_workload_rankings.csv,category,str,42,0,5,Compression | Scientific | Media
+results\validation_workload_rankings.csv,actual_score,float64,42,0,42,41.07538384959229 | 57.44878052155269 | 49.44126321593784
+results\validation_workload_rankings.csv,predicted_score,float64,42,0,42,43.488208193989166 | 55.83127709661988 | 69.16451781915458
+results\validation_workload_rankings.csv,benchmark_count,int64,42,0,2,2 | 3
+results\validation_workload_rankings.csv,absolute_percentage_error,float64,42,0,42,5.874137057932384 | 2.8155574587453343 | 39.892295059440904
+results\validation_workload_rankings.csv,actual_rank,int64,42,0,12,9 | 10 | 7
+results\validation_workload_rankings.csv,predicted_rank,int64,42,0,12,9 | 10 | 5
+results\validation_workload_rankings.csv,rank_difference,int64,42,0,5,0 | -2 | -1
+results\validation_workload_rankings.csv,absolute_rank_error,int64,42,0,3,0 | 2 | 1
+results\xai_encoded_feature_importance.csv,encoded_feature,str,18,0,18,numeric__cores | numeric__threads | numeric__base_clock_ghz
+results\xai_encoded_feature_importance.csv,importance,float64,18,0,18,0.15685576853049707 | 0.5554225098672809 | 0.014958888356562384
+results\xai_encoded_feature_importance.csv,feature,str,18,0,7,cores | threads | base_clock_ghz
+results\xai_impurity_importance.csv,feature,str,7,0,7,threads | cores | suite
+results\xai_impurity_importance.csv,importance,float64,7,0,7,0.5554225098672809 | 0.15685576853049707 | 0.126820885555879
+results\xai_impurity_importance.csv,importance_percent,float64,7,0,7,55.54225098672809 | 15.685576853049707 | 12.6820885555879
+results\xai_permutation_details.csv,feature_group,str,400,0,8,cores | threads | base_clock_ghz
+results\xai_permutation_details.csv,repeat,int64,400,0,50,1 | 2 | 3
+results\xai_permutation_details.csv,original_MAE_log,float64,400,0,1,0.14627723670705647
+results\xai_permutation_details.csv,permuted_MAE_log,float64,400,0,398,0.23267344677829693 | 0.23948012877892377 | 0.2562469092158987
+results\xai_permutation_details.csv,MAE_increase,float64,400,0,398,0.08639621007124046 | 0.0932028920718673 | 0.10996967250884224
+results\xai_permutation_importance.csv,feature_group,str,8,0,8,all_hardware_features | cores_and_threads | threads
+results\xai_permutation_importance.csv,mean_permuted_MAE,float64,8,0,8,0.6100940959387496 | 0.48021826611017315 | 0.3585008961116112
+results\xai_permutation_importance.csv,mean_MAE_increase,float64,8,0,8,0.46381685923169313 | 0.3339410294031167 | 0.2122236594045547
+results\xai_permutation_importance.csv,std_MAE_increase,float64,8,0,8,0.10515498242510114 | 0.08645107466398201 | 0.06095540617885126
+results\xai_permutation_importance.csv,min_MAE_increase,float64,8,0,8,0.2424949463106604 | 0.14545956616914787 | 0.09048992945408055
+results\xai_permutation_importance.csv,max_MAE_increase,float64,8,0,8,0.6828406551555298 | 0.561173899069965 | 0.36930308859958494
+results\xai_permutation_importance.csv,MAE_increase_percent,float64,8,0,8,317.0806816378139 | 228.29323066300938 | 145.08317505994899

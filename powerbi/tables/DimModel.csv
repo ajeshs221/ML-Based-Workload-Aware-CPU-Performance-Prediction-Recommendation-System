@@ -1,0 +1,6 @@
+﻿model,model_type,is_selected_model,sort_order
+Gradient Boosting,Ensemble,True,1
+Random Forest,Ensemble,False,2
+Ridge Regression,Regularized Linear,False,3
+Linear Regression,Linear,False,4
+Median Baseline,Baseline,False,5

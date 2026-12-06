@@ -1,0 +1,7 @@
+category,eligible_cpus,actual_best_cpu,predicted_best_cpu,actual_best_score,recommended_cpu_actual_score,recommendation_regret_percent
+Compression,10,AMD Ryzen™ 7 3700X,Intel® Core™ i9-9900K Processor,158.32773303333994,133.52313351023207,15.666616989889338
+Development,2,,,,,
+Media,9,AMD Ryzen™ 7 5800X,Intel® Core™ i9-9900K Processor,162.71053776914266,143.5678770854973,11.764856134152422
+Rendering,9,AMD Ryzen™ 7 5800X,AMD Ryzen™ 7 5800X,162.09658739074274,162.09658739074274,0.0
+Scientific,12,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel® Core™ i9-7980XE Extreme Edition Processor,170.9682624687495,170.9682624687495,0.0
+Overall,0,,,,,

@@ -1,0 +1,6 @@
+category,total_test_cpus,complete_cpus,excluded_cpus
+Compression,13,10,3
+Development,13,2,11
+Media,13,9,4
+Rendering,13,9,4
+Scientific,13,12,1

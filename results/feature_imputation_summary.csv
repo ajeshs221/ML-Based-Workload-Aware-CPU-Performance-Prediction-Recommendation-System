@@ -1,0 +1,6 @@
+feature,training_median
+cores,6.0
+threads,12.0
+base_clock_ghz,3.6
+boost_clock_ghz,4.4
+reported_tdp_w,95.0

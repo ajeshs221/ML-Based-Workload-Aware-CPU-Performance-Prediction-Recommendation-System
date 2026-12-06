@@ -1,0 +1,17 @@
+category,suite,all_processors,existing_cpus,matching_records
+Software Development,pts-build-llvm,79,29,29
+Software Development,pts-build-gcc,38,12,12
+Software Development,pts-build-linux-kernel,50,13,13
+Software Development,pts-build-ffmpeg,69,21,21
+Rendering,pts-c-ray,300,24,24
+Rendering,pts-povray,235,26,26
+Rendering,pts-smallpt,171,21,21
+Compression,pts-compress-7zip,300,29,29
+Compression,pts-compress-pbzip2,291,17,17
+Compression,pts-compress-gzip,191,14,14
+Media Processing,pts-x264,178,27,27
+Media Processing,pts-x265,156,31,31
+Media Processing,pts-ffmpeg,165,18,18
+Scientific Computing,pts-numpy,187,28,28
+Scientific Computing,pts-namd,167,31,31
+Scientific Computing,pts-scimark2,165,10,10

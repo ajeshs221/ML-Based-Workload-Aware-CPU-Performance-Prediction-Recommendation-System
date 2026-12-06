@@ -1,0 +1,12 @@
+suite,category,unit,direction,reference_target,reference_performance,reference_score,reference_source
+pts-compress-7zip,Compression,MIPS,HIGHER,10.530388087277148,37436.00000000002,100.0,Training median direction-adjusted log target
+pts-compress-pbzip2,Compression,Seconds,LOWER,-1.6094379124341003,4.999999999999999,100.0,Training median direction-adjusted log target
+pts-build-gcc,Development,Seconds,LOWER,-6.889549308257997,981.958756771383,100.0,Training median direction-adjusted log target
+pts-build-linux-kernel,Development,Seconds,LOWER,-4.30406509320417,74.00000000000003,100.0,Training median direction-adjusted log target
+pts-build-llvm,Development,Seconds,LOWER,-6.8679744089702925,961.0,100.0,Training median direction-adjusted log target
+pts-x264,Media,FPS,HIGHER,4.276666119016055,72.0,100.0,Training median direction-adjusted log target
+pts-x265,Media,FPS,HIGHER,2.186051276738094,8.9,100.0,Training median direction-adjusted log target
+pts-c-ray,Rendering,Seconds,LOWER,-4.59511985013459,98.99999999999999,100.0,Training median direction-adjusted log target
+pts-povray,Rendering,Seconds,LOWER,-4.07753744390572,59.000000000000014,100.0,Training median direction-adjusted log target
+pts-namd,Scientific,days/ns,LOWER,-1.0543120297715298,2.87,100.0,Training median direction-adjusted log target
+pts-numpy,Scientific,Score,HIGHER,5.8916442118257715,362.00000000000017,100.0,Training median direction-adjusted log target

@@ -1,0 +1,5 @@
+benchmark,records,unique_cpus,min_performance,median_performance,max_performance
+FFmpeg Build,21,21,34.0,95.0,388.0
+GCC Compilation,12,12,805.0,1190.5,2110.0
+LLVM Compilation,29,29,500.0,1370.0,3611.0
+Linux Kernel Build,13,13,51.0,105.0,264.0

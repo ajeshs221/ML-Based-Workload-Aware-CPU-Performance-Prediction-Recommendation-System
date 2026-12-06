@@ -1,0 +1,268 @@
+Unnamed: 0,idproc,descproc,percentile,nbproc,perf,suite,cpu_key,cpu_model,category
+54,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,64th,19,0.99 +/- 0.02,pts-namd,INTEL_10980XE,Intel Core 10980XE,Scientific
+66,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,55th,24,1.24 +/- 0.03,pts-namd,INTEL_10900K,Intel Core 10900K,Scientific
+71,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,50th,17,1.30 +/- 0.01,pts-namd,INTEL_11900K,Intel Core 11900K,Scientific
+77,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,45th,20,1.49 +/- 0.09,pts-namd,AMD_3900XT,AMD Ryzen 3900XT,Scientific
+83,/s/Intel+Core+i7-7900X,Intel Core i7-7900X,42nd,3,1.6,pts-namd,INTEL_7900X,Intel Core 7900X,Scientific
+85,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,41st,7,1.75 +/- 0.07,pts-namd,INTEL_9900KS,Intel Core 9900KS,Scientific
+90,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,37th,9,1.98 +/- 0.01,pts-namd,AMD_5700G,AMD Ryzen 5700G,Scientific
+94,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,34th,16,2.12 +/- 0.06,pts-namd,INTEL_10600K,Intel Core 10600K,Scientific
+95,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,34th,16,2.13 +/- 0.06,pts-namd,AMD_3800XT,AMD Ryzen 3800XT,Scientific
+97,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,34th,7,2.18,pts-namd,INTEL_8086K,Intel Core 8086K,Scientific
+98,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,33rd,4,2.20 +/- 0.03,pts-namd,INTEL_8700K,Intel Core 8700K,Scientific
+103,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,29th,5,2.41 +/- 0.02,pts-namd,AMD_5600G,AMD Ryzen 5600G,Scientific
+111,/s/Intel+Core+i7-6800K,Intel Core i7-6800K,26th,3,2.76,pts-namd,INTEL_6800K,Intel Core 6800K,Scientific
+116,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,25th,7,2.88 +/- 0.01,pts-namd,INTEL_9400F,Intel Core 9400F,Scientific
+117,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,25th,4,2.88 +/- 0.04,pts-namd,AMD_2700,AMD Ryzen 2700,Scientific
+119,/s/AMD+Ryzen+5+3600XT+6-Core,AMD Ryzen 5 3600XT 6-Core,24th,9,2.89 +/- 0.14,pts-namd,AMD_3600XT,AMD Ryzen 3600XT,Scientific
+120,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,24th,4,2.97 +/- 0.08,pts-namd,AMD_1700,AMD Ryzen 1700,Scientific
+121,/s/Intel+Core+i5-8400,Intel Core i5-8400,24th,3,2.98 +/- 0.02,pts-namd,INTEL_8400,Intel Core 8400,Scientific
+124,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,23rd,3,3.14 +/- 0.03,pts-namd,INTEL_7700K,Intel Core 7700K,Scientific
+125,/s/Intel+Core+i7-4960X,Intel Core i7-4960X,23rd,3,3.14 +/- 0.01,pts-namd,INTEL_4960X,Intel Core 4960X,Scientific
+127,/s/Intel+Core+i7-10700T,Intel Core i7-10700T,22nd,11,3.25 +/- 0.10,pts-namd,INTEL_10700T,Intel Core 10700T,Scientific
+129,/s/Intel+Core+i3-10100,Intel Core i3-10100,20th,9,3.49 +/- 0.09,pts-namd,INTEL_10100,Intel Core 10100,Scientific
+141,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,14th,3,4.23 +/- 0.01,pts-namd,INTEL_7600K,Intel Core 7600K,Scientific
+144,/s/Intel+Core+i3-8100,Intel Core i3-8100,11th,3,4.58 +/- 0.01,pts-namd,INTEL_8100,Intel Core 8100,Scientific
+146,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,10th,3,4.75 +/- 0.01,pts-namd,INTEL_3770K,Intel Core 3770K,Scientific
+147,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,10th,8,4.80 +/- 0.04,pts-namd,AMD_3400G,AMD Ryzen 3400G,Scientific
+150,/s/Intel+Core+i5-6500,Intel Core i5-6500,8th,4,5.00 +/- 0.02,pts-namd,INTEL_6500,Intel Core 6500,Scientific
+153,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,7th,5,5.53 +/- 0.49,pts-namd,AMD_2400G,AMD Ryzen 2400G,Scientific
+158,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,5th,10,6.79 +/- 0.58,pts-namd,AMD_2200G,AMD Ryzen 2200G,Scientific
+161,/s/Intel+Core+i3-7100,Intel Core i3-7100,4th,6,7.46 +/- 0.32,pts-namd,INTEL_7100,Intel Core 7100,Scientific
+163,/s/Intel+Core+i3-4130,Intel Core i3-4130,3rd,3,9.50 +/- 0.03,pts-namd,INTEL_4130,Intel Core 4130,Scientific
+94,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,76th,20,42,pts-c-ray,AMD_3900XT,AMD Ryzen 3900XT,Rendering
+97,/s/Intel+Core+i9-7960X,Intel Core i9-7960X,74th,18,45 +/- 5,pts-c-ray,INTEL_7960X,Intel Core 7960X,Rendering
+112,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,69th,8,58,pts-c-ray,AMD_5700G,AMD Ryzen 5700G,Rendering
+115,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,68th,7,61 +/- 1,pts-c-ray,AMD_3800XT,AMD Ryzen 3800XT,Rendering
+132,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,62nd,6,75 +/- 1,pts-c-ray,AMD_5600G,AMD Ryzen 5600G,Rendering
+134,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,61st,12,76 +/- 6,pts-c-ray,INTEL_9900KS,Intel Core 9900KS,Rendering
+141,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,60th,43,81 +/- 10,pts-c-ray,AMD_1700,AMD Ryzen 1700,Rendering
+151,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,55th,17,95,pts-c-ray,INTEL_10600K,Intel Core 10600K,Rendering
+157,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,54th,44,99 +/- 14,pts-c-ray,INTEL_8700K,Intel Core 8700K,Rendering
+160,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,53rd,35,102 +/- 13,pts-c-ray,INTEL_8086K,Intel Core 8086K,Rendering
+176,/s/Intel+Core+i5-8400,Intel Core i5-8400,48th,19,132 +/- 15,pts-c-ray,INTEL_8400,Intel Core 8400,Rendering
+178,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,47th,9,141 +/- 10,pts-c-ray,AMD_3400G,AMD Ryzen 3400G,Rendering
+184,/s/Intel+Core+i3-10100,Intel Core i3-10100,46th,5,156 +/- 1,pts-c-ray,INTEL_10100,Intel Core 10100,Rendering
+187,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,45th,8,158 +/- 21,pts-c-ray,AMD_2400G,AMD Ryzen 2400G,Rendering
+188,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,44th,18,163 +/- 8,pts-c-ray,INTEL_7700K,Intel Core 7700K,Rendering
+190,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,43rd,9,169 +/- 22,pts-c-ray,AMD_2200G,AMD Ryzen 2200G,Rendering
+197,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,42nd,11,180 +/- 25,pts-c-ray,INTEL_7600K,Intel Core 7600K,Rendering
+199,/s/Intel+Core+i7-4960X,Intel Core i7-4960X,42nd,13,182 +/- 12,pts-c-ray,INTEL_4960X,Intel Core 4960X,Rendering
+207,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,39th,12,204 +/- 23,pts-c-ray,INTEL_4770K,Intel Core 4770K,Rendering
+210,/s/Intel+Core+i3-8100,Intel Core i3-8100,38th,18,208 +/- 24,pts-c-ray,INTEL_8100,Intel Core 8100,Rendering
+214,/s/Intel+Core+i5-6500,Intel Core i5-6500,37th,44,220 +/- 18,pts-c-ray,INTEL_6500,Intel Core 6500,Rendering
+228,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,32nd,8,271 +/- 33,pts-c-ray,INTEL_3770K,Intel Core 3770K,Rendering
+234,/s/Intel+Core+i7-2700K,Intel Core i7-2700K,29th,30,308 +/- 29,pts-c-ray,INTEL_2700K,Intel Core 2700K,Rendering
+251,/s/Intel+Core+i3-4130,Intel Core i3-4130,20th,11,483 +/- 23,pts-c-ray,INTEL_4130,Intel Core 4130,Rendering
+9,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,73rd,4,805 +/- 1,pts-build-gcc,AMD_3900XT,AMD Ryzen 3900XT,Development
+10,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,72nd,4,811,pts-build-gcc,INTEL_10980XE,Intel Core 10980XE,Development
+11,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,70th,8,849 +/- 29,pts-build-gcc,INTEL_11900K,Intel Core 11900K,Development
+14,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,61st,3,973 +/- 10,pts-build-gcc,AMD_3800XT,AMD Ryzen 3800XT,Development
+17,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,55th,14,991 +/- 4,pts-build-gcc,AMD_5700G,AMD Ryzen 5700G,Development
+22,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,42nd,6,1128 +/- 1,pts-build-gcc,AMD_5600G,AMD Ryzen 5600G,Development
+23,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,39th,3,1253 +/- 6,pts-build-gcc,INTEL_8700K,Intel Core 8700K,Development
+25,/s/Intel+Core+i5-11600K,Intel Core i5-11600K,34th,4,1333 +/- 12,pts-build-gcc,INTEL_11600K,Intel Core 11600K,Development
+26,/s/Intel+Core+i7-10700T,Intel Core i7-10700T,28th,4,1553 +/- 4,pts-build-gcc,INTEL_10700T,Intel Core 10700T,Development
+30,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,22nd,3,1645 +/- 30,pts-build-gcc,AMD_2700,AMD Ryzen 2700,Development
+35,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,12th,4,2106 +/- 15,pts-build-gcc,INTEL_4770K,Intel Core 4770K,Development
+36,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,11th,4,2110 +/- 5,pts-build-gcc,INTEL_7600K,Intel Core 7600K,Development
+34,/s/Intel+Core+i9-7960X,Intel Core i9-7960X,72nd,3,21.9,pts-x265,INTEL_7960X,Intel Core 7960X,Media
+36,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,69th,18,21.2 +/- 2.1,pts-x265,INTEL_10980XE,Intel Core 10980XE,Media
+48,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,63rd,10,19.3 +/- 0.6,pts-x265,AMD_3900XT,AMD Ryzen 3900XT,Media
+50,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,59th,17,18.6 +/- 0.4,pts-x265,INTEL_10900K,Intel Core 10900K,Media
+54,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,54th,32,15.6 +/- 0.4,pts-x265,INTEL_11900K,Intel Core 11900K,Media
+60,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,50th,3,14.2 +/- 0.1,pts-x265,INTEL_9900KS,Intel Core 9900KS,Media
+62,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,47th,10,13.3 +/- 0.3,pts-x265,AMD_5600G,AMD Ryzen 5600G,Media
+66,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,45th,11,12.4 +/- 0.4,pts-x265,INTEL_10600K,Intel Core 10600K,Media
+68,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,43rd,4,12.2 +/- 0.1,pts-x265,INTEL_8086K,Intel Core 8086K,Media
+69,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,43rd,13,12.0 +/- 0.5,pts-x265,AMD_3800XT,AMD Ryzen 3800XT,Media
+70,/s/Intel+Core+i5-11600K,Intel Core i5-11600K,43rd,8,12.0 +/- 1.8,pts-x265,INTEL_11600K,Intel Core 11600K,Media
+72,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,42nd,3,11.8 +/- 0.1,pts-x265,INTEL_8700K,Intel Core 8700K,Media
+77,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,38th,9,10.4 +/- 0.1,pts-x265,AMD_5700G,AMD Ryzen 5700G,Media
+84,/s/Intel+Core+i5-8400,Intel Core i5-8400,34th,3,8.9,pts-x265,INTEL_8400,Intel Core 8400,Media
+85,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,34th,3,8.9,pts-x265,INTEL_9400F,Intel Core 9400F,Media
+89,/s/Intel+Core+i7-6800K,Intel Core i7-6800K,34th,7,8.8 +/- 0.3,pts-x265,INTEL_6800K,Intel Core 6800K,Media
+93,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,33rd,3,8.5,pts-x265,INTEL_7700K,Intel Core 7700K,Media
+102,/s/Intel+Core+i7-10700T,Intel Core i7-10700T,29th,5,7.8 +/- 1.0,pts-x265,INTEL_10700T,Intel Core 10700T,Media
+103,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,29th,3,7.8 +/- 0.1,pts-x265,AMD_2700,AMD Ryzen 2700,Media
+106,/s/Intel+Core+i3-10100,Intel Core i3-10100,28th,3,7.6,pts-x265,INTEL_10100,Intel Core 10100,Media
+113,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,25th,3,6.9,pts-x265,INTEL_7600K,Intel Core 7600K,Media
+117,/s/Intel+Core+i3-8100,Intel Core i3-8100,24th,3,6.7,pts-x265,INTEL_8100,Intel Core 8100,Media
+121,/s/Intel+Core+i7-4960X,Intel Core i7-4960X,23rd,3,6.4 +/- 0.1,pts-x265,INTEL_4960X,Intel Core 4960X,Media
+126,/s/Intel+Core+i5-6500,Intel Core i5-6500,21st,3,6.1,pts-x265,INTEL_6500,Intel Core 6500,Media
+128,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,19th,4,5.9 +/- 0.1,pts-x265,INTEL_4770K,Intel Core 4770K,Media
+134,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,16th,4,5.3,pts-x265,AMD_2400G,AMD Ryzen 2400G,Media
+137,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,14th,4,4.7 +/- 0.3,pts-x265,AMD_2200G,AMD Ryzen 2200G,Media
+140,/s/Intel+Core+i3-7100,Intel Core i3-7100,13th,3,4.5,pts-x265,INTEL_7100,Intel Core 7100,Media
+142,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,12th,4,4.4 +/- 0.3,pts-x265,INTEL_3770K,Intel Core 3770K,Media
+149,/s/Intel+Core+i7-2700K,Intel Core i7-2700K,9th,3,3.4,pts-x265,INTEL_2700K,Intel Core 2700K,Media
+154,/s/Intel+Core+i3-4130,Intel Core i3-4130,7th,3,2.8,pts-x265,INTEL_4130,Intel Core 4130,Media
+53,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,70th,16,138 +/- 5,pts-x264,INTEL_10980XE,Intel Core 10980XE,Media
+57,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,68th,11,133 +/- 18,pts-x264,AMD_3900XT,AMD Ryzen 3900XT,Media
+58,/s/Intel+Core+i9-7960X,Intel Core i9-7960X,68th,4,133 +/- 1,pts-x264,INTEL_7960X,Intel Core 7960X,Media
+61,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,66th,21,125 +/- 6,pts-x264,INTEL_10900K,Intel Core 10900K,Media
+63,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,64th,17,117 +/- 3,pts-x264,INTEL_11900K,Intel Core 11900K,Media
+76,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,57th,6,99 +/- 2,pts-x264,AMD_3800XT,AMD Ryzen 3800XT,Media
+78,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,56th,7,96 +/- 2,pts-x264,AMD_5700G,AMD Ryzen 5700G,Media
+79,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,56th,12,96 +/- 3,pts-x264,INTEL_9900KS,Intel Core 9900KS,Media
+87,/s/Intel+Core+i5-11600K,Intel Core i5-11600K,52nd,5,89 +/- 4,pts-x264,INTEL_11600K,Intel Core 11600K,Media
+90,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,51st,10,83 +/- 3,pts-x264,AMD_5600G,AMD Ryzen 5600G,Media
+101,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,46th,19,75 +/- 1,pts-x264,INTEL_10600K,Intel Core 10600K,Media
+104,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,44th,4,71 +/- 6,pts-x264,INTEL_8700K,Intel Core 8700K,Media
+107,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,42nd,4,67 +/- 10,pts-x264,AMD_1700,AMD Ryzen 1700,Media
+108,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,42nd,3,66 +/- 2,pts-x264,AMD_2700,AMD Ryzen 2700,Media
+115,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,39th,3,56,pts-x264,INTEL_9400F,Intel Core 9400F,Media
+116,/s/Intel+Core+i5-8400,Intel Core i5-8400,39th,4,55 +/- 1,pts-x264,INTEL_8400,Intel Core 8400,Media
+119,/s/Intel+Core+i7-6800K,Intel Core i7-6800K,38th,7,52 +/- 1,pts-x264,INTEL_6800K,Intel Core 6800K,Media
+122,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,36th,3,50 +/- 1,pts-x264,INTEL_7700K,Intel Core 7700K,Media
+131,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,32nd,10,39 +/- 2,pts-x264,AMD_3400G,AMD Ryzen 3400G,Media
+132,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,31st,6,38 +/- 1,pts-x264,INTEL_4770K,Intel Core 4770K,Media
+137,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,28th,7,33,pts-x264,INTEL_7600K,Intel Core 7600K,Media
+138,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,28th,5,33 +/- 4,pts-x264,AMD_2400G,AMD Ryzen 2400G,Media
+143,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,25th,4,29 +/- 2,pts-x264,INTEL_3770K,Intel Core 3770K,Media
+144,/s/Intel+Core+i3-8100,Intel Core i3-8100,25th,6,29 +/- 3,pts-x264,INTEL_8100,Intel Core 8100,Media
+149,/s/Intel+Core+i5-6500,Intel Core i5-6500,24th,17,27,pts-x264,INTEL_6500,Intel Core 6500,Media
+153,/s/Intel+Core+i7-2700K,Intel Core i7-2700K,21st,3,25 +/- 1,pts-x264,INTEL_2700K,Intel Core 2700K,Media
+163,/s/Intel+Core+i3-4130,Intel Core i3-4130,17th,4,15,pts-x264,INTEL_4130,Intel Core 4130,Media
+52,/s/Intel+Core+i9-7960X,Intel Core i9-7960X,86th,32,86240 +/- 5056,pts-compress-7zip,INTEL_7960X,Intel Core 7960X,Compression
+57,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,84th,13,78717 +/- 4296,pts-compress-7zip,AMD_3900XT,AMD Ryzen 3900XT,Compression
+70,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,80th,43,64201 +/- 5212,pts-compress-7zip,INTEL_10900K,Intel Core 10900K,Compression
+74,/s/Intel+Core+i7-7900X,Intel Core i7-7900X,79th,7,61527 +/- 1595,pts-compress-7zip,INTEL_7900X,Intel Core 7900X,Compression
+77,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,78th,26,59774 +/- 2564,pts-compress-7zip,INTEL_11900K,Intel Core 11900K,Compression
+91,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,75th,10,53026 +/- 1665,pts-compress-7zip,INTEL_9900KS,Intel Core 9900KS,Compression
+99,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,72nd,9,44297 +/- 355,pts-compress-7zip,AMD_5700G,AMD Ryzen 5700G,Compression
+101,/s/Intel+Core+i5-11600K,Intel Core i5-11600K,71st,7,43362 +/- 2996,pts-compress-7zip,INTEL_11600K,Intel Core 11600K,Compression
+105,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,70th,36,42214 +/- 2692,pts-compress-7zip,INTEL_8086K,Intel Core 8086K,Compression
+109,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,70th,11,41599 +/- 586,pts-compress-7zip,INTEL_10600K,Intel Core 10600K,Compression
+116,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,69th,65,40427 +/- 3123,pts-compress-7zip,INTEL_8700K,Intel Core 8700K,Compression
+124,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,65th,39,35839 +/- 2025,pts-compress-7zip,AMD_2700,AMD Ryzen 2700,Compression
+131,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,63rd,62,32733 +/- 3113,pts-compress-7zip,AMD_1700,AMD Ryzen 1700,Compression
+140,/s/Intel+Core+i7-4960X,Intel Core i7-4960X,61st,14,29890 +/- 730,pts-compress-7zip,INTEL_4960X,Intel Core 4960X,Compression
+148,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,59th,43,28539 +/- 2100,pts-compress-7zip,INTEL_7700K,Intel Core 7700K,Compression
+157,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,57th,7,25981 +/- 1558,pts-compress-7zip,INTEL_9400F,Intel Core 9400F,Compression
+159,/s/Intel+Core+i3-10100,Intel Core i3-10100,56th,7,25316 +/- 1181,pts-compress-7zip,INTEL_10100,Intel Core 10100,Compression
+161,/s/Intel+Core+i5-8400,Intel Core i5-8400,56th,16,24778 +/- 2497,pts-compress-7zip,INTEL_8400,Intel Core 8400,Compression
+172,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,53rd,18,23018 +/- 2026,pts-compress-7zip,INTEL_4770K,Intel Core 4770K,Compression
+181,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,51st,14,21333 +/- 2603,pts-compress-7zip,INTEL_3770K,Intel Core 3770K,Compression
+194,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,48th,9,19420 +/- 1180,pts-compress-7zip,AMD_3400G,AMD Ryzen 3400G,Compression
+201,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,46th,27,18302 +/- 804,pts-compress-7zip,AMD_2400G,AMD Ryzen 2400G,Compression
+202,/s/Intel+Core+i7-2700K,Intel Core i7-2700K,46th,30,18003 +/- 1492,pts-compress-7zip,INTEL_2700K,Intel Core 2700K,Compression
+206,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,45th,9,17491 +/- 317,pts-compress-7zip,INTEL_7600K,Intel Core 7600K,Compression
+213,/s/Intel+Core+i3-8100,Intel Core i3-8100,43rd,26,16566 +/- 672,pts-compress-7zip,INTEL_8100,Intel Core 8100,Compression
+222,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,41st,17,15372 +/- 1227,pts-compress-7zip,AMD_2200G,AMD Ryzen 2200G,Compression
+225,/s/Intel+Core+i5-6500,Intel Core i5-6500,40th,37,15205 +/- 860,pts-compress-7zip,INTEL_6500,Intel Core 6500,Compression
+241,/s/Intel+Core+i3-7100,Intel Core i3-7100,37th,7,13020 +/- 848,pts-compress-7zip,INTEL_7100,Intel Core 7100,Compression
+254,/s/Intel+Core+i3-4130,Intel Core i3-4130,30th,11,8955 +/- 771,pts-compress-7zip,INTEL_4130,Intel Core 4130,Compression
+9,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,99th,4,2,pts-compress-pbzip2,INTEL_10980XE,Intel Core 10980XE,Compression
+14,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,97th,6,2,pts-compress-pbzip2,AMD_3900XT,AMD Ryzen 3900XT,Compression
+29,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,93rd,16,3,pts-compress-pbzip2,INTEL_10900K,Intel Core 10900K,Compression
+35,/s/Intel+Core+i7-7900X,Intel Core i7-7900X,92nd,4,3,pts-compress-pbzip2,INTEL_7900X,Intel Core 7900X,Compression
+83,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,80th,11,5,pts-compress-pbzip2,AMD_2700,AMD Ryzen 2700,Compression
+89,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,78th,20,5,pts-compress-pbzip2,INTEL_8700K,Intel Core 8700K,Compression
+96,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,75th,3,6 +/- 1,pts-compress-pbzip2,INTEL_8086K,Intel Core 8086K,Compression
+108,/s/Intel+Core+i7-6800K,Intel Core i7-6800K,72nd,21,7,pts-compress-pbzip2,INTEL_6800K,Intel Core 6800K,Compression
+118,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,68th,30,8 +/- 1,pts-compress-pbzip2,INTEL_7700K,Intel Core 7700K,Compression
+120,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,68th,3,8,pts-compress-pbzip2,INTEL_9400F,Intel Core 9400F,Compression
+123,/s/Intel+Core+i5-8400,Intel Core i5-8400,67th,4,8 +/- 1,pts-compress-pbzip2,INTEL_8400,Intel Core 8400,Compression
+146,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,60th,3,9,pts-compress-pbzip2,AMD_3400G,AMD Ryzen 3400G,Compression
+151,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,58th,19,10 +/- 1,pts-compress-pbzip2,INTEL_4770K,Intel Core 4770K,Compression
+154,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,57th,5,10,pts-compress-pbzip2,AMD_2400G,AMD Ryzen 2400G,Compression
+169,/s/Intel+Core+i3-8100,Intel Core i3-8100,49th,12,12,pts-compress-pbzip2,INTEL_8100,Intel Core 8100,Compression
+174,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,48th,5,13,pts-compress-pbzip2,AMD_2200G,AMD Ryzen 2200G,Compression
+179,/s/Intel+Core+i5-6500,Intel Core i5-6500,47th,4,13,pts-compress-pbzip2,INTEL_6500,Intel Core 6500,Compression
+6,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,93rd,14,504 +/- 17,pts-numpy,INTEL_11900K,Intel Core 11900K,Scientific
+7,/s/Intel+Core+i5-11600K,Intel Core i5-11600K,92nd,5,477 +/- 5,pts-numpy,INTEL_11600K,Intel Core 11600K,Scientific
+9,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,90th,11,447 +/- 9,pts-numpy,INTEL_9900KS,Intel Core 9900KS,Scientific
+12,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,89th,19,443 +/- 35,pts-numpy,INTEL_10900K,Intel Core 10900K,Scientific
+17,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,88th,4,437 +/- 27,pts-numpy,INTEL_8086K,Intel Core 8086K,Scientific
+19,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,87th,8,433 +/- 4,pts-numpy,AMD_3800XT,AMD Ryzen 3800XT,Scientific
+27,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,80th,17,410 +/- 10,pts-numpy,INTEL_10600K,Intel Core 10600K,Scientific
+30,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,79th,13,407 +/- 25,pts-numpy,AMD_3900XT,AMD Ryzen 3900XT,Scientific
+35,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,77th,4,401 +/- 12,pts-numpy,INTEL_8700K,Intel Core 8700K,Scientific
+46,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,70th,11,371 +/- 12,pts-numpy,INTEL_10980XE,Intel Core 10980XE,Scientific
+53,/s/Intel+Core+i7-7900X,Intel Core i7-7900X,67th,4,362 +/- 3,pts-numpy,INTEL_7900X,Intel Core 7900X,Scientific
+54,/s/Intel+Core+i3-10100,Intel Core i3-10100,67th,6,361 +/- 9,pts-numpy,INTEL_10100,Intel Core 10100,Scientific
+63,/s/Intel+Core+i5-8400,Intel Core i5-8400,62nd,4,343 +/- 9,pts-numpy,INTEL_8400,Intel Core 8400,Scientific
+66,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,59th,5,332 +/- 14,pts-numpy,INTEL_9400F,Intel Core 9400F,Scientific
+117,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,36th,7,299 +/- 6,pts-numpy,INTEL_7600K,Intel Core 7600K,Scientific
+120,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,35th,6,298 +/- 20,pts-numpy,AMD_2700,AMD Ryzen 2700,Scientific
+121,/s/Intel+Core+i3-8100,Intel Core i3-8100,34th,4,297 +/- 4,pts-numpy,INTEL_8100,Intel Core 8100,Scientific
+125,/s/Intel+Core+i3-7100,Intel Core i3-7100,32nd,9,295 +/- 20,pts-numpy,INTEL_7100,Intel Core 7100,Scientific
+134,/s/Intel+Core+i5-6500,Intel Core i5-6500,28th,4,286 +/- 9,pts-numpy,INTEL_6500,Intel Core 6500,Scientific
+136,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,28th,3,286 +/- 10,pts-numpy,AMD_3400G,AMD Ryzen 3400G,Scientific
+143,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,22nd,7,273 +/- 37,pts-numpy,AMD_2400G,AMD Ryzen 2400G,Scientific
+152,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,21st,3,266 +/- 1,pts-numpy,INTEL_4770K,Intel Core 4770K,Scientific
+156,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,19th,12,263 +/- 10,pts-numpy,AMD_1700,AMD Ryzen 1700,Scientific
+165,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,16th,4,248 +/- 11,pts-numpy,AMD_2200G,AMD Ryzen 2200G,Scientific
+170,/s/Intel+Core+i7-4960X,Intel Core i7-4960X,13th,4,222 +/- 6,pts-numpy,INTEL_4960X,Intel Core 4960X,Scientific
+176,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,11th,4,198 +/- 3,pts-numpy,INTEL_3770K,Intel Core 3770K,Scientific
+178,/s/Intel+Core+i7-2700K,Intel Core i7-2700K,10th,4,193 +/- 11,pts-numpy,INTEL_2700K,Intel Core 2700K,Scientific
+180,/s/Intel+Core+i3-4130,Intel Core i3-4130,9th,4,166 +/- 2,pts-numpy,INTEL_4130,Intel Core 4130,Scientific
+70,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,72nd,9,31 +/- 1,pts-povray,AMD_3900XT,AMD Ryzen 3900XT,Rendering
+76,/s/Intel+Core+i9-7960X,Intel Core i9-7960X,69th,5,34 +/- 4,pts-povray,INTEL_7960X,Intel Core 7960X,Rendering
+77,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,68th,16,34 +/- 1,pts-povray,INTEL_10900K,Intel Core 10900K,Rendering
+86,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,66th,10,38 +/- 1,pts-povray,INTEL_11900K,Intel Core 11900K,Rendering
+93,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,63rd,6,42,pts-povray,AMD_5700G,AMD Ryzen 5700G,Rendering
+95,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,62nd,7,43,pts-povray,AMD_3800XT,AMD Ryzen 3800XT,Rendering
+99,/s/Intel+Core+i7-7900X,Intel Core i7-7900X,59th,13,46 +/- 4,pts-povray,INTEL_7900X,Intel Core 7900X,Rendering
+101,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,58th,4,48,pts-povray,INTEL_9900KS,Intel Core 9900KS,Rendering
+111,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,54th,6,51 +/- 1,pts-povray,AMD_5600G,AMD Ryzen 5600G,Rendering
+117,/s/Intel+Core+i5-11600K,Intel Core i5-11600K,52nd,5,55 +/- 4,pts-povray,INTEL_11600K,Intel Core 11600K,Rendering
+122,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,50th,11,58 +/- 4,pts-povray,AMD_2700,AMD Ryzen 2700,Rendering
+129,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,49th,16,60 +/- 1,pts-povray,INTEL_10600K,Intel Core 10600K,Rendering
+133,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,47th,24,62 +/- 3,pts-povray,INTEL_8700K,Intel Core 8700K,Rendering
+134,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,45th,35,66 +/- 5,pts-povray,AMD_1700,AMD Ryzen 1700,Rendering
+135,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,45th,7,67 +/- 7,pts-povray,INTEL_8086K,Intel Core 8086K,Rendering
+146,/s/Intel+Core+i7-6800K,Intel Core i7-6800K,41st,3,76 +/- 4,pts-povray,INTEL_6800K,Intel Core 6800K,Rendering
+156,/s/Intel+Core+i5-8400,Intel Core i5-8400,37th,5,88 +/- 1,pts-povray,INTEL_8400,Intel Core 8400,Rendering
+157,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,37th,25,89 +/- 4,pts-povray,INTEL_7700K,Intel Core 7700K,Rendering
+164,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,34th,3,106 +/- 3,pts-povray,AMD_3400G,AMD Ryzen 3400G,Rendering
+167,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,33rd,15,112 +/- 3,pts-povray,AMD_2400G,AMD Ryzen 2400G,Rendering
+172,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,31st,5,122 +/- 9,pts-povray,INTEL_4770K,Intel Core 4770K,Rendering
+173,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,31st,5,124 +/- 1,pts-povray,INTEL_7600K,Intel Core 7600K,Rendering
+180,/s/Intel+Core+i3-8100,Intel Core i3-8100,28th,24,138 +/- 3,pts-povray,INTEL_8100,Intel Core 8100,Rendering
+189,/s/Intel+Core+i5-6500,Intel Core i5-6500,26th,3,149 +/- 1,pts-povray,INTEL_6500,Intel Core 6500,Rendering
+194,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,24th,8,158 +/- 3,pts-povray,AMD_2200G,AMD Ryzen 2200G,Rendering
+215,/s/Intel+Core+i3-4130,Intel Core i3-4130,14th,3,267,pts-povray,INTEL_4130,Intel Core 4130,Rendering
+34,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,45th,4,500 +/- 2,pts-build-llvm,AMD_3900XT,AMD Ryzen 3900XT,Development
+35,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,44th,3,569,pts-build-llvm,AMD_3800XT,AMD Ryzen 3800XT,Development
+36,/s/Intel+Core+i9-10900K,Intel Core i9-10900K,42nd,4,579,pts-build-llvm,INTEL_10900K,Intel Core 10900K,Development
+37,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,39th,24,645 +/- 41,pts-build-llvm,INTEL_11900K,Intel Core 11900K,Development
+39,/s/Intel+Core+i7-7900X,Intel Core i7-7900X,38th,3,681 +/- 1,pts-build-llvm,INTEL_7900X,Intel Core 7900X,Development
+40,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,34th,9,704 +/- 2,pts-build-llvm,AMD_5700G,AMD Ryzen 5700G,Development
+41,/s/Intel+Core+i9-9900KS,Intel Core i9-9900KS,32nd,3,741,pts-build-llvm,INTEL_9900KS,Intel Core 9900KS,Development
+43,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,31st,4,834 +/- 1,pts-build-llvm,AMD_5600G,AMD Ryzen 5600G,Development
+45,/s/AMD+Ryzen+5+3600XT+6-Core,AMD Ryzen 5 3600XT 6-Core,29th,3,924 +/- 2,pts-build-llvm,AMD_3600XT,AMD Ryzen 3600XT,Development
+47,/s/Intel+Core+i5-10600K,Intel Core i5-10600K,28th,4,947 +/- 52,pts-build-llvm,INTEL_10600K,Intel Core 10600K,Development
+48,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,27th,3,961 +/- 1,pts-build-llvm,AMD_2700,AMD Ryzen 2700,Development
+49,/s/Intel+Core+i7-8086K,Intel Core i7-8086K,27th,3,971,pts-build-llvm,INTEL_8086K,Intel Core 8086K,Development
+50,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,26th,3,990,pts-build-llvm,INTEL_8700K,Intel Core 8700K,Development
+52,/s/AMD+Ryzen+7+1700+Eight-Core,AMD Ryzen 7 1700 Eight-Core,25th,3,1080 +/- 1,pts-build-llvm,AMD_1700,AMD Ryzen 1700,Development
+54,/s/Intel+Core+i5-8400,Intel Core i5-8400,22nd,3,1370 +/- 43,pts-build-llvm,INTEL_8400,Intel Core 8400,Development
+55,/s/Intel+Core+i7-6800K,Intel Core i7-6800K,22nd,3,1370 +/- 1,pts-build-llvm,INTEL_6800K,Intel Core 6800K,Development
+56,/s/Intel+Core+i7-7700K,Intel Core i7-7700K,21st,3,1378 +/- 1,pts-build-llvm,INTEL_7700K,Intel Core 7700K,Development
+57,/s/Intel+Core+i5-9400F,Intel Core i5-9400F,21st,3,1383 +/- 4,pts-build-llvm,INTEL_9400F,Intel Core 9400F,Development
+61,/s/Intel+Core+i3-10100,Intel Core i3-10100,18th,3,1607 +/- 2,pts-build-llvm,INTEL_10100,Intel Core 10100,Development
+62,/s/Intel+Core+i7-4960X,Intel Core i7-4960X,17th,3,1711 +/- 18,pts-build-llvm,INTEL_4960X,Intel Core 4960X,Development
+66,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,14th,3,1815 +/- 2,pts-build-llvm,AMD_3400G,AMD Ryzen 3400G,Development
+67,/s/AMD+Ryzen+5+2400G,AMD Ryzen 5 2400G,13th,5,1891 +/- 5,pts-build-llvm,AMD_2400G,AMD Ryzen 2400G,Development
+70,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,10th,6,2032 +/- 16,pts-build-llvm,INTEL_4770K,Intel Core 4770K,Development
+72,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,9th,3,2096 +/- 2,pts-build-llvm,INTEL_7600K,Intel Core 7600K,Development
+74,/s/Intel+Core+i5-6500,Intel Core i5-6500,8th,4,2328 +/- 2,pts-build-llvm,INTEL_6500,Intel Core 6500,Development
+75,/s/Intel+Core+i7-3770K,Intel Core i7-3770K,7th,4,2386 +/- 1,pts-build-llvm,INTEL_3770K,Intel Core 3770K,Development
+76,/s/Intel+Core+i7-2700K,Intel Core i7-2700K,6th,3,2515 +/- 1,pts-build-llvm,INTEL_2700K,Intel Core 2700K,Development
+78,/s/AMD+Ryzen+3+2200G,AMD Ryzen 3 2200G,5th,3,2758 +/- 6,pts-build-llvm,AMD_2200G,AMD Ryzen 2200G,Development
+80,/s/Intel+Core+i3-7100,Intel Core i3-7100,3rd,6,3611 +/- 4,pts-build-llvm,INTEL_7100,Intel Core 7100,Development
+10,/s/Intel+Core+i9-10980XE,Intel Core i9-10980XE,79th,3,51,pts-build-linux-kernel,INTEL_10980XE,Intel Core 10980XE,Development
+16,/s/AMD+Ryzen+9+3900XT+12-Core,AMD Ryzen 9 3900XT 12-Core,72nd,4,57 +/- 1,pts-build-linux-kernel,AMD_3900XT,AMD Ryzen 3900XT,Development
+17,/s/Intel+Core+i9-7960X,Intel Core i9-7960X,71st,3,60 +/- 5,pts-build-linux-kernel,INTEL_7960X,Intel Core 7960X,Development
+21,/s/AMD+Ryzen+7+3800XT+8-Core,AMD Ryzen 7 3800XT 8-Core,65th,3,74,pts-build-linux-kernel,AMD_3800XT,AMD Ryzen 3800XT,Development
+23,/s/Intel+Core+i9-11900K,Intel Core i9-11900K,59th,28,77 +/- 2,pts-build-linux-kernel,INTEL_11900K,Intel Core 11900K,Development
+25,/s/AMD+Ryzen+7+5700G,AMD Ryzen 7 5700G,53rd,25,85 +/- 5,pts-build-linux-kernel,AMD_5700G,AMD Ryzen 5700G,Development
+29,/s/AMD+Ryzen+5+5600G,AMD Ryzen 5 5600G,42nd,6,105 +/- 2,pts-build-linux-kernel,AMD_5600G,AMD Ryzen 5600G,Development
+32,/s/Intel+Core+i7-8700K,Intel Core i7-8700K,36th,4,126 +/- 11,pts-build-linux-kernel,INTEL_8700K,Intel Core 8700K,Development
+33,/s/AMD+Ryzen+7+2700+Eight-Core,AMD Ryzen 7 2700 Eight-Core,36th,3,127 +/- 9,pts-build-linux-kernel,AMD_2700,AMD Ryzen 2700,Development
+34,/s/Intel+Core+i7-10700T,Intel Core i7-10700T,33rd,4,153 +/- 1,pts-build-linux-kernel,INTEL_10700T,Intel Core 10700T,Development
+38,/s/AMD+Ryzen+5+3400G,AMD Ryzen 5 3400G,28th,4,203 +/- 1,pts-build-linux-kernel,AMD_3400G,AMD Ryzen 3400G,Development
+44,/s/Intel+Core+i7-4770K,Intel Core i7-4770K,22nd,4,244 +/- 16,pts-build-linux-kernel,INTEL_4770K,Intel Core 4770K,Development
+45,/s/Intel+Core+i5-7600K,Intel Core i5-7600K,21st,4,264,pts-build-linux-kernel,INTEL_7600K,Intel Core 7600K,Development

@@ -1,0 +1,379 @@
+cpu_key,spec_name,manufacturer,cores,threads,base_clock_ghz,boost_clock_ghz,reported_tdp_w,boost_clock_status,model_split,category,score,rank,manufacturer_rank,benchmark_count,observed_benchmark_count,observed_coverage_percent,score_source,benchmark_data_scope
+AMD_5950X,AMD Ryzen™ 9 5950X,AMD,16.0,32.0,3.4,4.9,105.0,Available,Training CPU,Compression,274.49002902720963,1,1,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3950X,AMD Ryzen™ 9 3950X,AMD,16.0,32.0,3.5,4.7,105.0,Available,Training CPU,Compression,253.44272391524277,2,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,Intel,18.0,36.0,3.0,4.6,165.0,Available,Training CPU,Compression,239.66868991178555,3,1,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5900X,AMD Ryzen™ 9 5900X,AMD,12.0,24.0,3.7,4.8,105.0,Available,Training CPU,Compression,232.42365256200546,4,3,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900X,AMD Ryzen™ 9 3900X,AMD,12.0,24.0,3.8,4.6,105.0,Available,Training CPU,Compression,220.79997383350744,5,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900XT,AMD Ryzen™ 9 3900XT,AMD,12.0,24.0,3.8,4.7,105.0,Available,Training CPU,Compression,220.79997383350744,6,5,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,Intel,16.0,32.0,2.8,4.2,165.0,Available,Training CPU,Compression,216.6169718816153,7,2,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,18.0,36.0,2.6,4.2,165.0,Available,Held-out CPU,Compression,216.6169718816153,8,3,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10900K,Intel® Core™ i9-10900K Processor,Intel,10.0,20.0,3.7,5.3,125.0,Available,Training CPU,Compression,180.0974394340018,9,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,Intel,10.0,20.0,3.3,4.3,140.0,Available,Training CPU,Compression,160.23106601607736,10,5,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,8.0,16.0,3.6,5.0,125.0,Available,Training CPU,Compression,154.85504397522217,11,6,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11900K,Intel® Core™ i9-11900K Processor,Intel,8.0,16.0,3.5,5.3,125.0,Available,Training CPU,Compression,153.32973317315555,12,7,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800XT,AMD Ryzen™ 7 3800XT,AMD,8.0,16.0,3.9,4.7,105.0,Available,Training CPU,Compression,152.50361001996018,13,6,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5800X,AMD Ryzen™ 7 5800X,AMD,8.0,16.0,3.8,4.7,105.0,Available,Held-out CPU,Compression,148.9165566800452,14,7,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5700G,AMD Ryzen™ 7 5700G,AMD,8.0,16.0,3.8,4.6,65.0,Available,Training CPU,Compression,142.6656693199905,15,8,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,8.0,16.0,3.6,5.0,95.0,Available,Held-out CPU,Compression,139.85612535488104,16,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800X,AMD Ryzen™ 7 3800X,AMD,8.0,16.0,3.9,4.5,105.0,Available,Training CPU,Compression,136.31304362364173,17,9,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,Intel,8.0,16.0,4.0,5.0,127.0,Available,Training CPU,Compression,133.36396244736085,18,9,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700X,AMD Ryzen™ 7 2700X,AMD,8.0,16.0,3.7,4.3,105.0,Available,Held-out CPU,Compression,129.9309638360817,19,10,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600X,AMD Ryzen™ 5 5600X,AMD,6.0,12.0,3.7,4.6,65.0,Available,Training CPU,Compression,127.01058976134296,20,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3700X,AMD Ryzen™ 7 3700X,AMD,8.0,16.0,3.6,4.4,65.0,Available,Held-out CPU,Compression,125.82120037355212,21,12,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600G,AMD Ryzen™ 5 5600G,AMD,6.0,12.0,3.9,4.4,65.0,Available,Training CPU,Compression,117.85986598120097,22,13,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11600K,Intel® Core™ i5-11600K Processor,Intel,6.0,12.0,3.9,4.9,125.0,Available,Training CPU,Compression,113.53319690927866,23,10,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600XT,AMD Ryzen™ 5 3600XT,AMD,6.0,12.0,3.8,4.5,95.0,Available,Training CPU,Compression,111.79671220900748,24,14,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600X,AMD Ryzen™ 5 3600X,AMD,6.0,12.0,3.8,4.4,95.0,Available,Training CPU,Compression,110.43827918132332,25,15,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8700K,Intel® Core™ i7-8700K Processor,Intel,6.0,12.0,3.7,4.7,95.0,Available,Training CPU,Compression,107.40161104567633,26,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600,AMD Ryzen™ 5 3600,AMD,6.0,12.0,3.6,4.2,65.0,Available,Training CPU,Compression,105.1743280794353,27,16,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10600K,Intel® Core™ i5-10600K Processor,Intel,6.0,12.0,4.1,4.8,125.0,Available,Training CPU,Compression,104.89289311060813,28,12,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600X,AMD Ryzen™ 5 2600X,AMD,6.0,12.0,3.6,4.2,95.0,Available,Training CPU,Compression,100.92542171707235,29,17,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8086K,Intel® Core™ i7-8086K Processor,Intel,6.0,12.0,4.0,5.0,95.0,Available,Training CPU,Compression,100.63747023041927,30,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700X,AMD Ryzen™ 7 1700X,AMD,8.0,16.0,3.4,3.8,95.0,Available,Training CPU,Compression,99.54944435203014,31,18,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1800X,AMD Ryzen™ 7 1800X,AMD,8.0,16.0,3.6,4.0,95.0,Available,Training CPU,Compression,98.86219592747622,32,19,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700,AMD Ryzen™ 7 2700,AMD,8.0,16.0,3.2,4.1,65.0,Available,Training CPU,Compression,98.37553307722635,33,20,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,8.0,16.0,3.0,3.5,140.0,Available,Training CPU,Compression,95.49236309828582,34,14,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700,AMD Ryzen™ 7 1700 Processor,AMD,8.0,16.0,3.0,3.7,65.0,Available,Training CPU,Compression,94.07665791304932,35,21,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600,AMD Ryzen™ 5 2600,AMD,6.0,12.0,3.4,3.9,65.0,Available,Training CPU,Compression,90.13374485207379,36,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10700T,Intel® Core™ i7-10700T Processor,Intel,8.0,16.0,2.0,4.5,35.0,Available,Training CPU,Compression,84.68360088611873,37,15,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.7,4.2,65.0,Available,Held-out CPU,Compression,78.91168026058355,38,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3300X,AMD Ryzen™ 3 3300X,AMD,4.0,8.0,3.8,4.3,65.0,Available,Training CPU,Compression,78.82087807903395,39,24,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6800K,Intel® Core™ i7-6800K Processor,Intel,6.0,12.0,3.4,3.6,140.0,Available,Training CPU,Compression,78.3069926988886,40,16,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7700K,Intel® Core™ i7-7700K Processor,Intel,4.0,8.0,4.2,4.5,91.0,Available,Training CPU,Compression,71.01283492441632,41,17,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10100,Intel® Core™ i3-10100 Processor,Intel,4.0,8.0,3.6,4.3,65.0,Available,Training CPU,Compression,70.44757776376032,42,18,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,Intel,6.0,12.0,3.6,4.0,130.0,Available,Training CPU,Compression,70.22794124741422,43,19,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8400,Intel® Core™ i5-8400 Processor,Intel,6.0,6.0,2.8,4.0,65.0,Available,Training CPU,Compression,70.05153595465644,44,20,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.6,3.9,65.0,Available,Held-out CPU,Compression,69.16451781915458,45,25,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3100,AMD Ryzen™ 3 3100,AMD,4.0,8.0,3.6,3.9,65.0,Available,Training CPU,Compression,69.16451781915458,46,26,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9400F,Intel® Core™ i5-9400F Processor,Intel,6.0,6.0,2.9,4.1,65.0,Available,Held-out CPU,Compression,65.80875025131705,47,21,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,4.0,8.0,4.0,4.4,88.0,Available,Training CPU,Compression,62.75147350901875,48,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,4.0,8.0,3.3,3.7,65.0,Available,Training CPU,Compression,53.367413591868775,49,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4770K,Intel® Core™ i7-4770K Processor,Intel,4.0,8.0,3.5,3.9,84.0,Available,Held-out CPU,Compression,51.2733288144471,50,24,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7600K,Intel® Core™ i5-7600K Processor,Intel,4.0,4.0,3.8,4.2,91.0,Available,Training CPU,Compression,50.17384466562878,51,25,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8100,Intel® Core™ i3-8100 Processor,Intel,4.0,4.0,3.6,,65.0,Missing - Imputed,Held-out CPU,Compression,49.35016070574866,52,26,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3770K,Intel® Core™ i7-3770K Processor,Intel,4.0,8.0,3.5,3.9,77.0,Available,Training CPU,Compression,47.35274600801965,53,27,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1300X,AMD Ryzen™ 3 1300X,AMD,4.0,4.0,3.5,3.7,65.0,Available,Held-out CPU,Compression,43.488208193989166,54,27,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,AMD,4.0,4.0,3.5,3.7,65.0,Available,Training CPU,Compression,43.488208193989166,55,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,4.0,4.0,3.5,3.9,88.0,Available,Training CPU,Compression,43.24805227361302,56,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,4.0,4.0,3.4,3.8,84.0,Available,Training CPU,Compression,42.92945892041899,57,29,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2700K,Intel® Core™ i7-2700K Processor,Intel,4.0,8.0,3.5,3.9,95.0,Available,Training CPU,Compression,42.5538584694528,58,30,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6500,Intel® Core™ i5-6500 Processor,Intel,4.0,4.0,3.2,3.6,65.0,Available,Training CPU,Compression,41.556404693674104,59,31,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,4.0,4.0,3.3,3.7,95.0,Available,Held-out CPU,Compression,38.56689990497938,60,32,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,4.0,4.0,3.2,3.6,77.0,Available,Training CPU,Compression,37.32814600932381,61,33,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7100,Intel® Core™ i3-7100 Processor,Intel,2.0,4.0,3.9,,51.0,Missing - Imputed,Training CPU,Compression,36.10649553888976,62,34,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4130,Intel® Core™ i3-4130 Processor,Intel,2.0,4.0,3.4,,54.0,Missing - Imputed,Held-out CPU,Compression,33.68432267063374,63,35,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5950X,AMD Ryzen™ 9 5950X,AMD,16.0,32.0,3.4,4.9,105.0,Available,Training CPU,Development,184.7811163614081,1,1,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3950X,AMD Ryzen™ 9 3950X,AMD,16.0,32.0,3.5,4.7,105.0,Available,Training CPU,Development,163.20103489998894,2,2,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5900X,AMD Ryzen™ 9 5900X,AMD,12.0,24.0,3.7,4.8,105.0,Available,Training CPU,Development,159.1879272662809,3,3,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,Intel,18.0,36.0,3.0,4.6,165.0,Available,Training CPU,Development,153.91773073255425,4,1,3,2,66.66666666666666,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900XT,AMD Ryzen™ 9 3900XT,AMD,12.0,24.0,3.8,4.7,105.0,Available,Training CPU,Development,144.8393992018941,5,4,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900X,AMD Ryzen™ 9 3900X,AMD,12.0,24.0,3.8,4.6,105.0,Available,Training CPU,Development,144.1513401661129,6,5,3,2,66.66666666666666,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,Intel,16.0,32.0,2.8,4.2,165.0,Available,Training CPU,Development,141.8334236208266,7,2,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,18.0,36.0,2.6,4.2,165.0,Available,Held-out CPU,Development,141.8334236208266,8,3,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10900K,Intel® Core™ i9-10900K Processor,Intel,10.0,20.0,3.7,5.3,125.0,Available,Training CPU,Development,133.42639346895092,9,4,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11900K,Intel® Core™ i9-11900K Processor,Intel,8.0,16.0,3.5,5.3,125.0,Available,Training CPU,Development,118.5159404895922,10,5,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,8.0,16.0,3.6,5.0,125.0,Available,Training CPU,Development,118.21549289620017,11,6,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800XT,AMD Ryzen™ 7 3800XT,AMD,8.0,16.0,3.9,4.7,105.0,Available,Training CPU,Development,113.2754620784907,12,6,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5800X,AMD Ryzen™ 7 5800X,AMD,8.0,16.0,3.8,4.7,105.0,Available,Held-out CPU,Development,110.2536399946225,13,7,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,Intel,10.0,20.0,3.3,4.3,140.0,Available,Training CPU,Development,109.75091978871522,14,7,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5700G,AMD Ryzen™ 7 5700G,AMD,8.0,16.0,3.8,4.6,65.0,Available,Training CPU,Development,104.28358180803828,15,8,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,8.0,16.0,3.6,5.0,95.0,Available,Held-out CPU,Development,103.29509581850465,16,8,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,Intel,8.0,16.0,4.0,5.0,127.0,Available,Training CPU,Development,101.99711749344927,17,9,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800X,AMD Ryzen™ 7 3800X,AMD,8.0,16.0,3.9,4.5,105.0,Available,Training CPU,Development,100.57930238868961,18,9,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700X,AMD Ryzen™ 7 2700X,AMD,8.0,16.0,3.7,4.3,105.0,Available,Held-out CPU,Development,94.77786420908411,19,10,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600X,AMD Ryzen™ 5 5600X,AMD,6.0,12.0,3.7,4.6,65.0,Available,Training CPU,Development,92.02093273435634,20,11,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3700X,AMD Ryzen™ 7 3700X,AMD,8.0,16.0,3.6,4.4,65.0,Available,Held-out CPU,Development,91.49733864438232,21,12,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600G,AMD Ryzen™ 5 5600G,AMD,6.0,12.0,3.9,4.4,65.0,Available,Training CPU,Development,88.2718415457944,22,13,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11600K,Intel® Core™ i5-11600K Processor,Intel,6.0,12.0,3.9,4.9,125.0,Available,Training CPU,Development,83.91743291534182,23,10,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600XT,AMD Ryzen™ 5 3600XT,AMD,6.0,12.0,3.8,4.5,95.0,Available,Training CPU,Development,82.33976475226257,24,14,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600X,AMD Ryzen™ 5 3600X,AMD,6.0,12.0,3.8,4.4,95.0,Available,Training CPU,Development,81.35507068395604,25,15,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10600K,Intel® Core™ i5-10600K Processor,Intel,6.0,12.0,4.1,4.8,125.0,Available,Training CPU,Development,78.15676093282026,26,11,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8700K,Intel® Core™ i7-8700K Processor,Intel,6.0,12.0,3.7,4.7,95.0,Available,Training CPU,Development,77.0838535442002,27,12,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600,AMD Ryzen™ 5 3600,AMD,6.0,12.0,3.6,4.2,65.0,Available,Training CPU,Development,77.05135871885295,28,16,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8086K,Intel® Core™ i7-8086K Processor,Intel,6.0,12.0,4.0,5.0,95.0,Available,Training CPU,Development,75.56952964459612,29,13,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600X,AMD Ryzen™ 5 2600X,AMD,6.0,12.0,3.6,4.2,95.0,Available,Training CPU,Development,72.96013805929043,30,17,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700X,AMD Ryzen™ 7 1700X,AMD,8.0,16.0,3.4,3.8,95.0,Available,Training CPU,Development,70.95612138715533,31,18,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700,AMD Ryzen™ 7 2700,AMD,8.0,16.0,3.2,4.1,65.0,Available,Training CPU,Development,70.46221351180563,32,19,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1800X,AMD Ryzen™ 7 1800X,AMD,8.0,16.0,3.6,4.0,95.0,Available,Training CPU,Development,69.5338925355404,33,20,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,8.0,16.0,3.0,3.5,140.0,Available,Training CPU,Development,69.00710066115305,34,14,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600,AMD Ryzen™ 5 2600,AMD,6.0,12.0,3.4,3.9,65.0,Available,Training CPU,Development,68.41474854868284,35,21,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700,AMD Ryzen™ 7 1700 Processor,AMD,8.0,16.0,3.0,3.7,65.0,Available,Training CPU,Development,67.64831215514477,36,22,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10700T,Intel® Core™ i7-10700T Processor,Intel,8.0,16.0,2.0,4.5,35.0,Available,Training CPU,Development,63.60432707634591,37,15,3,2,66.66666666666666,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3300X,AMD Ryzen™ 3 3300X,AMD,4.0,8.0,3.8,4.3,65.0,Available,Training CPU,Development,61.92378722487118,38,23,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.7,4.2,65.0,Available,Held-out CPU,Development,60.78208328959273,39,24,3,2,66.66666666666666,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6800K,Intel® Core™ i7-6800K Processor,Intel,6.0,12.0,3.4,3.6,140.0,Available,Training CPU,Development,58.72099738157919,40,16,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8400,Intel® Core™ i5-8400 Processor,Intel,6.0,6.0,2.8,4.0,65.0,Available,Training CPU,Development,56.19946946738163,41,17,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7700K,Intel® Core™ i7-7700K Processor,Intel,4.0,8.0,4.2,4.5,91.0,Available,Training CPU,Development,56.15987670977459,42,18,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10100,Intel® Core™ i3-10100 Processor,Intel,4.0,8.0,3.6,4.3,65.0,Available,Training CPU,Development,55.95417036893241,43,19,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.6,3.9,65.0,Available,Held-out CPU,Development,54.418341597933185,44,25,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3100,AMD Ryzen™ 3 3100,AMD,4.0,8.0,3.6,3.9,65.0,Available,Training CPU,Development,54.418341597933185,45,26,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9400F,Intel® Core™ i5-9400F Processor,Intel,6.0,6.0,2.9,4.1,65.0,Available,Held-out CPU,Development,52.55602000430063,46,20,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,Intel,6.0,12.0,3.6,4.0,130.0,Available,Training CPU,Development,51.105635361347765,47,21,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,4.0,8.0,4.0,4.4,88.0,Available,Training CPU,Development,49.39548125536264,48,22,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,4.0,8.0,3.3,3.7,65.0,Available,Training CPU,Development,42.47352210215393,49,23,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8100,Intel® Core™ i3-8100 Processor,Intel,4.0,4.0,3.6,,65.0,Missing - Imputed,Held-out CPU,Development,41.2077341738532,50,24,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4770K,Intel® Core™ i7-4770K Processor,Intel,4.0,8.0,3.5,3.9,84.0,Available,Held-out CPU,Development,40.35567439712644,51,25,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7600K,Intel® Core™ i5-7600K Processor,Intel,4.0,4.0,3.8,4.2,91.0,Available,Training CPU,Development,39.48756609457275,52,26,3,3,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3770K,Intel® Core™ i7-3770K Processor,Intel,4.0,8.0,3.5,3.9,77.0,Available,Training CPU,Development,36.06392094468215,53,27,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1300X,AMD Ryzen™ 3 1300X,AMD,4.0,4.0,3.5,3.7,65.0,Available,Held-out CPU,Development,35.597612279594756,54,27,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,AMD,4.0,4.0,3.5,3.7,65.0,Available,Training CPU,Development,35.597612279594756,55,28,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,4.0,4.0,3.4,3.8,84.0,Available,Training CPU,Development,35.018190798228666,56,28,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,4.0,4.0,3.5,3.9,88.0,Available,Training CPU,Development,34.76200740082399,57,29,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6500,Intel® Core™ i5-6500 Processor,Intel,4.0,4.0,3.2,3.6,65.0,Available,Training CPU,Development,34.724214585664,58,30,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2700K,Intel® Core™ i7-2700K Processor,Intel,4.0,8.0,3.5,3.9,95.0,Available,Training CPU,Development,33.36507400424401,59,31,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,4.0,4.0,3.3,3.7,95.0,Available,Held-out CPU,Development,30.900363871863217,60,32,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7100,Intel® Core™ i3-7100 Processor,Intel,2.0,4.0,3.9,,51.0,Missing - Imputed,Training CPU,Development,30.808422331508694,61,33,3,1,33.33333333333333,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,4.0,4.0,3.2,3.6,77.0,Available,Training CPU,Development,29.549654038248917,62,34,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4130,Intel® Core™ i3-4130 Processor,Intel,2.0,4.0,3.4,,54.0,Missing - Imputed,Held-out CPU,Development,28.960440291159177,63,35,3,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5950X,AMD Ryzen™ 9 5950X,AMD,16.0,32.0,3.4,4.9,105.0,Available,Training CPU,Media,275.0823396948865,1,1,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3950X,AMD Ryzen™ 9 3950X,AMD,16.0,32.0,3.5,4.7,105.0,Available,Training CPU,Media,237.73802168564004,2,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5900X,AMD Ryzen™ 9 5900X,AMD,12.0,24.0,3.7,4.8,105.0,Available,Training CPU,Media,232.65612281210912,3,3,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,Intel,18.0,36.0,3.0,4.6,165.0,Available,Training CPU,Media,226.14405849278594,4,1,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,Intel,16.0,32.0,2.8,4.2,165.0,Available,Training CPU,Media,210.6927454901896,5,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,18.0,36.0,2.6,4.2,165.0,Available,Held-out CPU,Media,210.6927454901896,6,3,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900X,AMD Ryzen™ 9 3900X,AMD,12.0,24.0,3.8,4.6,105.0,Available,Training CPU,Media,207.64012989308029,7,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900XT,AMD Ryzen™ 9 3900XT,AMD,12.0,24.0,3.8,4.7,105.0,Available,Training CPU,Media,207.64012989308029,8,5,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10900K,Intel® Core™ i9-10900K Processor,Intel,10.0,20.0,3.7,5.3,125.0,Available,Training CPU,Media,191.659576074249,9,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11900K,Intel® Core™ i9-11900K Processor,Intel,8.0,16.0,3.5,5.3,125.0,Available,Training CPU,Media,164.8252478441266,10,5,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,8.0,16.0,3.6,5.0,125.0,Available,Training CPU,Media,164.40740237253496,11,6,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,Intel,10.0,20.0,3.3,4.3,140.0,Available,Training CPU,Media,154.7106651986922,12,7,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800XT,AMD Ryzen™ 7 3800XT,AMD,8.0,16.0,3.9,4.7,105.0,Available,Training CPU,Media,148.87434021330432,13,6,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,8.0,16.0,3.6,5.0,95.0,Available,Held-out CPU,Media,148.72749165526017,14,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5800X,AMD Ryzen™ 7 5800X,AMD,8.0,16.0,3.8,4.7,105.0,Available,Held-out CPU,Media,145.36984384791901,15,7,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,Intel,8.0,16.0,4.0,5.0,127.0,Available,Training CPU,Media,143.3560777045499,16,9,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5700G,AMD Ryzen™ 7 5700G,AMD,8.0,16.0,3.8,4.6,65.0,Available,Training CPU,Media,138.94192249644618,17,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600X,AMD Ryzen™ 5 5600X,AMD,6.0,12.0,3.7,4.6,65.0,Available,Training CPU,Media,134.8929255392744,18,9,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800X,AMD Ryzen™ 7 3800X,AMD,8.0,16.0,3.9,4.5,105.0,Available,Training CPU,Media,132.0873755124782,19,10,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11600K,Intel® Core™ i5-11600K Processor,Intel,6.0,12.0,3.9,4.9,125.0,Available,Training CPU,Media,125.57622195341295,20,10,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700X,AMD Ryzen™ 7 2700X,AMD,8.0,16.0,3.7,4.3,105.0,Available,Held-out CPU,Media,125.03371514806332,21,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600G,AMD Ryzen™ 5 5600G,AMD,6.0,12.0,3.9,4.4,65.0,Available,Training CPU,Media,124.71518771746221,22,12,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3700X,AMD Ryzen™ 7 3700X,AMD,8.0,16.0,3.6,4.4,65.0,Available,Held-out CPU,Media,121.69328546234297,23,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10600K,Intel® Core™ i5-10600K Processor,Intel,6.0,12.0,4.1,4.8,125.0,Available,Training CPU,Media,119.33378997079677,24,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8086K,Intel® Core™ i7-8086K Processor,Intel,6.0,12.0,4.0,5.0,95.0,Available,Training CPU,Media,114.43581030139663,25,12,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600XT,AMD Ryzen™ 5 3600XT,AMD,6.0,12.0,3.8,4.5,95.0,Available,Training CPU,Media,113.9060225102567,26,14,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8700K,Intel® Core™ i7-8700K Processor,Intel,6.0,12.0,3.7,4.7,95.0,Available,Training CPU,Media,113.82250822043984,27,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600X,AMD Ryzen™ 5 3600X,AMD,6.0,12.0,3.8,4.4,95.0,Available,Training CPU,Media,111.92694660699894,28,15,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600,AMD Ryzen™ 5 3600,AMD,6.0,12.0,3.6,4.2,65.0,Available,Training CPU,Media,109.52708138112325,29,16,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600X,AMD Ryzen™ 5 2600X,AMD,6.0,12.0,3.6,4.2,95.0,Available,Training CPU,Media,100.66589343173311,30,17,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700X,AMD Ryzen™ 7 1700X,AMD,8.0,16.0,3.4,3.8,95.0,Available,Training CPU,Media,95.53555047020468,31,18,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1800X,AMD Ryzen™ 7 1800X,AMD,8.0,16.0,3.6,4.0,95.0,Available,Training CPU,Media,92.64729300466456,32,19,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700,AMD Ryzen™ 7 2700,AMD,8.0,16.0,3.2,4.1,65.0,Available,Training CPU,Media,92.16912744949427,33,20,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600,AMD Ryzen™ 5 2600,AMD,6.0,12.0,3.4,3.9,65.0,Available,Training CPU,Media,91.93073752812346,34,21,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,8.0,16.0,3.0,3.5,140.0,Available,Training CPU,Media,91.46156951329677,35,14,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700,AMD Ryzen™ 7 1700 Processor,AMD,8.0,16.0,3.0,3.7,65.0,Available,Training CPU,Media,89.3461896136132,36,22,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10700T,Intel® Core™ i7-10700T Processor,Intel,8.0,16.0,2.0,4.5,35.0,Available,Training CPU,Media,84.99774914611584,37,15,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3300X,AMD Ryzen™ 3 3300X,AMD,4.0,8.0,3.8,4.3,65.0,Available,Training CPU,Media,83.87697972721284,38,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.7,4.2,65.0,Available,Held-out CPU,Media,83.83867433333107,39,24,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8400,Intel® Core™ i5-8400 Processor,Intel,6.0,6.0,2.8,4.0,65.0,Available,Training CPU,Media,81.5691639861196,40,16,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6800K,Intel® Core™ i7-6800K Processor,Intel,6.0,12.0,3.4,3.6,140.0,Available,Training CPU,Media,78.13823480292794,41,17,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7700K,Intel® Core™ i7-7700K Processor,Intel,4.0,8.0,4.2,4.5,91.0,Available,Training CPU,Media,77.23254137730434,42,18,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10100,Intel® Core™ i3-10100 Processor,Intel,4.0,8.0,3.6,4.3,65.0,Available,Training CPU,Media,76.29860702607358,43,19,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9400F,Intel® Core™ i5-9400F Processor,Intel,6.0,6.0,2.9,4.1,65.0,Available,Held-out CPU,Media,73.83854581783406,44,20,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.6,3.9,65.0,Available,Held-out CPU,Media,69.80026553439662,45,25,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3100,AMD Ryzen™ 3 3100,AMD,4.0,8.0,3.6,3.9,65.0,Available,Training CPU,Media,69.80026553439662,46,26,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,Intel,6.0,12.0,3.6,4.0,130.0,Available,Training CPU,Media,68.12767749937952,47,21,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,4.0,8.0,4.0,4.4,88.0,Available,Training CPU,Media,67.02725037288504,48,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7600K,Intel® Core™ i5-7600K Processor,Intel,4.0,4.0,3.8,4.2,91.0,Available,Training CPU,Media,60.03486777963596,49,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8100,Intel® Core™ i3-8100 Processor,Intel,4.0,4.0,3.6,,65.0,Missing - Imputed,Held-out CPU,Media,59.03909320065532,50,24,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,4.0,8.0,3.3,3.7,65.0,Available,Training CPU,Media,57.045204112706806,51,25,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4770K,Intel® Core™ i7-4770K Processor,Intel,4.0,8.0,3.5,3.9,84.0,Available,Held-out CPU,Media,51.405194661984474,52,26,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,4.0,4.0,3.4,3.8,84.0,Available,Training CPU,Media,49.54110107747725,53,27,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,4.0,4.0,3.5,3.9,88.0,Available,Training CPU,Media,49.07776710991329,54,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1300X,AMD Ryzen™ 3 1300X,AMD,4.0,4.0,3.5,3.7,65.0,Available,Held-out CPU,Media,48.19218454021181,55,27,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,AMD,4.0,4.0,3.5,3.7,65.0,Available,Training CPU,Media,48.19218454021181,56,28,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6500,Intel® Core™ i5-6500 Processor,Intel,4.0,4.0,3.2,3.6,65.0,Available,Training CPU,Media,47.4743175870627,57,29,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3770K,Intel® Core™ i7-3770K Processor,Intel,4.0,8.0,3.5,3.9,77.0,Available,Training CPU,Media,45.73879153205813,58,30,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,4.0,4.0,3.3,3.7,95.0,Available,Held-out CPU,Media,44.17122970715143,59,31,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7100,Intel® Core™ i3-7100 Processor,Intel,2.0,4.0,3.9,,51.0,Missing - Imputed,Training CPU,Media,43.81598092019154,60,32,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2700K,Intel® Core™ i7-2700K Processor,Intel,4.0,8.0,3.5,3.9,95.0,Available,Training CPU,Media,42.45035967530561,61,33,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4130,Intel® Core™ i3-4130 Processor,Intel,2.0,4.0,3.4,,54.0,Missing - Imputed,Held-out CPU,Media,40.34453952463171,62,34,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,4.0,4.0,3.2,3.6,77.0,Available,Training CPU,Media,39.11514592600193,63,35,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5950X,AMD Ryzen™ 9 5950X,AMD,16.0,32.0,3.4,4.9,105.0,Available,Training CPU,Rendering,279.0182450254565,1,1,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3950X,AMD Ryzen™ 9 3950X,AMD,16.0,32.0,3.5,4.7,105.0,Available,Training CPU,Rendering,251.1253850881442,2,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5900X,AMD Ryzen™ 9 5900X,AMD,12.0,24.0,3.7,4.8,105.0,Available,Training CPU,Rendering,229.13797684794423,3,3,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,Intel,18.0,36.0,3.0,4.6,165.0,Available,Training CPU,Rendering,215.8065025210323,4,1,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900X,AMD Ryzen™ 9 3900X,AMD,12.0,24.0,3.8,4.6,105.0,Available,Training CPU,Rendering,212.25851873166707,5,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900XT,AMD Ryzen™ 9 3900XT,AMD,12.0,24.0,3.8,4.7,105.0,Available,Training CPU,Rendering,212.25851873166707,6,5,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,Intel,16.0,32.0,2.8,4.2,165.0,Available,Training CPU,Rendering,193.70548435591402,7,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,18.0,36.0,2.6,4.2,165.0,Available,Held-out CPU,Rendering,193.70548435591402,8,3,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10900K,Intel® Core™ i9-10900K Processor,Intel,10.0,20.0,3.7,5.3,125.0,Available,Training CPU,Rendering,175.88254663504816,9,4,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800XT,AMD Ryzen™ 7 3800XT,AMD,8.0,16.0,3.9,4.7,105.0,Available,Training CPU,Rendering,153.95314870010435,10,6,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11900K,Intel® Core™ i9-11900K Processor,Intel,8.0,16.0,3.5,5.3,125.0,Available,Training CPU,Rendering,152.84431194429712,11,5,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,8.0,16.0,3.6,5.0,125.0,Available,Training CPU,Rendering,152.45683912420546,12,6,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5800X,AMD Ryzen™ 7 5800X,AMD,8.0,16.0,3.8,4.7,105.0,Available,Held-out CPU,Rendering,150.16249752917048,13,7,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5700G,AMD Ryzen™ 7 5700G,AMD,8.0,16.0,3.8,4.6,65.0,Available,Training CPU,Rendering,147.99677134276294,14,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,Intel,10.0,20.0,3.3,4.3,140.0,Available,Training CPU,Rendering,143.01318019824762,15,7,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,8.0,16.0,3.6,5.0,95.0,Available,Held-out CPU,Rendering,137.91668100961675,16,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800X,AMD Ryzen™ 7 3800X,AMD,8.0,16.0,3.9,4.5,105.0,Available,Training CPU,Rendering,136.5935011671125,17,9,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3700X,AMD Ryzen™ 7 3700X,AMD,8.0,16.0,3.6,4.4,65.0,Available,Held-out CPU,Rendering,129.624040166715,18,10,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700X,AMD Ryzen™ 7 2700X,AMD,8.0,16.0,3.7,4.3,105.0,Available,Held-out CPU,Rendering,129.155913255477,19,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,Intel,8.0,16.0,4.0,5.0,127.0,Available,Training CPU,Rendering,128.68580480520646,20,9,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600X,AMD Ryzen™ 5 5600X,AMD,6.0,12.0,3.7,4.6,65.0,Available,Training CPU,Rendering,126.6197633221586,21,12,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600G,AMD Ryzen™ 5 5600G,AMD,6.0,12.0,3.9,4.4,65.0,Available,Training CPU,Rendering,117.1961204208382,22,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11600K,Intel® Core™ i5-11600K Processor,Intel,6.0,12.0,3.9,4.9,125.0,Available,Training CPU,Rendering,110.31385863547696,23,10,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600XT,AMD Ryzen™ 5 3600XT,AMD,6.0,12.0,3.8,4.5,95.0,Available,Training CPU,Rendering,109.15163370583846,24,14,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600X,AMD Ryzen™ 5 3600X,AMD,6.0,12.0,3.8,4.4,95.0,Available,Training CPU,Rendering,107.25516358680684,25,15,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600,AMD Ryzen™ 5 3600,AMD,6.0,12.0,3.6,4.2,65.0,Available,Training CPU,Rendering,104.296246982734,26,16,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700,AMD Ryzen™ 7 2700,AMD,8.0,16.0,3.2,4.1,65.0,Available,Training CPU,Rendering,102.34920764523368,27,17,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700X,AMD Ryzen™ 7 1700X,AMD,8.0,16.0,3.4,3.8,95.0,Available,Training CPU,Rendering,101.33343935162262,28,18,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8700K,Intel® Core™ i7-8700K Processor,Intel,6.0,12.0,3.7,4.7,95.0,Available,Training CPU,Rendering,100.6603884669166,29,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700,AMD Ryzen™ 7 1700 Processor,AMD,8.0,16.0,3.0,3.7,65.0,Available,Training CPU,Rendering,99.55984402877749,30,19,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10600K,Intel® Core™ i5-10600K Processor,Intel,6.0,12.0,4.1,4.8,125.0,Available,Training CPU,Rendering,99.08633774687476,31,12,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1800X,AMD Ryzen™ 7 1800X,AMD,8.0,16.0,3.6,4.0,95.0,Available,Training CPU,Rendering,98.76066325486168,32,20,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600X,AMD Ryzen™ 5 2600X,AMD,6.0,12.0,3.6,4.2,95.0,Available,Training CPU,Rendering,97.8589942491153,33,21,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8086K,Intel® Core™ i7-8086K Processor,Intel,6.0,12.0,4.0,5.0,95.0,Available,Training CPU,Rendering,96.90660499481805,34,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600,AMD Ryzen™ 5 2600,AMD,6.0,12.0,3.4,3.9,65.0,Available,Training CPU,Rendering,90.3550833502612,35,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,8.0,16.0,3.0,3.5,140.0,Available,Training CPU,Rendering,88.71128075285705,36,14,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10700T,Intel® Core™ i7-10700T Processor,Intel,8.0,16.0,2.0,4.5,35.0,Available,Training CPU,Rendering,83.49978627927547,37,15,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3300X,AMD Ryzen™ 3 3300X,AMD,4.0,8.0,3.8,4.3,65.0,Available,Training CPU,Rendering,77.14708714346811,38,23,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.7,4.2,65.0,Available,Held-out CPU,Rendering,77.11185519342091,39,24,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6800K,Intel® Core™ i7-6800K Processor,Intel,6.0,12.0,3.4,3.6,140.0,Available,Training CPU,Rendering,72.36909887678586,40,16,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8400,Intel® Core™ i5-8400 Processor,Intel,6.0,6.0,2.8,4.0,65.0,Available,Training CPU,Rendering,69.8174858944557,41,17,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.6,3.9,65.0,Available,Held-out CPU,Rendering,66.99307148953831,42,25,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3100,AMD Ryzen™ 3 3100,AMD,4.0,8.0,3.6,3.9,65.0,Available,Training CPU,Rendering,66.99307148953831,43,26,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10100,Intel® Core™ i3-10100 Processor,Intel,4.0,8.0,3.6,4.3,65.0,Available,Training CPU,Rendering,65.70147169281194,44,18,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9400F,Intel® Core™ i5-9400F Processor,Intel,6.0,6.0,2.9,4.1,65.0,Available,Held-out CPU,Rendering,65.60067976250559,45,19,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7700K,Intel® Core™ i7-7700K Processor,Intel,4.0,8.0,4.2,4.5,91.0,Available,Training CPU,Rendering,64.86026055669846,46,20,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,Intel,6.0,12.0,3.6,4.0,130.0,Available,Training CPU,Rendering,63.26909709665749,47,21,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,4.0,8.0,4.0,4.4,88.0,Available,Training CPU,Rendering,57.478928196671205,48,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,4.0,8.0,3.3,3.7,65.0,Available,Training CPU,Rendering,49.73079119964612,49,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8100,Intel® Core™ i3-8100 Processor,Intel,4.0,4.0,3.6,,65.0,Missing - Imputed,Held-out CPU,Rendering,48.9092314509904,50,24,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7600K,Intel® Core™ i5-7600K Processor,Intel,4.0,4.0,3.8,4.2,91.0,Available,Training CPU,Rendering,47.59310027216772,51,25,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4770K,Intel® Core™ i7-4770K Processor,Intel,4.0,8.0,3.5,3.9,84.0,Available,Held-out CPU,Rendering,46.483406749855796,52,26,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1300X,AMD Ryzen™ 3 1300X,AMD,4.0,4.0,3.5,3.7,65.0,Available,Held-out CPU,Rendering,45.26741612686293,53,27,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,AMD,4.0,4.0,3.5,3.7,65.0,Available,Training CPU,Rendering,45.26741612686293,54,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3770K,Intel® Core™ i7-3770K Processor,Intel,4.0,8.0,3.5,3.9,77.0,Available,Training CPU,Rendering,41.35953311745403,55,27,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6500,Intel® Core™ i5-6500 Processor,Intel,4.0,4.0,3.2,3.6,65.0,Available,Training CPU,Rendering,40.89846175605677,56,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,4.0,4.0,3.4,3.8,84.0,Available,Training CPU,Rendering,40.530408488439406,57,29,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,4.0,4.0,3.5,3.9,88.0,Available,Training CPU,Rendering,40.50062113597102,58,30,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2700K,Intel® Core™ i7-2700K Processor,Intel,4.0,8.0,3.5,3.9,95.0,Available,Training CPU,Rendering,38.51014881630721,59,31,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,4.0,4.0,3.3,3.7,95.0,Available,Held-out CPU,Rendering,36.25414746175161,60,32,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7100,Intel® Core™ i3-7100 Processor,Intel,2.0,4.0,3.9,,51.0,Missing - Imputed,Training CPU,Rendering,36.234683274268626,61,33,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,4.0,4.0,3.2,3.6,77.0,Available,Training CPU,Rendering,34.400474072008784,62,34,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4130,Intel® Core™ i3-4130 Processor,Intel,2.0,4.0,3.4,,54.0,Missing - Imputed,Held-out CPU,Rendering,33.62569640800807,63,35,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5950X,AMD Ryzen™ 9 5950X,AMD,16.0,32.0,3.4,4.9,105.0,Available,Training CPU,Scientific,200.22526256193535,1,1,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5900X,AMD Ryzen™ 9 5900X,AMD,12.0,24.0,3.7,4.8,105.0,Available,Training CPU,Scientific,181.96559303262646,2,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10900K,Intel® Core™ i9-10900K Processor,Intel,10.0,20.0,3.7,5.3,125.0,Available,Training CPU,Scientific,174.17637298638385,3,1,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,Intel,18.0,36.0,3.0,4.6,165.0,Available,Training CPU,Scientific,171.08648293546645,4,2,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11900K,Intel® Core™ i9-11900K Processor,Intel,8.0,16.0,3.5,5.3,125.0,Available,Training CPU,Scientific,165.91106904484403,5,3,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,8.0,16.0,3.6,5.0,125.0,Available,Training CPU,Scientific,165.49047092778315,6,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3950X,AMD Ryzen™ 9 3950X,AMD,16.0,32.0,3.5,4.7,105.0,Available,Training CPU,Scientific,165.01870183425507,7,3,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,Intel,16.0,32.0,2.8,4.2,165.0,Available,Training CPU,Scientific,155.6176083411162,8,5,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,18.0,36.0,2.6,4.2,165.0,Available,Held-out CPU,Scientific,155.6176083411162,9,6,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,8.0,16.0,3.6,5.0,95.0,Available,Held-out CPU,Scientific,155.46578592852336,10,7,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900X,AMD Ryzen™ 9 3900X,AMD,12.0,24.0,3.8,4.6,105.0,Available,Training CPU,Scientific,154.61952626317324,11,4,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900XT,AMD Ryzen™ 9 3900XT,AMD,12.0,24.0,3.8,4.7,105.0,Available,Training CPU,Scientific,154.61952626317324,12,5,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,Intel,8.0,16.0,4.0,5.0,127.0,Available,Training CPU,Scientific,144.4823035686494,13,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,Intel,10.0,20.0,3.3,4.3,140.0,Available,Training CPU,Scientific,138.16818502514474,14,9,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5700G,AMD Ryzen™ 7 5700G,AMD,8.0,16.0,3.8,4.6,65.0,Available,Training CPU,Scientific,135.93998481965738,15,6,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11600K,Intel® Core™ i5-11600K Processor,Intel,6.0,12.0,3.9,4.9,125.0,Available,Training CPU,Scientific,133.8723995628599,16,10,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800XT,AMD Ryzen™ 7 3800XT,AMD,8.0,16.0,3.9,4.7,105.0,Available,Training CPU,Scientific,131.84034068491795,17,7,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5800X,AMD Ryzen™ 7 5800X,AMD,8.0,16.0,3.8,4.7,105.0,Available,Held-out CPU,Scientific,128.59415347787933,18,8,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600X,AMD Ryzen™ 5 5600X,AMD,6.0,12.0,3.7,4.6,65.0,Available,Training CPU,Scientific,128.1913432158866,19,9,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10600K,Intel® Core™ i5-10600K Processor,Intel,6.0,12.0,4.1,4.8,125.0,Available,Training CPU,Scientific,124.68787945756958,20,11,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8086K,Intel® Core™ i7-8086K Processor,Intel,6.0,12.0,4.0,5.0,95.0,Available,Training CPU,Scientific,122.40299008594991,21,12,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8700K,Intel® Core™ i7-8700K Processor,Intel,6.0,12.0,3.7,4.7,95.0,Available,Training CPU,Scientific,120.72212959688187,22,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3700X,AMD Ryzen™ 7 3700X,AMD,8.0,16.0,3.6,4.4,65.0,Available,Held-out CPU,Scientific,119.78988472191394,23,10,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600G,AMD Ryzen™ 5 5600G,AMD,6.0,12.0,3.9,4.4,65.0,Available,Training CPU,Scientific,118.47864377015058,24,11,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800X,AMD Ryzen™ 7 3800X,AMD,8.0,16.0,3.9,4.5,105.0,Available,Training CPU,Scientific,116.97411765379273,25,12,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700X,AMD Ryzen™ 7 2700X,AMD,8.0,16.0,3.7,4.3,105.0,Available,Held-out CPU,Scientific,111.1715890272417,26,13,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600XT,AMD Ryzen™ 5 3600XT,AMD,6.0,12.0,3.8,4.5,95.0,Available,Training CPU,Scientific,106.835058711189,27,14,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600,AMD Ryzen™ 5 3600,AMD,6.0,12.0,3.6,4.2,65.0,Available,Training CPU,Scientific,105.18266488990588,28,15,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600X,AMD Ryzen™ 5 3600X,AMD,6.0,12.0,3.8,4.4,95.0,Available,Training CPU,Scientific,104.97883824401045,29,16,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600X,AMD Ryzen™ 5 2600X,AMD,6.0,12.0,3.6,4.2,95.0,Available,Training CPU,Scientific,96.23270366649365,30,17,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,8.0,16.0,3.0,3.5,140.0,Available,Training CPU,Scientific,94.8751084418906,31,14,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8400,Intel® Core™ i5-8400 Processor,Intel,6.0,6.0,2.8,4.0,65.0,Available,Training CPU,Scientific,93.44780879960737,32,15,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700,AMD Ryzen™ 7 2700,AMD,8.0,16.0,3.2,4.1,65.0,Available,Training CPU,Scientific,93.02649230057483,33,18,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600,AMD Ryzen™ 5 2600,AMD,6.0,12.0,3.4,3.9,65.0,Available,Training CPU,Scientific,90.38713366263246,34,19,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10100,Intel® Core™ i3-10100 Processor,Intel,4.0,8.0,3.6,4.3,65.0,Available,Training CPU,Scientific,90.23416139796386,35,16,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700,AMD Ryzen™ 7 1700 Processor,AMD,8.0,16.0,3.0,3.7,65.0,Available,Training CPU,Scientific,89.59850706555524,36,20,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700X,AMD Ryzen™ 7 1700X,AMD,8.0,16.0,3.4,3.8,95.0,Available,Training CPU,Scientific,89.51967850230812,37,21,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7700K,Intel® Core™ i7-7700K Processor,Intel,4.0,8.0,4.2,4.5,91.0,Available,Training CPU,Scientific,89.24280311765816,38,17,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1800X,AMD Ryzen™ 7 1800X,AMD,8.0,16.0,3.6,4.0,95.0,Available,Training CPU,Scientific,88.02212864880578,39,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6800K,Intel® Core™ i7-6800K Processor,Intel,6.0,12.0,3.4,3.6,140.0,Available,Training CPU,Scientific,86.83031204232428,40,18,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9400F,Intel® Core™ i5-9400F Processor,Intel,6.0,6.0,2.9,4.1,65.0,Available,Held-out CPU,Scientific,86.78554420084508,41,19,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10700T,Intel® Core™ i7-10700T Processor,Intel,8.0,16.0,2.0,4.5,35.0,Available,Training CPU,Scientific,86.10906406068686,42,20,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3300X,AMD Ryzen™ 3 3300X,AMD,4.0,8.0,3.8,4.3,65.0,Available,Training CPU,Scientific,86.00946071341275,43,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.7,4.2,65.0,Available,Held-out CPU,Scientific,85.66187162623206,44,24,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,4.0,8.0,4.0,4.4,88.0,Available,Training CPU,Scientific,80.00632374795667,45,21,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,Intel,6.0,12.0,3.6,4.0,130.0,Available,Training CPU,Scientific,77.01581316573346,46,22,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8100,Intel® Core™ i3-8100 Processor,Intel,4.0,4.0,3.6,,65.0,Missing - Imputed,Held-out CPU,Scientific,75.64553268588529,47,23,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.6,3.9,65.0,Available,Held-out CPU,Scientific,73.87210118005275,48,25,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3100,AMD Ryzen™ 3 3100,AMD,4.0,8.0,3.6,3.9,65.0,Available,Training CPU,Scientific,73.87210118005275,49,26,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7600K,Intel® Core™ i5-7600K Processor,Intel,4.0,4.0,3.8,4.2,91.0,Available,Training CPU,Scientific,71.63135331091705,50,24,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,4.0,8.0,3.3,3.7,65.0,Available,Training CPU,Scientific,68.83496609386914,51,25,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6500,Intel® Core™ i5-6500 Processor,Intel,4.0,4.0,3.2,3.6,65.0,Available,Training CPU,Scientific,63.351672803512685,52,26,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4770K,Intel® Core™ i7-4770K Processor,Intel,4.0,8.0,3.5,3.9,84.0,Available,Held-out CPU,Scientific,63.32653738143917,53,27,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,4.0,4.0,3.4,3.8,84.0,Available,Training CPU,Scientific,61.71608296464227,54,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,4.0,4.0,3.5,3.9,88.0,Available,Training CPU,Scientific,61.47183483632782,55,29,2,0,0.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3770K,Intel® Core™ i7-3770K Processor,Intel,4.0,8.0,3.5,3.9,77.0,Available,Training CPU,Scientific,56.34604266713842,56,30,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1300X,AMD Ryzen™ 3 1300X,AMD,4.0,4.0,3.5,3.7,65.0,Available,Held-out CPU,Scientific,55.83127709661988,57,27,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,AMD,4.0,4.0,3.5,3.7,65.0,Available,Training CPU,Scientific,55.83127709661988,58,28,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,4.0,4.0,3.3,3.7,95.0,Available,Held-out CPU,Scientific,54.224785814135245,59,31,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,4.0,4.0,3.2,3.6,77.0,Available,Training CPU,Scientific,52.35267340725229,60,32,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2700K,Intel® Core™ i7-2700K Processor,Intel,4.0,8.0,3.5,3.9,95.0,Available,Training CPU,Scientific,51.42642587236953,61,33,2,1,50.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7100,Intel® Core™ i3-7100 Processor,Intel,2.0,4.0,3.9,,51.0,Missing - Imputed,Training CPU,Scientific,50.84422131960382,62,34,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4130,Intel® Core™ i3-4130 Processor,Intel,2.0,4.0,3.4,,54.0,Missing - Imputed,Held-out CPU,Scientific,47.719445489657105,63,35,2,2,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5950X,AMD Ryzen™ 9 5950X,AMD,16.0,32.0,3.4,4.9,105.0,Available,Training CPU,Overall,238.97896107760022,1,1,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3950X,AMD Ryzen™ 9 3950X,AMD,16.0,32.0,3.5,4.7,105.0,Available,Training CPU,Overall,209.90608688228556,2,2,11,11,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5900X,AMD Ryzen™ 9 5900X,AMD,12.0,24.0,3.7,4.8,105.0,Available,Training CPU,Overall,204.6436425967494,3,3,11,11,100.0,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10980XE,Intel® Core™ i9-10980XE Extreme Edition Processor,Intel,18.0,36.0,3.0,4.6,165.0,Available,Training CPU,Overall,198.4783185707332,4,1,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900XT,AMD Ryzen™ 9 3900XT,AMD,12.0,24.0,3.8,4.7,105.0,Available,Training CPU,Overall,185.2103695642709,5,4,11,11,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3900X,AMD Ryzen™ 9 3900X,AMD,12.0,24.0,3.8,4.6,105.0,Available,Training CPU,Overall,185.0340659968924,6,5,11,10,90.9090909090909,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7960X,Intel® Core™ i9-7960X X-series Processor,Intel,16.0,32.0,2.8,4.2,165.0,Available,Training CPU,Overall,181.16081278371087,7,2,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,18.0,36.0,2.6,4.2,165.0,Available,Held-out CPU,Overall,181.16081278371087,8,3,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10900K,Intel® Core™ i9-10900K Processor,Intel,10.0,20.0,3.7,5.3,125.0,Available,Training CPU,Overall,169.78462481574437,9,4,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11900K,Intel® Core™ i9-11900K Processor,Intel,8.0,16.0,3.5,5.3,125.0,Available,Training CPU,Overall,150.0065785545249,10,5,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,8.0,16.0,3.6,5.0,125.0,Available,Training CPU,Overall,149.9989450957723,11,6,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7900X,Intel® Core™ i9-7900X X-series Processor,Intel,10.0,20.0,3.3,4.3,140.0,Available,Training CPU,Overall,139.98833631435028,12,7,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800XT,AMD Ryzen™ 7 3800XT,AMD,8.0,16.0,3.9,4.7,105.0,Available,Training CPU,Overall,139.16644769406852,13,6,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5800X,AMD Ryzen™ 7 5800X,AMD,8.0,16.0,3.8,4.7,105.0,Available,Held-out CPU,Overall,135.74335865107471,14,7,11,10,90.9090909090909,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,8.0,16.0,3.6,5.0,95.0,Available,Held-out CPU,Overall,135.73155183943047,15,8,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5700G,AMD Ryzen™ 7 5700G,AMD,8.0,16.0,3.8,4.6,65.0,Available,Training CPU,Overall,132.982237495277,16,8,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9900KS,Intel® Core™ i9-9900KS Processor,Intel,8.0,16.0,4.0,5.0,127.0,Available,Training CPU,Overall,129.38310217076346,17,9,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3800X,AMD Ryzen™ 7 3800X,AMD,8.0,16.0,3.9,4.5,105.0,Available,Training CPU,Overall,123.67600040236293,18,9,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600X,AMD Ryzen™ 5 5600X,AMD,6.0,12.0,3.7,4.6,65.0,Available,Training CPU,Overall,120.67441067715934,19,10,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700X,AMD Ryzen™ 7 2700X,AMD,8.0,16.0,3.7,4.3,105.0,Available,Held-out CPU,Overall,117.195507569551,20,11,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3700X,AMD Ryzen™ 7 3700X,AMD,8.0,16.0,3.6,4.4,65.0,Available,Held-out CPU,Overall,116.81723448950629,21,12,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+AMD_5600G,AMD Ryzen™ 5 5600G,AMD,6.0,12.0,3.9,4.4,65.0,Available,Training CPU,Overall,112.49472459885061,22,13,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_11600K,Intel® Core™ i5-11600K Processor,Intel,6.0,12.0,3.9,4.9,125.0,Available,Training CPU,Overall,112.05744571484182,23,10,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600XT,AMD Ryzen™ 5 3600XT,AMD,6.0,12.0,3.8,4.5,95.0,Available,Training CPU,Overall,104.10363037040136,24,14,11,2,18.181818181818183,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10600K,Intel® Core™ i5-10600K Processor,Intel,6.0,12.0,4.1,4.8,125.0,Available,Training CPU,Overall,103.86346649750774,25,11,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8700K,Intel® Core™ i7-8700K Processor,Intel,6.0,12.0,3.7,4.7,95.0,Available,Training CPU,Overall,102.74709955616805,26,12,11,11,100.0,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600X,AMD Ryzen™ 5 3600X,AMD,6.0,12.0,3.8,4.4,95.0,Available,Training CPU,Overall,102.51602945146254,27,15,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8086K,Intel® Core™ i7-8086K Processor,Intel,6.0,12.0,4.0,5.0,95.0,Available,Training CPU,Overall,100.63817604134336,28,13,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3600,AMD Ryzen™ 5 3600,AMD,6.0,12.0,3.6,4.2,65.0,Available,Training CPU,Overall,99.46834286125491,29,16,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600X,AMD Ryzen™ 5 2600X,AMD,6.0,12.0,3.6,4.2,95.0,Available,Training CPU,Overall,93.06328995142184,30,17,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700X,AMD Ryzen™ 7 1700X,AMD,8.0,16.0,3.4,3.8,95.0,Available,Training CPU,Overall,90.65108429513134,31,18,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2700,AMD Ryzen™ 7 2700,AMD,8.0,16.0,3.2,4.1,65.0,Available,Training CPU,Overall,90.53656173250879,32,19,11,10,90.9090909090909,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1800X,AMD Ryzen™ 7 1800X,AMD,8.0,16.0,3.6,4.0,95.0,Available,Training CPU,Overall,88.84788189711985,33,20,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,8.0,16.0,3.0,3.5,140.0,Available,Training CPU,Overall,87.30647244089305,34,14,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1700,AMD Ryzen™ 7 1700 Processor,AMD,8.0,16.0,3.0,3.7,65.0,Available,Training CPU,Overall,87.30517204339056,35,21,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2600,AMD Ryzen™ 5 2600,AMD,6.0,12.0,3.4,3.9,65.0,Available,Training CPU,Overall,85.72577499633282,36,22,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10700T,Intel® Core™ i7-10700T Processor,Intel,8.0,16.0,2.0,4.5,35.0,Available,Training CPU,Overall,80.07289441600119,37,15,11,4,36.36363636363637,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3300X,AMD Ryzen™ 3 3300X,AMD,4.0,8.0,3.8,4.3,65.0,Available,Training CPU,Overall,77.05511340711845,38,23,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3400G,AMD Ryzen™ 5 3400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.7,4.2,65.0,Available,Held-out CPU,Overall,76.71035580103857,39,24,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6800K,Intel® Core™ i7-6800K Processor,Intel,6.0,12.0,3.4,3.6,140.0,Available,Training CPU,Overall,74.25683221710183,40,16,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8400,Intel® Core™ i5-8400 Processor,Intel,6.0,6.0,2.8,4.0,65.0,Available,Training CPU,Overall,73.15463427518787,41,17,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_10100,Intel® Core™ i3-10100 Processor,Intel,4.0,8.0,3.6,4.3,65.0,Available,Training CPU,Overall,70.83244676319882,42,18,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7700K,Intel® Core™ i7-7700K Processor,Intel,4.0,8.0,4.2,4.5,91.0,Available,Training CPU,Overall,70.83094610589669,43,19,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_9400F,Intel® Core™ i5-9400F Processor,Intel,6.0,6.0,2.9,4.1,65.0,Available,Held-out CPU,Overall,68.00001299250027,44,20,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2400G,AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 Graphics,AMD,4.0,8.0,3.6,3.9,65.0,Available,Held-out CPU,Overall,66.49656544546399,45,25,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+AMD_3100,AMD Ryzen™ 3 3100,AMD,4.0,8.0,3.6,3.9,65.0,Available,Training CPU,Overall,66.49656544546399,46,26,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4960X,Intel® Core™ i7-4960X Processor Extreme Edition,Intel,6.0,12.0,3.6,4.0,130.0,Available,Training CPU,Overall,65.34536241962401,47,21,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,4.0,8.0,4.0,4.4,88.0,Available,Training CPU,Overall,62.52289888465123,48,22,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_8100,Intel® Core™ i3-8100 Processor,Intel,4.0,4.0,3.6,,65.0,Missing - Imputed,Held-out CPU,Overall,53.64339079615592,49,23,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,4.0,8.0,3.3,3.7,65.0,Available,Training CPU,Overall,53.605531740714206,50,24,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7600K,Intel® Core™ i5-7600K Processor,Intel,4.0,4.0,3.8,4.2,91.0,Available,Training CPU,Overall,52.67416884653836,51,25,11,10,90.9090909090909,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4770K,Intel® Core™ i7-4770K Processor,Intel,4.0,8.0,3.5,3.9,84.0,Available,Held-out CPU,Overall,50.01927178110952,52,26,11,10,90.9090909090909,Gradient Boosting prediction,Historical benchmark dataset
+AMD_1300X,AMD Ryzen™ 3 1300X,AMD,4.0,4.0,3.5,3.7,65.0,Available,Held-out CPU,Overall,45.19459019187841,53,27,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+AMD_2200G,AMD Ryzen™ 3 2200G with Radeon™ Vega 8 Graphics,AMD,4.0,4.0,3.5,3.7,65.0,Available,Training CPU,Overall,45.19459019187841,54,28,11,8,72.72727272727273,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,4.0,4.0,3.4,3.8,84.0,Available,Training CPU,Overall,45.08570051071963,55,27,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,4.0,4.0,3.5,3.9,88.0,Available,Training CPU,Overall,44.95922447994108,56,28,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3770K,Intel® Core™ i7-3770K Processor,Intel,4.0,8.0,3.5,3.9,77.0,Available,Training CPU,Overall,44.87747037878627,57,29,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_6500,Intel® Core™ i5-6500 Processor,Intel,4.0,4.0,3.2,3.6,65.0,Available,Training CPU,Overall,44.65178634280454,58,30,11,9,81.81818181818183,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2700K,Intel® Core™ i7-2700K Processor,Intel,4.0,8.0,3.5,3.9,95.0,Available,Training CPU,Overall,41.245330701587605,59,31,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,4.0,4.0,3.3,3.7,95.0,Available,Held-out CPU,Overall,40.084333914095346,60,32,11,6,54.54545454545454,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_7100,Intel® Core™ i3-7100 Processor,Intel,2.0,4.0,3.9,,51.0,Missing - Imputed,Training CPU,Overall,38.962846833575355,61,33,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,4.0,4.0,3.2,3.6,77.0,Available,Training CPU,Overall,37.85187641272144,62,34,11,5,45.45454545454545,Gradient Boosting prediction,Historical benchmark dataset
+INTEL_4130,Intel® Core™ i3-4130 Processor,Intel,2.0,4.0,3.4,,54.0,Missing - Imputed,Held-out CPU,Overall,36.31423365699507,63,35,11,7,63.63636363636363,Gradient Boosting prediction,Historical benchmark dataset

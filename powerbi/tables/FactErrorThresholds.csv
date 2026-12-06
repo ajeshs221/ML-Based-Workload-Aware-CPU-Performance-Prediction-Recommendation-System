@@ -1,0 +1,7 @@
+﻿error_threshold_percent,predictions_within_threshold,total_predictions,coverage_percent,model,error_threshold_fraction,coverage_fraction
+5,25,102,24.509803921568626,Gradient Boosting,0.05,0.24509803921568626
+10,46,102,45.09803921568628,Gradient Boosting,0.1,0.45098039215686275
+15,63,102,61.76470588235294,Gradient Boosting,0.15,0.6176470588235294
+20,77,102,75.49019607843137,Gradient Boosting,0.2,0.7549019607843137
+30,90,102,88.23529411764706,Gradient Boosting,0.3,0.8823529411764706
+50,99,102,97.05882352941177,Gradient Boosting,0.5,0.9705882352941176

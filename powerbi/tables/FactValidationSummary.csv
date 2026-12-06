@@ -1,0 +1,2 @@
+﻿total_workloads,evaluated_workloads,excluded_workloads,mean_spearman,mean_kendall_tau,top1_hit_rate_percent,top3_hit_rate_percent,mean_top3_overlap_percent,mean_regret_percent,mean_workload_MAPE_percent,top1_hit_rate_fraction,top3_hit_rate_fraction,mean_top3_overlap_fraction,mean_regret_fraction,mean_workload_MAPE_fraction
+5,4,1,0.9215034965034965,0.807070707070707,50.0,100.0,83.33333333333333,6.85786828101044,15.82361073262545,0.5,1.0,0.8333333333333333,0.0685786828101044,0.1582361073262545

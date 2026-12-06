@@ -1,0 +1,6 @@
+﻿category,workload_name,sort_order,benchmark_count
+Development,Software Development,1,3
+Rendering,3D Rendering,2,2
+Scientific,Scientific Computing,3,2
+Media,Media Processing,4,2
+Compression,Data Compression,5,2

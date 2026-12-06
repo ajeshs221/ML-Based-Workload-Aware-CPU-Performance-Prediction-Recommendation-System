@@ -1,0 +1,16 @@
+{
+    "selected_model": "Gradient Boosting",
+    "selection_metric": "MAE_log",
+    "training_cpus": 50,
+    "testing_cpus": 13,
+    "testing_records": 102,
+    "cpu_overlap": 0,
+    "test_metrics": {
+        "MAE_log": 0.14627723670705647,
+        "RMSE_log": 0.18740766402735823,
+        "MAPE_percent": 14.888370054026275,
+        "Macro_MAPE_percent": 14.231193089068107,
+        "MAE_improvement_percent": 73.64171797864782
+    },
+    "model_changed_after_testing": false
+}

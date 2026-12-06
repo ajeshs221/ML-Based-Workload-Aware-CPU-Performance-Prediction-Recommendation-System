@@ -1,0 +1,29 @@
+descproc,suite_count,records,cpu_key,spec_name,manufacturer,platform,cores,threads,_merge,spec_match_count,match_status
+AMD Ryzen 9 3950X 16-Core,11,11,AMD_3950X,AMD Ryzen™ 9 3950X,AMD,Boxed Processor,16.0,32.0,both,1,MATCHED
+AMD Ryzen 9 5900X 12-Core,11,11,AMD_5900X,AMD Ryzen™ 9 5900X,AMD,Boxed Processor,12.0,24.0,both,1,MATCHED
+AMD Ryzen 7 5800X 8-Core,10,10,AMD_5800X,AMD Ryzen™ 7 5800X,AMD,Boxed Processor,8.0,16.0,both,1,MATCHED
+AMD Ryzen 9 3900X 12-Core,10,10,AMD_3900X,AMD Ryzen™ 9 3900X,AMD,Boxed Processor,12.0,24.0,both,1,MATCHED
+AMD Ryzen 5 5600X 6-Core,9,9,AMD_5600X,AMD Ryzen™ 5 5600X,AMD,Boxed Processor,6.0,12.0,both,1,MATCHED
+AMD Ryzen 7 3700X 8-Core,9,9,AMD_3700X,AMD Ryzen™ 7 3700X,AMD,Boxed Processor,8.0,16.0,both,1,MATCHED
+AMD Ryzen 9 5950X 16-Core,9,9,AMD_5950X,AMD Ryzen™ 9 5950X,AMD,Boxed Processor,16.0,32.0,both,1,MATCHED
+AMD Ryzen 5 2600 Six-Core,8,8,AMD_2600,AMD Ryzen™ 5 2600,AMD,Boxed Processor,6.0,12.0,both,1,MATCHED
+AMD Ryzen 5 2600X Six-Core,8,8,AMD_2600X,AMD Ryzen™ 5 2600X,AMD,Boxed Processor,6.0,12.0,both,1,MATCHED
+AMD Ryzen 5 3600X 6-Core,8,8,AMD_3600X,AMD Ryzen™ 5 3600X,AMD,Boxed Processor,6.0,12.0,both,1,MATCHED
+AMD Ryzen 7 2700X Eight-Core,8,8,AMD_2700X,AMD Ryzen™ 7 2700X,AMD,Boxed Processor,8.0,16.0,both,1,MATCHED
+Intel Core i7-4790K,8,8,INTEL_4790K,Intel® Core™ i7-4790K Processor,Intel,Desktop,4.0,8.0,both,1,MATCHED
+Intel Core i9-9900K,8,8,INTEL_9900K,Intel® Core™ i9-9900K Processor,Intel,Desktop,8.0,16.0,both,1,MATCHED
+AMD Ryzen 7 1800X Eight-Core,7,7,AMD_1800X,AMD Ryzen™ 7 1800X,AMD,Boxed Processor,8.0,16.0,both,1,MATCHED
+Intel Core i5-4670,7,7,INTEL_4670,Intel® Core™ i5-4670 Processor,Intel,Desktop,4.0,4.0,both,1,MATCHED
+Intel Core i7-5775C,7,7,INTEL_5775C,Intel® Core™ i7-5775C Processor,Intel,Desktop,4.0,8.0,both,1,MATCHED
+Intel Core i7-5960X,7,7,INTEL_5960X,Intel® Core™ i7-5960X Processor Extreme Edition,Intel,Desktop,8.0,16.0,both,1,MATCHED
+AMD Ryzen 3 1300X,6,6,AMD_1300X,AMD Ryzen™ 3 1300X,AMD,Boxed Processor,4.0,4.0,both,1,MATCHED
+AMD Ryzen 7 1700X Eight-Core,6,6,AMD_1700X,AMD Ryzen™ 7 1700X,AMD,Boxed Processor,8.0,16.0,both,1,MATCHED
+AMD Ryzen 7 3800X 8-Core,6,6,AMD_3800X,AMD Ryzen™ 7 3800X,AMD,Boxed Processor,8.0,16.0,both,1,MATCHED
+Intel Core i5-2500K,6,6,INTEL_2500K,Intel® Core™ i5-2500K Processor,Intel,Desktop,4.0,4.0,both,1,MATCHED
+AMD Ryzen 3 3100 4-Core,5,5,AMD_3100,AMD Ryzen™ 3 3100,AMD,Boxed Processor,4.0,8.0,both,1,MATCHED
+AMD Ryzen 3 3300X 4-Core,5,5,AMD_3300X,AMD Ryzen™ 3 3300X,AMD,Boxed Processor,4.0,8.0,both,1,MATCHED
+AMD Ryzen 5 3600 6-Core,5,5,AMD_3600,AMD Ryzen™ 5 3600,AMD,Boxed Processor,6.0,12.0,both,1,MATCHED
+Intel Core i5-3470,5,5,INTEL_3470,Intel® Core™ i5-3470 Processor,Intel,Desktop,4.0,4.0,both,1,MATCHED
+Intel Core i5-4690K,5,5,INTEL_4690K,Intel® Core™ i5-4690K Processor,Intel,Desktop,4.0,4.0,both,1,MATCHED
+Intel Core i7-11700K,5,5,INTEL_11700K,Intel® Core™ i7-11700K Processor,Intel,Desktop,8.0,16.0,both,1,MATCHED
+Intel Core i9-7980XE,5,5,INTEL_7980XE,Intel® Core™ i9-7980XE Extreme Edition Processor,Intel,Desktop,18.0,36.0,both,1,MATCHED

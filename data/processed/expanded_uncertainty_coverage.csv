@@ -1,0 +1,12 @@
+suite,records,uncertainty_records
+pts-build-gcc,16,14
+pts-build-linux-kernel,19,15
+pts-build-llvm,36,31
+pts-c-ray,41,38
+pts-compress-7zip,55,55
+pts-compress-pbzip2,38,9
+pts-namd,55,50
+pts-numpy,54,53
+pts-povray,51,46
+pts-x264,50,43
+pts-x265,56,38

@@ -1,0 +1,234 @@
+file,candidate_key,rows,missing_key_rows,duplicate_key_rows,is_unique_non_null
+data\processed\all_benchmark_coverage.csv,suite,394,0,0,True
+data\processed\benchmark_measurement_inspection.csv,cpu_key,75,0,60,False
+data\processed\benchmark_metadata.csv,suite,11,0,0,True
+data\processed\benchmark_metadata.csv,category,11,0,11,False
+data\processed\benchmark_metadata_final.csv,suite,11,0,0,True
+data\processed\benchmark_metadata_final.csv,category,11,0,11,False
+data\processed\cpu_benchmark_join_audit.csv,cpu_key,75,0,60,False
+data\processed\cpu_enriched_candidates.csv,cpu_key,75,0,60,False
+data\processed\cpu_expanded_benchmarks.csv,cpu_key,471,0,471,False
+data\processed\cpu_expanded_benchmarks.csv,suite,471,0,471,False
+data\processed\cpu_expanded_benchmarks.csv,category,471,0,471,False
+data\processed\cpu_expanded_benchmarks.csv,cpu_key + suite,471,0,0,True
+data\processed\cpu_expanded_benchmarks.csv,cpu_key + category,471,0,375,False
+data\processed\cpu_expansion_match_audit.csv,cpu_key,28,0,0,True
+data\processed\cpu_matched_candidates.csv,cpu_key,75,0,60,False
+data\processed\cpu_ml_targets.csv,cpu_key,471,0,471,False
+data\processed\cpu_ml_targets.csv,suite,471,0,471,False
+data\processed\cpu_ml_targets.csv,category,471,0,471,False
+data\processed\cpu_ml_targets.csv,cpu_key + suite,471,0,0,True
+data\processed\cpu_ml_targets.csv,cpu_key + category,471,0,375,False
+data\processed\cpu_test.csv,cpu_key,102,0,102,False
+data\processed\cpu_test.csv,suite,102,0,102,False
+data\processed\cpu_test.csv,category,102,0,102,False
+data\processed\cpu_test.csv,cpu_key + suite,102,0,0,True
+data\processed\cpu_test.csv,cpu_key + category,102,0,88,False
+data\processed\cpu_train.csv,cpu_key,369,0,369,False
+data\processed\cpu_train.csv,suite,369,0,369,False
+data\processed\cpu_train.csv,category,369,0,369,False
+data\processed\cpu_train.csv,cpu_key + suite,369,0,0,True
+data\processed\cpu_train.csv,cpu_key + category,369,0,287,False
+data\processed\cpu_workload_coverage.csv,cpu_key,35,0,0,True
+data\processed\existing_cpu_benchmark_coverage.csv,suite,266,0,0,True
+data\processed\expanded_benchmark_statistics.csv,suite,11,0,0,True
+data\processed\expanded_benchmark_statistics.csv,category,11,0,11,False
+data\processed\expanded_uncertainty_coverage.csv,suite,11,0,0,True
+data\processed\ml_test_features.csv,cpu_key,102,0,102,False
+data\processed\ml_test_features.csv,suite,102,0,102,False
+data\processed\ml_test_features.csv,cpu_key + suite,102,0,0,True
+data\processed\ml_test_processed.csv,cpu_key,102,0,102,False
+data\processed\ml_train_features.csv,cpu_key,369,0,369,False
+data\processed\ml_train_features.csv,suite,369,0,369,False
+data\processed\ml_train_features.csv,cpu_key + suite,369,0,0,True
+data\processed\ml_train_processed.csv,cpu_key,369,0,369,False
+data\processed\selected_workload_candidates.csv,cpu_key,267,0,267,False
+data\processed\selected_workload_candidates.csv,suite,267,0,267,False
+data\processed\selected_workload_candidates.csv,category,267,0,267,False
+data\processed\selected_workload_candidates.csv,cpu_key + suite,267,0,0,True
+data\processed\selected_workload_candidates.csv,cpu_key + category,267,0,203,False
+data\processed\workload_candidate_coverage.csv,suite,16,0,0,True
+data\processed\workload_candidate_coverage.csv,category,16,0,16,False
+results\all_models_oof_predictions.csv,cpu_key,1845,0,1845,False
+results\all_models_oof_predictions.csv,suite,1845,0,1845,False
+results\all_models_oof_predictions.csv,category,1845,0,1845,False
+results\all_models_oof_predictions.csv,model,1845,0,1845,False
+results\all_models_oof_predictions.csv,cpu_key + suite,1845,0,1845,False
+results\all_models_oof_predictions.csv,cpu_key + category,1845,0,1845,False
+results\all_models_oof_predictions.csv,model + suite,1845,0,1845,False
+results\all_models_oof_predictions.csv,model + category,1845,0,1845,False
+results\all_models_oof_predictions.csv,model + fold,1845,0,1845,False
+results\all_models_oof_predictions.csv,model + cpu_key + suite,1845,0,0,True
+results\all_models_test_predictions.csv,cpu_key,510,0,510,False
+results\all_models_test_predictions.csv,suite,510,0,510,False
+results\all_models_test_predictions.csv,category,510,0,510,False
+results\all_models_test_predictions.csv,model,510,0,510,False
+results\all_models_test_predictions.csv,cpu_key + suite,510,0,510,False
+results\all_models_test_predictions.csv,cpu_key + category,510,0,510,False
+results\all_models_test_predictions.csv,model + suite,510,0,510,False
+results\all_models_test_predictions.csv,model + category,510,0,510,False
+results\all_models_test_predictions.csv,model + cpu_key + suite,510,0,0,True
+results\baseline_benchmark_metrics.csv,suite,11,0,0,True
+results\baseline_benchmark_metrics.csv,category,11,0,11,False
+results\baseline_benchmark_metrics.csv,model,11,0,11,False
+results\baseline_benchmark_metrics.csv,model + suite,11,0,0,True
+results\baseline_benchmark_metrics.csv,model + category,11,0,11,False
+results\baseline_overall_metrics.csv,model,1,0,0,True
+results\baseline_predictions.csv,cpu_key,102,0,102,False
+results\baseline_predictions.csv,suite,102,0,102,False
+results\baseline_predictions.csv,category,102,0,102,False
+results\baseline_predictions.csv,model,102,0,102,False
+results\baseline_predictions.csv,cpu_key + suite,102,0,0,True
+results\baseline_predictions.csv,cpu_key + category,102,0,88,False
+results\baseline_predictions.csv,model + suite,102,0,102,False
+results\baseline_predictions.csv,model + category,102,0,102,False
+results\baseline_predictions.csv,model + cpu_key + suite,102,0,0,True
+results\cv_benchmark_metrics.csv,suite,55,0,55,False
+results\cv_benchmark_metrics.csv,category,55,0,55,False
+results\cv_benchmark_metrics.csv,model,55,0,55,False
+results\cv_benchmark_metrics.csv,model + suite,55,0,0,True
+results\cv_benchmark_metrics.csv,model + category,55,0,55,False
+results\cv_fold_metrics.csv,model,25,0,25,False
+results\cv_fold_metrics.csv,model + fold,25,0,0,True
+results\cv_model_stability.csv,model,5,0,0,True
+results\cv_vs_test_comparison.csv,model,5,0,0,True
+results\cv_workload_metrics.csv,category,25,0,25,False
+results\cv_workload_metrics.csv,model,25,0,25,False
+results\cv_workload_metrics.csv,model + category,25,0,0,True
+results\error_analysis_all_predictions.csv,cpu_key,102,0,102,False
+results\error_analysis_all_predictions.csv,suite,102,0,102,False
+results\error_analysis_all_predictions.csv,category,102,0,102,False
+results\error_analysis_all_predictions.csv,model,102,0,102,False
+results\error_analysis_all_predictions.csv,cpu_key + suite,102,0,0,True
+results\error_analysis_all_predictions.csv,cpu_key + category,102,0,88,False
+results\error_analysis_all_predictions.csv,model + suite,102,0,102,False
+results\error_analysis_all_predictions.csv,model + category,102,0,102,False
+results\error_analysis_all_predictions.csv,model + cpu_key + suite,102,0,0,True
+results\error_analysis_benchmark_bias.csv,suite,11,0,0,True
+results\error_analysis_benchmark_bias.csv,category,11,0,11,False
+results\error_analysis_cpu.csv,cpu_key,13,0,0,True
+results\error_analysis_numpy_ranking.csv,cpu_key,13,0,0,True
+results\error_analysis_numpy_ranking.csv,suite,13,0,13,False
+results\error_analysis_numpy_ranking.csv,category,13,0,13,False
+results\error_analysis_numpy_ranking.csv,model,13,0,13,False
+results\error_analysis_numpy_ranking.csv,cpu_key + suite,13,0,0,True
+results\error_analysis_numpy_ranking.csv,cpu_key + category,13,0,0,True
+results\error_analysis_numpy_ranking.csv,model + suite,13,0,13,False
+results\error_analysis_numpy_ranking.csv,model + category,13,0,13,False
+results\error_analysis_numpy_ranking.csv,model + cpu_key + suite,13,0,0,True
+results\error_analysis_worst_predictions.csv,cpu_key,10,0,9,False
+results\error_analysis_worst_predictions.csv,suite,10,0,8,False
+results\error_analysis_worst_predictions.csv,category,10,0,8,False
+results\error_analysis_worst_predictions.csv,model,10,0,10,False
+results\error_analysis_worst_predictions.csv,cpu_key + suite,10,0,0,True
+results\error_analysis_worst_predictions.csv,cpu_key + category,10,0,2,False
+results\error_analysis_worst_predictions.csv,model + suite,10,0,8,False
+results\error_analysis_worst_predictions.csv,model + category,10,0,8,False
+results\error_analysis_worst_predictions.csv,model + cpu_key + suite,10,0,0,True
+results\final_cv_model_comparison.csv,model,5,0,0,True
+results\final_model_test_predictions.csv,cpu_key,102,0,102,False
+results\final_model_test_predictions.csv,suite,102,0,102,False
+results\final_model_test_predictions.csv,category,102,0,102,False
+results\final_model_test_predictions.csv,model,102,0,102,False
+results\final_model_test_predictions.csv,cpu_key + suite,102,0,0,True
+results\final_model_test_predictions.csv,cpu_key + category,102,0,88,False
+results\final_model_test_predictions.csv,model + suite,102,0,102,False
+results\final_model_test_predictions.csv,model + category,102,0,102,False
+results\final_model_test_predictions.csv,model + cpu_key + suite,102,0,0,True
+results\gradient_boosting_cv_metrics.csv,model,24,0,24,False
+results\gradient_boosting_fold_metrics.csv,config_id + fold,120,0,0,True
+results\gradient_boosting_oof_predictions.csv,cpu_key,369,0,369,False
+results\gradient_boosting_oof_predictions.csv,suite,369,0,369,False
+results\gradient_boosting_oof_predictions.csv,model,369,0,369,False
+results\gradient_boosting_oof_predictions.csv,cpu_key + suite,369,0,0,True
+results\gradient_boosting_oof_predictions.csv,model + suite,369,0,369,False
+results\gradient_boosting_oof_predictions.csv,model + cpu_key + suite,369,0,0,True
+results\linear_ridge_cv_metrics.csv,model,7,0,0,True
+results\linear_ridge_fold_metrics.csv,model,30,0,30,False
+results\linear_ridge_fold_metrics.csv,model + fold,30,0,0,True
+results\linear_ridge_oof_predictions.csv,cpu_key,2214,0,2214,False
+results\linear_ridge_oof_predictions.csv,suite,2214,0,2214,False
+results\linear_ridge_oof_predictions.csv,model,2214,0,2214,False
+results\linear_ridge_oof_predictions.csv,cpu_key + suite,2214,0,2214,False
+results\linear_ridge_oof_predictions.csv,model + suite,2214,0,2214,False
+results\linear_ridge_oof_predictions.csv,model + cpu_key + suite,2214,0,0,True
+results\model_comparison_cv.csv,model,5,0,0,True
+results\personalized_custom_example.csv,cpu_key,3,0,0,True
+results\personalized_custom_example.csv,profile,3,0,3,False
+results\personalized_custom_example.csv,cpu_key + profile,3,0,0,True
+results\personalized_filtered_examples.csv,cpu_key,12,0,4,False
+results\personalized_filtered_examples.csv,profile,12,0,12,False
+results\personalized_filtered_examples.csv,cpu_key + profile,12,0,0,True
+results\personalized_profile_rankings.csv,cpu_key,378,0,378,False
+results\personalized_profile_rankings.csv,profile,378,0,378,False
+results\personalized_profile_rankings.csv,cpu_key + profile,378,0,0,True
+results\personalized_profile_summary.csv,profile,6,0,0,True
+results\personalized_profile_top3.csv,cpu_key,18,0,17,False
+results\personalized_profile_top3.csv,profile,18,0,18,False
+results\personalized_profile_top3.csv,cpu_key + profile,18,0,0,True
+results\personalized_profile_weights.csv,category,30,0,30,False
+results\personalized_profile_weights.csv,profile,30,0,30,False
+results\personalized_profile_weights.csv,profile + category,30,0,0,True
+results\personalized_specification_audit.csv,cpu_key,63,0,0,True
+results\personalized_user_results.csv,cpu_key,3,0,0,True
+results\personalized_user_results.csv,profile,3,0,3,False
+results\personalized_user_results.csv,cpu_key + profile,3,0,0,True
+results\random_forest_cv_metrics.csv,model,24,0,24,False
+results\random_forest_fold_metrics.csv,config_id + fold,120,0,0,True
+results\random_forest_oof_predictions.csv,cpu_key,369,0,369,False
+results\random_forest_oof_predictions.csv,suite,369,0,369,False
+results\random_forest_oof_predictions.csv,model,369,0,369,False
+results\random_forest_oof_predictions.csv,cpu_key + suite,369,0,0,True
+results\random_forest_oof_predictions.csv,model + suite,369,0,369,False
+results\random_forest_oof_predictions.csv,model + cpu_key + suite,369,0,0,True
+results\recommendation_amd_vs_intel.csv,category,6,0,0,True
+results\recommendation_benchmark_predictions.csv,cpu_key,693,0,693,False
+results\recommendation_benchmark_predictions.csv,suite,693,0,693,False
+results\recommendation_benchmark_predictions.csv,category,693,0,693,False
+results\recommendation_benchmark_predictions.csv,cpu_key + suite,693,0,0,True
+results\recommendation_benchmark_predictions.csv,cpu_key + category,693,0,693,False
+results\recommendation_benchmark_references.csv,suite,11,0,0,True
+results\recommendation_benchmark_references.csv,category,11,0,11,False
+results\recommendation_cpu_catalog.csv,cpu_key,63,0,0,True
+results\recommendation_overall_scores.csv,cpu_key,63,0,0,True
+results\recommendation_rankings.csv,cpu_key,378,0,378,False
+results\recommendation_rankings.csv,category,378,0,378,False
+results\recommendation_rankings.csv,cpu_key + category,378,0,0,True
+results\recommendation_top3.csv,cpu_key,18,0,16,False
+results\recommendation_top3.csv,category,18,0,18,False
+results\recommendation_top3.csv,cpu_key + category,18,0,0,True
+results\recommendation_user_results.csv,cpu_key,5,0,0,True
+results\recommendation_user_results.csv,category,5,0,5,False
+results\recommendation_user_results.csv,cpu_key + category,5,0,0,True
+results\recommendation_workload_scores.csv,cpu_key,315,0,315,False
+results\recommendation_workload_scores.csv,category,315,0,315,False
+results\recommendation_workload_scores.csv,cpu_key + category,315,0,0,True
+results\test_benchmark_metrics.csv,suite,55,0,55,False
+results\test_benchmark_metrics.csv,category,55,0,55,False
+results\test_benchmark_metrics.csv,model,55,0,55,False
+results\test_benchmark_metrics.csv,model + suite,55,0,0,True
+results\test_benchmark_metrics.csv,model + category,55,0,55,False
+results\test_model_comparison.csv,model,5,0,0,True
+results\test_ranking_metrics.csv,suite,55,0,55,False
+results\test_ranking_metrics.csv,category,55,0,55,False
+results\test_ranking_metrics.csv,model,55,0,55,False
+results\test_ranking_metrics.csv,model + suite,55,0,0,True
+results\test_ranking_metrics.csv,model + category,55,0,55,False
+results\test_ranking_summary.csv,model,5,0,0,True
+results\test_workload_metrics.csv,category,25,0,25,False
+results\test_workload_metrics.csv,model,25,0,25,False
+results\test_workload_metrics.csv,model + category,25,0,0,True
+results\validation_coverage_summary.csv,category,5,0,0,True
+results\validation_heldout_benchmark_scores.csv,cpu_key,143,0,143,False
+results\validation_heldout_benchmark_scores.csv,suite,143,0,143,False
+results\validation_heldout_benchmark_scores.csv,category,143,0,143,False
+results\validation_heldout_benchmark_scores.csv,cpu_key + suite,143,0,0,True
+results\validation_heldout_benchmark_scores.csv,cpu_key + category,143,0,143,False
+results\validation_ranking_metrics.csv,category,6,0,0,True
+results\validation_winner_comparison.csv,category,6,0,0,True
+results\validation_workload_coverage.csv,cpu_key,65,0,65,False
+results\validation_workload_coverage.csv,category,65,0,65,False
+results\validation_workload_coverage.csv,cpu_key + category,65,0,0,True
+results\validation_workload_rankings.csv,cpu_key,42,0,41,False
+results\validation_workload_rankings.csv,category,42,0,42,False
+results\validation_workload_rankings.csv,cpu_key + category,42,0,0,True

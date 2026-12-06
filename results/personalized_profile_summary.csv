@@ -1,0 +1,7 @@
+profile,best_cpu,best_score,second_best_cpu,second_best_score,top_two_score_gap_percent,weighted_historical_coverage_percent,validated_workload_weight_percent,reference_workload_MAPE_percent,historical_evidence_status,specification_status
+Software Developer,AMD Ryzen™ 9 5950X,208.34787228344544,AMD Ryzen™ 9 3950X,181.4417072910177,12.914057963511825,92.5,50.0,14.810362985188185,Substantial,Within individual training ranges
+Data Scientist,AMD Ryzen™ 9 5950X,205.94763733432941,AMD Ryzen™ 9 5900X,182.44236460187852,11.413227671212908,95.0,75.00000000000001,13.145966328574517,Substantial,Within individual training ranges
+3D Artist,AMD Ryzen™ 9 5950X,262.5721311659056,AMD Ryzen™ 9 3950X,233.71502733648347,10.990162475083402,65.0,90.00000000000001,15.674551190040185,Partial,Within individual training ranges
+Content Creator,AMD Ryzen™ 9 5950X,261.6412141580735,AMD Ryzen™ 9 3950X,230.5359421925014,11.888521487589303,77.5,90.00000000000001,16.89930692320704,Substantial,Within individual training ranges
+Compression Intensive,AMD Ryzen™ 9 5950X,259.9789614561203,AMD Ryzen™ 9 3950X,235.7595118908503,9.315926731001202,62.5,89.99999999999999,16.662274285624736,Partial,Within individual training ranges
+Balanced User,AMD Ryzen™ 9 5950X,238.97896107760022,AMD Ryzen™ 9 3950X,209.9060868822856,12.165453420761256,80.0,80.0,15.82361073262545,Substantial,Within individual training ranges

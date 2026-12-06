@@ -1,0 +1,31 @@
+{
+  "raw_weights": {
+    "Development": 10.0,
+    "Rendering": 60.0,
+    "Scientific": 90.0,
+    "Media": 1.0,
+    "Compression": 2.0
+  },
+  "normalized_weights": {
+    "Development": 0.06134969325153375,
+    "Rendering": 0.3680981595092025,
+    "Scientific": 0.5521472392638037,
+    "Media": 0.006134969325153375,
+    "Compression": 0.01226993865030675
+  },
+  "constraints": {
+    "manufacturer": "Any",
+    "max_tdp": null,
+    "min_cores": 2,
+    "min_threads": 4,
+    "min_base": null,
+    "min_boost": 2.0,
+    "min_coverage": 100.0,
+    "require_known_boost": false,
+    "top_n": 3
+  },
+  "matching_candidates": 4,
+  "returned_recommendations": 3,
+  "score_source": "Gradient Boosting prediction",
+  "status": "success"
+}

@@ -1,0 +1,108 @@
+descproc,suite_count,records
+AMD Ryzen 9 3950X 16-Core,11,11
+AMD Ryzen 9 5900X 12-Core,11,11
+AMD Ryzen 7 5800X 8-Core,10,10
+AMD Ryzen 9 3900X 12-Core,10,10
+AMD Ryzen 5 5600X 6-Core,9,9
+AMD Ryzen 7 3700X 8-Core,9,9
+AMD Ryzen 9 5950X 16-Core,9,9
+AMD Ryzen 5 2600 Six-Core,8,8
+AMD Ryzen 5 2600X Six-Core,8,8
+AMD Ryzen 5 3600X 6-Core,8,8
+AMD Ryzen 7 2700X Eight-Core,8,8
+Intel Core i7-4790K,8,8
+Intel Core i9-9900K,8,8
+AMD Ryzen 7 1800X Eight-Core,7,7
+Intel Core i5-4670,7,7
+Intel Core i7-5775C,7,7
+Intel Core i7-5960X,7,7
+AMD Ryzen 3 1300X,6,6
+AMD Ryzen 7 1700X Eight-Core,6,6
+AMD Ryzen 7 3800X 8-Core,6,6
+Intel Core i5-2500K,6,6
+AMD Ryzen 3 3100 4-Core,5,5
+AMD Ryzen 3 3300X 4-Core,5,5
+AMD Ryzen 5 3600 6-Core,5,5
+Intel Core i5-3470,5,5
+Intel Core i5-4690K,5,5
+Intel Core i7-11700K,5,5
+Intel Core i9-7980XE,5,5
+AMD Ryzen 3 2200G with Radeon Vega,4,4
+AMD Ryzen 5 1600 Six-Core,4,4
+Intel Core i5-2520M,4,4
+Intel Core i7-3770,4,4
+Intel Core i7-5930K,4,4
+Intel Core i7-6700K,4,4
+Intel Core i7-7700,4,4
+Intel Core i7-7740K,4,4
+Intel Core i7-8700,4,4
+Intel Core i7-8700B,4,4
+Intel Core i9-9820X,4,4
+AMD Ryzen 5 1500X,3,3
+AMD Ryzen 5 1600X Six-Core,3,3
+AMD Ryzen 5 3500X 6-Core,3,3
+Intel Core i3-2120,3,3
+Intel Core i3-8100T,3,3
+Intel Core i5-2400,3,3
+Intel Core i5-3210M,3,3
+Intel Core i5-3570,3,3
+Intel Core i5-3570K,3,3
+Intel Core i5-6600,3,3
+Intel Core i5-7500,3,3
+Intel Core i7-10700K,3,3
+Intel Core i7-4790,3,3
+Intel Core i7-5820K,3,3
+Intel Core i7-7700T,3,3
+Intel Core i7-7800X,3,3
+Intel Core i7-9700TE,3,3
+AMD Ryzen 5 2400G with Radeon Vega,2,2
+Intel Core i5-3230M,2,2
+Intel Core i5-3320M,2,2
+Intel Core i5-4670K,2,2
+Intel Core i5-4690,2,2
+Intel Core i5-6400,2,2
+Intel Core i7-2600,2,2
+Intel Core i7-2600K,2,2
+Intel Core i7-2630QM,2,2
+Intel Core i7-3960X,2,2
+Intel Core i7-4810MQ,2,2
+Intel Core i7-4930K,2,2
+Intel Core i7-6700T,2,2
+Intel Core i7-7820X,2,2
+Intel Core i7-9700K,2,2
+Intel Core i9-7900X,2,2
+AMD Ryzen 3 3200G,1,1
+Intel Core i3-2100,1,1
+Intel Core i3-2310M,1,1
+Intel Core i3-3110M,1,1
+Intel Core i3-3120M,1,1
+Intel Core i3-3220,1,1
+Intel Core i3-4330TE,1,1
+Intel Core i3-9100F,1,1
+Intel Core i5-2410M,1,1
+Intel Core i5-2430M,1,1
+Intel Core i5-2450M,1,1
+Intel Core i5-3360M,1,1
+Intel Core i5-4300M,1,1
+Intel Core i5-4440,1,1
+Intel Core i5-4460,1,1
+Intel Core i5-4590,1,1
+Intel Core i5-6500T,1,1
+Intel Core i5-6600K,1,1
+Intel Core i5-8600K,1,1
+Intel Core i5-9500,1,1
+Intel Core i7-3517UE,1,1
+Intel Core i7-3520M,1,1
+Intel Core i7-3610QM,1,1
+Intel Core i7-3630QM,1,1
+Intel Core i7-3632QM,1,1
+Intel Core i7-3740QM,1,1
+Intel Core i7-3770S,1,1
+Intel Core i7-3930K,1,1
+Intel Core i7-4702MQ,1,1
+Intel Core i7-4770,1,1
+Intel Core i7-6950X,1,1
+Intel Core i7-8809G,1,1
+Intel Core i9-10900KF,1,1
+Intel Core i9-7920X,1,1
+Intel Core i9-9900,1,1
